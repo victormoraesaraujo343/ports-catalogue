@@ -134,3 +134,21 @@ test("titleVariants: normalised, without parentheses", () => {
   assert.deepEqual(titleVariants("DOOM (2016)"), ["doom", "doom 2016"]);
   assert.ok(titleVariants("Banjo-Kazooie: Nuts & Bolts").includes("banjo kazooie nuts and bolts"));
 });
+
+test("a console game cannot be younger than the console: the era decides when Wikidata lacks the platform", () => {
+  const rc = [c("Qold", 2002, []), c("Qnew", 2016, [])];
+  assert.equal(identify({ title: "Ratchet & Clank", platform: "ps2", candidates: rc, maxYear: NOW }).year, 2002);
+  const mw = [c("Qold", 2009, ["Microsoft Windows"]), c("Qnew", 2022, ["Microsoft Windows"])];
+  assert.equal(identify({ title: "Call of Duty: Modern Warfare 2", platform: "xbox360", candidates: mw, maxYear: NOW }).year, 2009);
+});
+
+test("a bare year in the description counts only when a candidate has it", () => {
+  const nfs = [c("Q05", 2005, PC), c("Q12", 2012, PC)];
+  assert.equal(identify({ title: "Need for Speed: Most Wanted", description: "Need for Speed Most Wanted 2005 (PC version) recompiled", platform: "pc", candidates: nfs, maxYear: NOW }).year, 2005);
+  const dune = [c("Qa", 1998, PC), c("Qb", 2010, PC)];
+  assert.equal(identify({ title: "Dune 2000", description: "Rebuild of Dune 2000", platform: "pc", candidates: dune, maxYear: NOW }).year, null);
+});
+
+test("a single candidate younger than the console is not the game", () => {
+  assert.equal(identify({ title: "Paper Mario The Thousand-Year Door", platform: "gamecube", candidates: [c("Q24", 2024, ["Nintendo Switch"])], maxYear: NOW }).year, null);
+});

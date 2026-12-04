@@ -11,6 +11,15 @@ export const CLASSIC = new Set([
   "dreamcast", "ps1", "ps2", "xbox", "xbox360", "psp",
 ]);
 
+/** First and last year in which each console got games. Wikidata often lacks the platform, but a PS2 game cannot be from 2016. */
+const ERA = {
+  nes: [1983, 1995], snes: [1990, 2000], n64: [1996, 2002], gb: [1989, 2001], gbc: [1998, 2003], gba: [2001, 2008], ds: [2004, 2014], "3ds": [2011, 2021],
+  gamecube: [2001, 2007], wii: [2006, 2015], wiiu: [2012, 2018], switch: [2017, 2099], switch2: [2025, 2099], genesis: [1988, 1998], saturn: [1994, 2000], dreamcast: [1998, 2004],
+  ps1: [1994, 2005], ps2: [2000, 2014], ps3: [2006, 2017], ps4: [2013, 2099], psp: [2004, 2014], xbox: [2001, 2008], xbox360: [2005, 2018], arcade: [1971, 2099],
+};
+/** Out of the console's era. A game older than the console can still be a port to it, so only later years are excluded. */
+const afterEra = (c, platform) => ERA[platform] !== undefined && c.year !== null && c.year > ERA[platform][1];
+
 /** Wikidata platform labels that match each catalogue platform id. "other" has no filter. */
 const PLATFORM_LABEL = {
   pc: /windows|ms-dos|^dos$|macos|mac os|linux|os x|classic mac/i,
@@ -139,9 +148,17 @@ export function identify({ title, description, platform, candidates, maxYear }) 
     return { year: stated, stated, chosen: null, source: "stated", merged };
   }
   if (merged.length === 0) return { year: null, stated: null, chosen: null, source: "no-candidates", merged };
+  // the only game Wikidata has with this name can still be a remake the console never had
+  if (merged.length === 1 && afterEra(merged[0], platform)) return { year: null, stated: null, chosen: null, source: "single-after-era", merged };
   if (merged.length === 1) return { year: merged[0].year, stated: null, chosen: merged[0], source: "single", merged };
 
-  const here = merged.filter((c) => candidateHasPlatform(c, platform));
+  // a bare year in the description ("Most Wanted 2005") only counts when it is the year of one of the candidates
+  const bare = new Set([...(description ?? "").matchAll(YEAR)].map((m) => Number(m[1])));
+  const told = merged.filter((c) => bare.has(c.year));
+  if (told.length === 1) return { year: told[0].year, stated: told[0].year, chosen: told[0], source: "description-year", merged };
+
+  const inEra = merged.filter((c) => !afterEra(c, platform));
+  const here = inEra.filter((c) => candidateHasPlatform(c, platform));
   if (here.length === 1) return { year: here[0].year, stated: null, chosen: here[0], source: "platform", merged };
   if (here.length > 1) {
     if (CLASSIC.has(platform)) {
@@ -150,7 +167,14 @@ export function identify({ title, description, platform, candidates, maxYear }) 
     }
     return { year: null, stated: null, chosen: null, sameName: yearsOf(here), source: "ambiguous", merged };
   }
-  return { year: null, stated: null, chosen: null, sameName: yearsOf(merged), source: "ambiguous-no-platform", merged };
+  if (inEra.length === 1) return { year: inEra[0].year, stated: null, chosen: inEra[0], source: "era", merged };
+  // a classic console with no platform data: the earliest game of its era, as when the platform is known
+  if (CLASSIC.has(platform)) {
+    const first = inEra.filter((c) => c.year !== null && c.year >= ERA[platform][0] && !c.platforms.length).sort((a, b) => a.year - b.year)[0]
+      ?? inEra.filter((c) => c.year !== null && c.year >= ERA[platform][0]).sort((a, b) => a.year - b.year)[0];
+    if (first) return { year: first.year, stated: null, chosen: first, source: "era-earliest", merged };
+  }
+  return { year: null, stated: null, chosen: null, sameName: yearsOf(inEra.length ? inEra : merged), source: "ambiguous-no-platform", merged };
 }
 
 function yearsOf(list) {

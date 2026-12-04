@@ -476,9 +476,16 @@ async function buildApp(app, prev, state, stats, now, rows, overrides) {
 }
 
 /** A hand-made cover (cover-overrides.json, by id) wins over the computed one; null means "no cover". */
-function applyOverride(entry, overrides) {
+function applyOverride(raw, overrides) {
+  // a resolved year is never ambiguous: drop what a previous run left
+  const { sameName: old, ...clean } = raw;
+  const entry = raw.year ? clean : raw;
   if (!overrides || !Object.prototype.hasOwnProperty.call(overrides, entry.id)) return entry;
-  return { ...entry, cover: overrides[entry.id] };
+  const o = overrides[entry.id];
+  if (o === null || typeof o === "string") return { ...entry, cover: o };
+  // { cover, year, title }: the hand knows which game it is, so it is not ambiguous any more
+  const { sameName, ...rest } = entry;
+  return { ...rest, ...o };
 }
 
 async function main() {
