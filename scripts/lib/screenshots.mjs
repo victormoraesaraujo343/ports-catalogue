@@ -9,7 +9,10 @@ const IMG_TAG = /<img\b[^>]*>/gi;
 const SRC_ATTR = /(?<![\w-])src\s*=\s*["']([^"']+)["']/i;
 const ALT_ATTR = /(?<![\w-])alt\s*=\s*["']([^"']*)["']/i;
 const BLOB_GITHUB = /^https:\/\/github\.com\/([^/]+)\/([^/]+)\/(?:blob|raw)\/([^/?#]+)\/([^?#]+)/;
-const BADGE_MARKS = ["shields.io", "badge"];
+const BADGE_MARKS = ["shields.io", "badge", "appveyor", "travis-ci", "codecov", "/actions/workflows/"];
+/** Store art, not a screenshot: the Play Store feature graphic. */
+const STORE_ART_MARKS = ["featuregraphic"];
+const SVG_QUERY = /[?&]svg(=|&|$)/i;
 const LOGO_MARKS = ["logo", "icon", "banner", "sponsor", "donate", "discord", "kofi", "ko-fi", "patreon"];
 
 const IMAGE_EXTENSIONS = [".png", ".jpg", ".jpeg", ".webp", ".gif"];
@@ -55,14 +58,15 @@ function toRaw(url) {
   return `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${path}`;
 }
 
-/** Not an image of the game: SVG, badges, logos, icons, banners, donation buttons, "secondary" screens. */
+/** Not an image of the game: SVG (also "?svg=true"), badges (shields, AppVeyor, CI), store feature graphics, logos, icons, banners, donation buttons, "secondary" screens. */
 export function isGameImageUrl(url, alt = "") {
   const path = url.split(/[?#]/)[0].toLowerCase();
-  if (path.endsWith(".svg")) return false;
+  if (path.endsWith(".svg") || SVG_QUERY.test(url)) return false;
   if (BADGE_MARKS.some((m) => path.includes(m))) return false;
   if (path.includes("github.com/") && path.includes("/workflows/")) return false;
   const text = `${path} ${alt.toLowerCase()}`;
   if (text.includes("secondary")) return false;
+  if (STORE_ART_MARKS.some((m) => text.includes(m))) return false;
   return !LOGO_MARKS.some((m) => text.includes(m));
 }
 

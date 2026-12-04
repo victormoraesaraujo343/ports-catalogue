@@ -30,6 +30,9 @@ test("SVG, badges, logos, icons, sponsor buttons and secondary screens are not g
   assert.equal(isGameImageUrl("https://x.test/logo.png"), false);
   assert.equal(isGameImageUrl("https://x.test/a.png", "Sponsor"), false);
   assert.equal(isGameImageUrl("https://x.test/secondary.png"), false);
+  assert.equal(isGameImageUrl("https://ci.appveyor.com/api/projects/status/abc?svg=true"), false, "CI badge");
+  assert.equal(isGameImageUrl("https://x.test/status.png?svg=true"), false, "svg query");
+  assert.equal(isGameImageUrl("https://raw.githubusercontent.com/o/r/HEAD/metadata/en-US/images/featureGraphic.png"), false, "store feature graphic");
   assert.equal(isGameImageUrl("https://x.test/screens/battle.png", "Battle"), true);
 });
 
