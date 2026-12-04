@@ -22,6 +22,7 @@ import { MAX_REPO_SCREENSHOTS, isGameImageUrl, readmeImages, treeImages } from "
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const OUT_PATH = resolve(ROOT, "android.json");
+const OVERRIDES_PATH = resolve(ROOT, "cover-overrides.json");
 const CATALOGUE_PATH = resolve(ROOT, "ports-catalogue.json");
 const APPS_PATH = resolve(ROOT, "multi-apps.json");
 const LISTING_CACHE_PATH = resolve(ROOT, ".cache", "libretro-listings.json");
@@ -443,6 +444,9 @@ async function main() {
   }
 
   libretro.save();
+
+  // hand corrections: a remake or reboot can have exactly the same name as the original
+  for (const [id, cover] of Object.entries(readJson(OVERRIDES_PATH, {}))) if (ports[id]) ports[id].cover = cover;
 
   const body = JSON.stringify({ schema: SCHEMA, ports, apps: appList });
   const previousBody = JSON.stringify({ schema: previous.schema, ports: previous.ports, apps: previous.apps });
