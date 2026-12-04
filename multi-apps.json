@@ -1,0 +1,49 @@
+[
+  {
+    "id": "peanuts-native",
+    "name": "Peanuts Native",
+    "repo": "igawa6/peanuts-native",
+    "page": "https://github.com/igawa6/peanuts-native",
+    "platform": "switch",
+    "ramGb": 12,
+    "minSdk": 33,
+    "channel": "latest",
+    "pattern": "^PeanutsNative-.*\\.apk$",
+    "launch": { "class": "dev.peanuts.launch.LaunchActivity", "extra": "title_id" },
+    "games": {
+      "url": "https://raw.githubusercontent.com/igawa6/peanuts-native/HEAD/android/app/src/peanuts/res/raw/peanuts_games.json",
+      "parser": "peanuts-json"
+    }
+  },
+  {
+    "id": "swap2-native",
+    "name": "Swap2-Native",
+    "repo": "mamcjr/Swap2-Native",
+    "page": "https://github.com/mamcjr/Swap2-Native",
+    "platform": "switch2",
+    "ramGb": 12,
+    "minSdk": 33,
+    "channel": "prerelease",
+    "pattern": "^swap2-native-.*\\.apk$",
+    "launch": { "class": "{package}.Launch", "extra": "title_id" },
+    "games": {
+      "url": "https://raw.githubusercontent.com/mamcjr/Swap2-Native/HEAD/README.md",
+      "parser": "swap2-readme"
+    }
+  },
+  {
+    "id": "banana-native",
+    "name": "Banana Native",
+    "repo": null,
+    "page": "https://git.eden-emu.dev/moceure/BananaNative",
+    "platform": "switch2",
+    "ramGb": 12,
+    "minSdk": 33,
+    "package": "dev.bananative.android",
+    "launch": { "class": "dev.bananative.android.Launch", "extra": "title_id" },
+    "games": {
+      "url": "https://raw.githubusercontent.com/drunkitguy/BananaNative/HEAD/README.md",
+      "parser": "banana-readme"
+    }
+  }
+]
