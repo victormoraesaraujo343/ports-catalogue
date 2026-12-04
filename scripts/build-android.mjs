@@ -4,6 +4,7 @@
 // Range requests (scripts/lib/apk.mjs); the screenshots come from the port's own repo. Each title is first
 // identified in Wikidata (scripts/lib/identify.mjs): its year, or sameName when several games share the name.
 // The cover and gameplay art come from libretro-thumbnails, and from Steam only through the identified game.
+// A port of "other" gets its platform inferred (lib/platform.mjs) and a stand-in box is marked with coverFrom.
 // cover-overrides.json holds the hand-made exceptions; they win over the computed cover.
 // Usage: GITHUB_TOKEN=... node scripts/build-android.mjs
 //
@@ -17,9 +18,10 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readApkInfo } from "./lib/apk.mjs";
 import { makeLibretro, makeSteam } from "./lib/art-sources.mjs";
-import { LIBRETRO_REPOS, libretroArt, libretroUrl, steamAllowed } from "./lib/art.mjs";
+import { LIBRETRO_BASE, LIBRETRO_REPOS, libretroArt, libretroUrl, steamAllowed } from "./lib/art.mjs";
 import { parseBananaReadme, parsePeanutsGames, parseSwap2Readme } from "./lib/games.mjs";
-import { exactBoxName, identify, platformIdOfLabel } from "./lib/identify.mjs";
+import { exactBoxName, identify } from "./lib/identify.mjs";
+import { HANDHELD, coverPlatformOrder, isHandheldBox, pcSourceIn, platformDetail } from "./lib/platform.mjs";
 import { pickRelease } from "./lib/releases.mjs";
 import { MAX_REPO_SCREENSHOTS, isGameImageUrl, readmeImages, treeImages } from "./lib/screenshots.mjs";
 import { makeWikidata } from "./lib/wikidata.mjs";
@@ -94,13 +96,38 @@ async function findRelease(repo, { pattern, channel }) {
   };
 }
 
+/** The README call of a repo, made once per run: the screenshots and the platform both read it. */
+const readmeCache = new Map();
+function readmeOf(repo) {
+  if (!readmeCache.has(repo)) {
+    readmeCache.set(repo, github(`/repos/${repo}/readme`).catch((err) => {
+      readmeCache.delete(repo);
+      throw err;
+    }));
+  }
+  return readmeCache.get(repo);
+}
+
+/** The README text of a repo, or null when it has none. A failed read other than a rate limit is null too. */
+async function readmeTextOf(repo) {
+  try {
+    const readme = await readmeOf(repo);
+    if (readme.status !== 200) return null;
+    return Buffer.from(readme.body.content ?? "", "base64").toString("utf8");
+  } catch (err) {
+    if (err instanceof RateLimited) throw err;
+    console.error(`${repo}: README not read (${err.message})`);
+    return null;
+  }
+}
+
 /**
  * Screenshots of a repo: README images first, then the image folders of the tree, up to 5.
  * The tree is read only when the README gave fewer than 5.
  */
 async function screenshotsOf(repo) {
   const urls = [];
-  const readme = await github(`/repos/${repo}/readme`);
+  const readme = await readmeOf(repo);
   if (readme.status === 200) {
     const text = Buffer.from(readme.body.content ?? "", "base64").toString("utf8");
     const base = readme.body.download_url ?? `https://raw.githubusercontent.com/${repo}/HEAD/README.md`;
@@ -129,9 +156,29 @@ function onRateLimit(state, err) {
   state.reason = err.message;
 }
 
-/** Identity is fresh when it has its year and cover keys and was checked less than IDENTITY_TTL_MS ago. */
-function identityFresh(prev, now) {
-  return Boolean(prev && "year" in prev && "cover" in prev && prev.identifiedAt && now - Date.parse(prev.identifiedAt) < IDENTITY_TTL_MS);
+/**
+ * Version of the cover rule (the stand-in order, the handheld rule, the platform of "other" ports). An entry
+ * without it that shows a libretro box, or no cover, on a pc or "other" port is recomputed once.
+ */
+const ART_RULE = 3;
+
+/** A pc or "other" port whose entry predates ART_RULE and shows a libretro box or no cover: its art is not trusted. */
+function staleStandIn(prev, catalogPlatform) {
+  if (prev.artRule >= ART_RULE) return false;
+  const effective = prev.platform ?? catalogPlatform;
+  // a handheld's box on a port that is not a handheld: the rule of ART_RULE never allowed it
+  if (isHandheldBox(prev.cover) && !HANDHELD.has(effective)) return true;
+  if (effective !== "pc" && effective !== "other") return false;
+  return !prev.cover || String(prev.cover).startsWith(LIBRETRO_BASE);
+}
+
+/** Identity is fresh when it has its year and cover keys, was checked less than IDENTITY_TTL_MS ago, and its art follows ART_RULE. */
+function identityFresh(prev, now, catalogPlatform) {
+  return Boolean(
+    prev && "year" in prev && "cover" in prev && prev.identifiedAt
+    && now - Date.parse(prev.identifiedAt) < IDENTITY_TTL_MS
+    && !staleStandIn(prev, catalogPlatform),
+  );
 }
 
 /** The keys that the identity writes, taken from a previous entry (none when it had none). */
@@ -141,9 +188,18 @@ function identityKeys(src, { games = false } = {}) {
     year: src.year,
     ...(src.sameName ? { sameName: src.sameName } : {}),
     cover: src.cover ?? null,
+    ...(src.coverFrom ? { coverFrom: src.coverFrom } : {}),
     ...(games ? {} : { gameplay: src.gameplay ?? [] }),
+    ...(!games && src.platform ? { platform: src.platform } : {}),
     ...(src.identifiedAt ? { identifiedAt: src.identifiedAt } : {}),
+    ...(src.artRule ? { artRule: src.artRule } : {}),
   };
+}
+
+/** The entry without the keys the art decides: a stand-in cover and the platform it was inferred for. */
+function withoutArtChoice(entry) {
+  const { coverFrom, platform, ...rest } = entry;
+  return rest;
 }
 
 /** Keeps the previous identity on an entry (its art too). Without one, the entry stays as it is. */
@@ -166,12 +222,14 @@ async function identityOf(title, platform, description) {
  * 1. libretro box and snaps for the port's own platform (name match, as before);
  * 2. Steam through the identified game's Steam id; or by exact name when Wikidata has exactly one game of that name,
  *    and that game is identified (or no year is known) and the platform allows Steam;
- * 3. the libretro box of the identified game's other platforms, only on an exact name match.
+ * 3. the libretro box of the identified game's other platforms, only on an exact name match, in coverPlatformOrder
+ *    (never a handheld unless the port is one; a pc or "other" port takes the home consoles first). Its platform is coverFrom.
  * complete is false when a source could not answer, so the caller keeps its previous value.
  */
 async function artFor(title, platform, identity) {
   let cover = null;
   let coverSource = null;
+  let coverFrom = null;
   let gameplay = [];
   let complete = true;
   const chosen = identity.chosen ?? null;
@@ -210,16 +268,14 @@ async function artFor(title, platform, identity) {
   }
 
   if (!cover && chosen) {
-    for (const label of chosen.platforms ?? []) {
-      const pid = platformIdOfLabel(label);
-      const sys = pid ? LIBRETRO_REPOS[pid] : null;
-      if (!sys) continue;
+    for (const pid of coverPlatformOrder(chosen.platforms ?? [], platform)) {
       try {
         const listing = await libretro.listing(pid);
         const name = exactBoxName(listing.boxarts.map(([n]) => n), [chosen.label, title]);
         if (name) {
-          cover = libretroUrl(sys, "Named_Boxarts", name);
+          cover = libretroUrl(LIBRETRO_REPOS[pid], "Named_Boxarts", name);
           coverSource = "libretro-platform";
+          coverFrom = pid;
           break;
         }
       } catch (err) {
@@ -228,16 +284,17 @@ async function artFor(title, platform, identity) {
       }
     }
   }
-  return { cover, coverSource, gameplay, complete };
+  return { cover, coverSource, coverFrom, gameplay, complete };
 }
 
 /** A report row for the verification table: what was stated, what was chosen, and where the cover came from. */
-function reportRow(kind, id, title, platform, identity, art) {
+function reportRow(kind, id, title, platform, identity, art, platformEvidence = null) {
   return {
     kind,
     id,
     title,
     platform,
+    platformEvidence,
     stated: identity.stated,
     source: identity.source,
     year: identity.year,
@@ -245,6 +302,7 @@ function reportRow(kind, id, title, platform, identity, art) {
     chosen: identity.chosen ? { id: identity.chosen.id, label: identity.chosen.label, year: identity.chosen.year } : null,
     cover: art.cover,
     coverSource: art.coverSource,
+    coverFrom: art.coverFrom,
     candidates: (identity.merged ?? []).map((c) => ({ id: c.id, label: c.label, year: c.year, platforms: c.platforms.slice(0, 8), steam: c.steam })),
   };
 }
@@ -254,20 +312,29 @@ function reportRow(kind, id, title, platform, identity, art) {
  * An incomplete answer keeps the previous values, or stores what was found without identifiedAt, so the next run asks again.
  */
 async function withIdentity(entry, port, previous, state, now, rows) {
-  if (identityFresh(previous, now)) return keepIdentity(entry, previous);
+  if (identityFresh(previous, now, port.platform)) return keepIdentity(entry, previous);
   if (state.stopped) return keepIdentity(entry, previous);
   try {
-    const identity = await identityOf(port.title, port.platform, port.description?.en ?? null);
-    const art = await artFor(port.title, port.platform, identity);
-    rows.push(reportRow("port", port.id, port.title, port.platform, identity, art));
+    const description = port.description?.en ?? null;
+    const identity = await identityOf(port.title, port.platform, description);
+    // only an "other" port gets an inferred platform; a platform the catalogue gives is never changed here.
+    // Its README is read only when the port's own words say nothing (the screenshots read the same call).
+    const texts = [port.title, port.repo?.split("/")[1], description];
+    const readme = port.platform === "other" && !pcSourceIn(texts) ? await readmeTextOf(port.repo) : null;
+    const detail = platformDetail({ platform: port.platform, texts, readme, chosen: identity.chosen });
+    const platform = detail.platform;
+    const art = await artFor(port.title, platform, identity);
+    rows.push(reportRow("port", port.id, port.title, platform, identity, art, detail.evidence));
     if (!art.complete && previous && "year" in previous) return keepIdentity(entry, previous);
     return {
-      ...entry,
+      ...withoutArtChoice(entry),
       year: identity.year,
       ...(identity.sameName ? { sameName: identity.sameName } : {}),
       cover: art.cover,
+      ...(art.coverFrom ? { coverFrom: art.coverFrom } : {}),
       gameplay: art.gameplay,
-      ...(art.complete ? { identifiedAt: isoNow(now) } : {}),
+      ...(port.platform === "other" && platform !== "other" ? { platform } : {}),
+      ...(art.complete ? { identifiedAt: isoNow(now), artRule: ART_RULE } : {}),
     };
   } catch (err) {
     if (err instanceof RateLimited) onRateLimit(state, err);
@@ -292,7 +359,7 @@ async function buildPort(port, previous, state, now, rows) {
       // only the screenshots are missing (an entry from before they existed)
       entry = { ...previous, screenshots: await screenshotsOf(port.repo) };
     }
-    const artRead = !identityFresh(previous, now) && !wikidata.stopped && !state.stopped;
+    const artRead = !identityFresh(previous, now, port.platform) && !wikidata.stopped && !state.stopped;
     if (artRead) entry = await withIdentity(entry, port, previous, state, now, rows);
     return { entry, unchanged: true, artRead };
   }
@@ -448,6 +515,7 @@ async function buildApp(app, prev, state, stats, now, rows, overrides) {
         year: identity.year,
         ...(identity.sameName ? { sameName: identity.sameName } : {}),
         cover: art.cover,
+        ...(art.coverFrom ? { coverFrom: art.coverFrom } : {}),
       });
     } catch (err) {
       complete = false;
@@ -482,9 +550,15 @@ function applyOverride(raw, overrides) {
   const entry = raw.year ? clean : raw;
   if (!overrides || !Object.prototype.hasOwnProperty.call(overrides, entry.id)) return entry;
   const o = overrides[entry.id];
-  if (o === null || typeof o === "string") return { ...entry, cover: o };
+  // a hand cover is not a stand-in: the computed coverFrom goes with the computed cover
+  if (o === null || typeof o === "string") {
+    const copy = { ...entry, cover: o };
+    delete copy.coverFrom;
+    return copy;
+  }
   // { cover, year, title }: the hand knows which game it is, so it is not ambiguous any more
   const { sameName, ...rest } = entry;
+  if ("cover" in o) delete rest.coverFrom;
   return { ...rest, ...o };
 }
 

@@ -235,6 +235,31 @@ export function steamCoverUrl(appId) {
   return `https://cdn.cloudflare.steamstatic.com/steam/apps/${appId}/library_600x900.jpg`;
 }
 
+/** The store browse call for one app's assets. No API key. */
+export function steamBrowseUrl(appId) {
+  const input = {
+    ids: [{ appid: Number(appId) }],
+    context: { language: "english", country_code: "US" },
+    data_request: { include_assets: true },
+  };
+  return `https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=${encodeURIComponent(JSON.stringify(input))}`;
+}
+
+/**
+ * The library capsule of an app from a store browse answer: the 2x file, else the 1x one, joined to the store's
+ * asset URL format. Newer apps have their art under a hash, so the old library_600x900.jpg is missing for them.
+ * Only a library_capsule file counts: some apps have "portrait.png" there, a stretched banner, which is not used.
+ * Null when the answer has no capsule for this app.
+ */
+export function steamCapsuleUrl(json, appId) {
+  const item = json?.response?.store_items?.[0];
+  const assets = item?.assets;
+  if (!assets?.asset_url_format || Number(item.id) !== Number(appId)) return null;
+  const file = [assets.library_capsule_2x, assets.library_capsule].find((f) => typeof f === "string" && /(^|\/)library_capsule(_2x)?\.(jpg|png)$/.test(f));
+  if (!file) return null;
+  return `https://shared.steamstatic.com/store_item_assets/${assets.asset_url_format.replace("${FILENAME}", file)}`;
+}
+
 // ---- libretro listing filter ----
 
 /** A file of a libretro folder counts when it is a real PNG of at least LIBRETRO_MIN_BYTES (not a symlink). */

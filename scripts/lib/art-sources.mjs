@@ -2,7 +2,7 @@
 // Matching rules are in art.mjs. Listings are cached in a git-ignored file for LISTING_TTL_MS.
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { listingEntry, steamCoverUrl, steamSearchUrl, pickSteamItem, LIBRETRO_REPOS } from "./art.mjs";
+import { listingEntry, steamBrowseUrl, steamCapsuleUrl, steamCoverUrl, steamSearchUrl, pickSteamItem, LIBRETRO_REPOS } from "./art.mjs";
 
 export const LISTING_TTL_MS = 7 * 24 * 3600 * 1000;
 const STEAM_GAP_MS = 250;
@@ -112,45 +112,72 @@ export function makeSteam({ fetchImpl = fetch, gapMs = STEAM_GAP_MS, sleep = (ms
       const json = await res.json().catch(() => null);
       const item = pickSteamItem(title, json?.items ?? []);
       if (!item) return { url: null, status: "none" };
-      const cdn = steamCoverUrl(item.id);
-      let head;
-      try {
-        head = await fetchImpl(cdn, { method: "HEAD", signal: AbortSignal.timeout(20_000) });
-      } catch {
-        return { url: null, status: "error" };
-      }
-      await head.body?.cancel?.();
-      if (head.status === 429) {
-        stopped = true;
-        return { url: null, status: "stopped" };
-      }
-      const type = head.headers.get("content-type") ?? "";
-      if (head.status === 200 && type.startsWith("image/")) return { url: cdn, status: "found" };
-      return { url: null, status: "none" };
+      return capsuleIn(item.id);
     });
   }
 
-  /** Cover of a known Steam app id (from Wikidata): only the HEAD check, the same status rules as coverFor. */
+  /** Cover of a known Steam app id (from Wikidata). Same status rules as coverFor. */
   async function coverById(appId) {
     if (stopped) return { url: null, status: "stopped" };
     return turn(async () => {
       if (stopped) return { url: null, status: "stopped" };
-      const cdn = steamCoverUrl(appId);
-      let head;
-      try {
-        head = await fetchImpl(cdn, { method: "HEAD", signal: AbortSignal.timeout(20_000) });
-      } catch {
-        return { url: null, status: "error" };
-      }
-      await head.body?.cancel?.();
-      if (head.status === 429) {
-        stopped = true;
-        return { url: null, status: "stopped" };
-      }
-      const type = head.headers.get("content-type") ?? "";
-      if (head.status === 200 && type.startsWith("image/")) return { url: cdn, status: "found" };
-      return { url: null, status: "none" };
+      return capsuleIn(appId);
     });
+  }
+
+  /** One HEAD check of an image: "found" for a 200 image, "none" otherwise. A 429 stops Steam; a failed request is "error". */
+  async function headImage(url) {
+    let head;
+    try {
+      head = await fetchImpl(url, { method: "HEAD", signal: AbortSignal.timeout(20_000) });
+    } catch {
+      return "error";
+    }
+    await head.body?.cancel?.();
+    if (head.status === 429) {
+      stopped = true;
+      return "stopped";
+    }
+    const type = head.headers.get("content-type") ?? "";
+    return head.status === 200 && type.startsWith("image/") ? "found" : "none";
+  }
+
+  /** The store's own library capsule of an app (store browse API, then a HEAD check of the file). */
+  async function browseCapsule(appId) {
+    let res;
+    try {
+      res = await fetchImpl(steamBrowseUrl(appId), { headers: { "User-Agent": "ports-catalogue" }, signal: AbortSignal.timeout(20_000) });
+    } catch {
+      return { url: null, status: "error" };
+    }
+    if (res.status === 429) {
+      await res.body?.cancel();
+      stopped = true;
+      return { url: null, status: "stopped" };
+    }
+    if (!res.ok) {
+      await res.body?.cancel();
+      return { url: null, status: "error" };
+    }
+    const json = await res.json().catch(() => null);
+    const url = steamCapsuleUrl(json, appId);
+    if (!url) return { url: null, status: "none" };
+    await sleep(gapMs);
+    const status = await headImage(url);
+    return status === "found" ? { url, status } : { url: null, status };
+  }
+
+  /**
+   * The library capsule of an app, inside one turn: the old library_600x900.jpg when it is there, else the store's
+   * asset (one more request, after the gap). A missing old file is "none" and is not an error.
+   */
+  async function capsuleIn(appId) {
+    const old = steamCoverUrl(appId);
+    const first = await headImage(old);
+    if (first === "found") return { url: old, status: "found" };
+    if (first !== "none") return { url: null, status: first };
+    await sleep(gapMs);
+    return browseCapsule(appId);
   }
 
   return { coverFor, coverById, get stopped() { return stopped; } };
