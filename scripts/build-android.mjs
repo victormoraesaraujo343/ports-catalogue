@@ -1,34 +1,41 @@
 #!/usr/bin/env node
 // Writes android.json: the Android APK of every port (ports-catalogue.json, entries with assets.android)
 // and the multi-game apps (multi-apps.json). The requirements come from the APK itself, read with HTTP
-// Range requests (scripts/lib/apk.mjs); the screenshots come from the port's own repo; the cover and
-// gameplay art come from libretro-thumbnails, and from Steam when libretro has no cover.
+// Range requests (scripts/lib/apk.mjs); the screenshots come from the port's own repo. Each title is first
+// identified in Wikidata (scripts/lib/identify.mjs): its year, or sameName when several games share the name.
+// The cover and gameplay art come from libretro-thumbnails, and from Steam only through the identified game.
+// cover-overrides.json holds the hand-made exceptions; they win over the computed cover.
 // Usage: GITHUB_TOKEN=... node scripts/build-android.mjs
 //
 // Reuse: a port whose release tag and APK URL are unchanged keeps its entry and its APK is not read again.
-// Art is resolved again only when it is missing or older than ART_MAX_AGE_MS (artCheckedAt).
-// A failed port keeps its previous entry. A GitHub rate limit stops every later GitHub fetch; Steam stops
-// on its own 429. The file is still written. updatedAt changes only when the content does.
+// Identity and art are resolved again when missing or older than IDENTITY_TTL_MS (identifiedAt).
+// A failed port keeps its previous entry. A GitHub rate limit stops every later GitHub fetch; Wikidata and
+// Steam have their own limits. The file is still written. updatedAt changes only when the content does.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readApkInfo } from "./lib/apk.mjs";
 import { makeLibretro, makeSteam } from "./lib/art-sources.mjs";
-import { LIBRETRO_REPOS, libretroArt, steamAllowed } from "./lib/art.mjs";
+import { LIBRETRO_REPOS, libretroArt, libretroUrl, steamAllowed } from "./lib/art.mjs";
 import { parseBananaReadme, parsePeanutsGames, parseSwap2Readme } from "./lib/games.mjs";
+import { exactBoxName, identify, platformIdOfLabel } from "./lib/identify.mjs";
 import { pickRelease } from "./lib/releases.mjs";
 import { MAX_REPO_SCREENSHOTS, isGameImageUrl, readmeImages, treeImages } from "./lib/screenshots.mjs";
+import { makeWikidata } from "./lib/wikidata.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const OUT_PATH = resolve(ROOT, "android.json");
-const OVERRIDES_PATH = resolve(ROOT, "cover-overrides.json");
 const CATALOGUE_PATH = resolve(ROOT, "ports-catalogue.json");
 const APPS_PATH = resolve(ROOT, "multi-apps.json");
-const LISTING_CACHE_PATH = resolve(ROOT, ".cache", "libretro-listings.json");
+const OVERRIDES_PATH = resolve(ROOT, "cover-overrides.json");
+const CACHE_DIR = resolve(ROOT, ".cache");
+const LISTING_CACHE_PATH = resolve(CACHE_DIR, "libretro-listings.json");
+const WIKIDATA_CACHE_PATH = resolve(CACHE_DIR, "wikidata.json");
+const REPORT_PATH = resolve(CACHE_DIR, "identity-report.json");
 const CONCURRENCY = 6;
 const SCHEMA = 1;
-const ART_MAX_AGE_MS = 30 * 24 * 3600 * 1000;
+const IDENTITY_TTL_MS = 90 * 24 * 3600 * 1000;
 const token = process.env.GITHUB_TOKEN;
 
 const API_HEADERS = {
@@ -70,6 +77,7 @@ async function github(path) {
 
 const libretro = makeLibretro({ github, cachePath: LISTING_CACHE_PATH });
 const steam = makeSteam();
+const wikidata = makeWikidata({ cachePath: WIKIDATA_CACHE_PATH });
 
 /** The release that gives the APK, as the app picks it (see lib/releases.mjs), or null. */
 async function findRelease(repo, { pattern, channel }) {
@@ -109,10 +117,11 @@ async function screenshotsOf(repo) {
 }
 
 const sameRelease = (a, b) => Boolean(a && b && a.tag === b.tag && a.url === b.url);
+const isoNow = (now) => new Date(now).toISOString().replace(/\.\d{3}Z$/, "Z");
 
-/** Shared state of one run: a GitHub rate limit stops every later GitHub fetch and the art. */
+/** Shared state of one run. A GitHub rate limit stops every later GitHub fetch; wikidataDown stops Wikidata. */
 function makeState() {
-  return { stopped: false, reason: null };
+  return { stopped: false, reason: null, wikidataDown: false };
 }
 
 function onRateLimit(state, err) {
@@ -120,26 +129,63 @@ function onRateLimit(state, err) {
   state.reason = err.message;
 }
 
-/** Art is fresh when the entry has its cover key and was checked less than ART_MAX_AGE_MS ago. */
-function artIsFresh(prev, now) {
-  return Boolean(prev && "cover" in prev && prev.artCheckedAt && now - Date.parse(prev.artCheckedAt) < ART_MAX_AGE_MS);
+/** Identity is fresh when it has its year and cover keys and was checked less than IDENTITY_TTL_MS ago. */
+function identityFresh(prev, now) {
+  return Boolean(prev && "year" in prev && "cover" in prev && prev.identifiedAt && now - Date.parse(prev.identifiedAt) < IDENTITY_TTL_MS);
+}
+
+/** The keys that the identity writes, taken from a previous entry (none when it had none). */
+function identityKeys(src, { games = false } = {}) {
+  if (!src || !("year" in src)) return {};
+  return {
+    year: src.year,
+    ...(src.sameName ? { sameName: src.sameName } : {}),
+    cover: src.cover ?? null,
+    ...(games ? {} : { gameplay: src.gameplay ?? [] }),
+    ...(src.identifiedAt ? { identifiedAt: src.identifiedAt } : {}),
+  };
+}
+
+/** Keeps the previous identity on an entry (its art too). Without one, the entry stays as it is. */
+function keepIdentity(entry, previous) {
+  return { ...entry, ...identityKeys(previous) };
 }
 
 /**
- * Cover and gameplay for one title: libretro first (when the platform has a repo), then Steam for the
- * platforms that allow it. complete is false when a source could not answer (error, Steam 429 or a
- * GitHub limit), so the caller keeps its previous value and asks again next run.
+ * The Wikidata identity of a title: candidates (looked up in prefetch), then the decision from lib/identify.mjs.
+ * Throws when the title was not looked up in this run (budget, or the server stopped): the caller keeps its previous values.
  */
-async function artFor(title, platform) {
+async function identityOf(title, platform, description) {
+  const candidates = wikidata.candidatesOf(title);
+  if (candidates === undefined) throw new Error("not looked up in Wikidata this run");
+  return identify({ title, description, platform, candidates, maxYear: new Date().getFullYear() });
+}
+
+/**
+ * Cover and gameplay of a title, given its identity:
+ * 1. libretro box and snaps for the port's own platform (name match, as before);
+ * 2. Steam through the identified game's Steam id; or by exact name when Wikidata has exactly one game of that name,
+ *    and that game is identified (or no year is known) and the platform allows Steam;
+ * 3. the libretro box of the identified game's other platforms, only on an exact name match.
+ * complete is false when a source could not answer, so the caller keeps its previous value.
+ */
+async function artFor(title, platform, identity) {
   let cover = null;
+  let coverSource = null;
   let gameplay = [];
   let complete = true;
+  const chosen = identity.chosen ?? null;
+  const merged = identity.merged ?? [];
+
   const system = LIBRETRO_REPOS[platform];
   if (system) {
     try {
       const listing = await libretro.listing(platform);
       const art = libretroArt(system, title, listing);
-      cover = art.cover;
+      if (art.cover) {
+        cover = art.cover;
+        coverSource = "libretro";
+      }
       gameplay = art.gameplay;
     } catch (err) {
       if (err instanceof RateLimited) throw err;
@@ -147,51 +193,93 @@ async function artFor(title, platform) {
       console.error(`${title}: libretro listing for ${platform} failed (${err.message})`);
     }
   }
-  if (!cover && steamAllowed(platform)) {
+
+  const oneGameOfName = merged.length === 1 && (chosen !== null || identity.year === null);
+  if (!cover && chosen?.steam) {
+    const s = await steam.coverById(chosen.steam);
+    if (s.url) {
+      cover = s.url;
+      coverSource = "steam-id";
+    } else if (s.status === "stopped" || s.status === "error") complete = false;
+  } else if (!cover && oneGameOfName && steamAllowed(platform)) {
     const s = await steam.coverFor(title);
-    if (s.status === "error") console.error(`${title}: Steam lookup failed, asked again next run`);
-    if (s.status === "stopped" || s.status === "error") complete = false;
-    cover = s.url;
+    if (s.url) {
+      cover = s.url;
+      coverSource = "steam-name";
+    } else if (s.status === "stopped" || s.status === "error") complete = false;
   }
-  return { cover, gameplay, complete };
+
+  if (!cover && chosen) {
+    for (const label of chosen.platforms ?? []) {
+      const pid = platformIdOfLabel(label);
+      const sys = pid ? LIBRETRO_REPOS[pid] : null;
+      if (!sys) continue;
+      try {
+        const listing = await libretro.listing(pid);
+        const name = exactBoxName(listing.boxarts.map(([n]) => n), [chosen.label, title]);
+        if (name) {
+          cover = libretroUrl(sys, "Named_Boxarts", name);
+          coverSource = "libretro-platform";
+          break;
+        }
+      } catch (err) {
+        if (err instanceof RateLimited) throw err;
+        complete = false;
+      }
+    }
+  }
+  return { cover, coverSource, gameplay, complete };
+}
+
+/** A report row for the verification table: what was stated, what was chosen, and where the cover came from. */
+function reportRow(kind, id, title, platform, identity, art) {
+  return {
+    kind,
+    id,
+    title,
+    platform,
+    stated: identity.stated,
+    source: identity.source,
+    year: identity.year,
+    sameName: identity.sameName ?? null,
+    chosen: identity.chosen ? { id: identity.chosen.id, label: identity.chosen.label, year: identity.chosen.year } : null,
+    cover: art.cover,
+    coverSource: art.coverSource,
+    candidates: (identity.merged ?? []).map((c) => ({ id: c.id, label: c.label, year: c.year, platforms: c.platforms.slice(0, 8), steam: c.steam })),
+  };
 }
 
 /**
- * Art of a port's entry. Keeps the previous art while it is fresh; otherwise resolves it. If the answer is
- * incomplete and the entry had no cover yet, it stores what was found without artCheckedAt, so the next run asks again.
+ * Identity and art of a port's entry. Kept while fresh; otherwise resolved. Wikidata failing keeps the previous values.
+ * An incomplete answer keeps the previous values, or stores what was found without identifiedAt, so the next run asks again.
  */
-async function withArt(entry, port, previous, state, now) {
-  if (artIsFresh(previous, now)) {
-    return { ...entry, cover: previous.cover, gameplay: previous.gameplay, artCheckedAt: previous.artCheckedAt };
-  }
-  if (state.stopped) {
-    return previous && "cover" in previous ? { ...entry, cover: previous.cover, gameplay: previous.gameplay ?? [], ...(previous.artCheckedAt ? { artCheckedAt: previous.artCheckedAt } : {}) } : entry;
-  }
+async function withIdentity(entry, port, previous, state, now, rows) {
+  if (identityFresh(previous, now)) return keepIdentity(entry, previous);
+  if (state.stopped) return keepIdentity(entry, previous);
   try {
-    const art = await artFor(port.title, port.platform);
-    if (!art.complete && previous && "cover" in previous) {
-      return { ...entry, cover: previous.cover, gameplay: previous.gameplay ?? [], ...(previous.artCheckedAt ? { artCheckedAt: previous.artCheckedAt } : {}) };
-    }
+    const identity = await identityOf(port.title, port.platform, port.description?.en ?? null);
+    const art = await artFor(port.title, port.platform, identity);
+    rows.push(reportRow("port", port.id, port.title, port.platform, identity, art));
+    if (!art.complete && previous && "year" in previous) return keepIdentity(entry, previous);
     return {
       ...entry,
+      year: identity.year,
+      ...(identity.sameName ? { sameName: identity.sameName } : {}),
       cover: art.cover,
       gameplay: art.gameplay,
-      ...(art.complete ? { artCheckedAt: new Date(now).toISOString().replace(/\.\d{3}Z$/, "Z") } : {}),
+      ...(art.complete ? { identifiedAt: isoNow(now) } : {}),
     };
   } catch (err) {
-    if (err instanceof RateLimited) {
-      onRateLimit(state, err);
-      return previous && "cover" in previous ? { ...entry, cover: previous.cover, gameplay: previous.gameplay ?? [], ...(previous.artCheckedAt ? { artCheckedAt: previous.artCheckedAt } : {}) } : entry;
-    }
-    console.error(`${port.id}: art kept (${err.message})`);
-    return previous && "cover" in previous ? { ...entry, cover: previous.cover, gameplay: previous.gameplay ?? [], ...(previous.artCheckedAt ? { artCheckedAt: previous.artCheckedAt } : {}) } : entry;
+    if (err instanceof RateLimited) onRateLimit(state, err);
+    else console.error(`${port.id}: identity kept (${err.message})`);
+    return keepIdentity(entry, previous);
   }
 }
 
 /**
- * One port. Returns { entry, unchanged } or { skip }. Throws on an error, so the caller keeps the previous entry.
+ * One port. Returns { entry, unchanged, artRead } or { skip }. Throws on an error, so the caller keeps the previous entry.
  */
-async function buildPort(port, previous, state, now) {
+async function buildPort(port, previous, state, now, rows) {
   const release = await findRelease(port.repo, { pattern: port.assets.android.pattern, channel: port.channel ?? "latest" });
   if (!release) return { skip: "no release with a matching APK" };
 
@@ -204,8 +292,8 @@ async function buildPort(port, previous, state, now) {
       // only the screenshots are missing (an entry from before they existed)
       entry = { ...previous, screenshots: await screenshotsOf(port.repo) };
     }
-    if (!artIsFresh(previous, now) && !state.stopped) entry = await withArt(entry, port, previous, state, now);
-    const artRead = !artIsFresh(previous, now) && !state.stopped;
+    const artRead = !identityFresh(previous, now) && !wikidata.stopped && !state.stopped;
+    if (artRead) entry = await withIdentity(entry, port, previous, state, now, rows);
     return { entry, unchanged: true, artRead };
   }
 
@@ -239,8 +327,8 @@ async function buildPort(port, previous, state, now) {
     },
   };
   if (screenshots !== undefined) entry.screenshots = screenshots;
-  entry = await withArt(entry, port, previous, state, now);
-  return { entry, unchanged: false };
+  entry = await withIdentity(entry, port, previous, state, now, rows);
+  return { entry, unchanged: false, artRead: true };
 }
 
 /** Runs `fn` over `items`, at most `limit` at a time. No new item starts once `state.stopped` is set. */
@@ -265,12 +353,18 @@ function readJson(path, fallback) {
   }
 }
 
+/** Entries from before this version may carry the old artCheckedAt key; it is dropped. */
+function cleanEntry(entry) {
+  const { artCheckedAt, ...rest } = entry;
+  return rest;
+}
+
 /**
  * One multi-game app. The APK gives package, abis, minSdk and release; the hand values win where set
  * (package for an app with no APK, ramGb), and minSdk is the larger of the hand value and the APK's.
- * Each game gets a cover (libretro, then Steam), kept while the app's artCheckedAt is fresh.
+ * Each game gets its year and cover, kept while the app's identifiedAt is fresh and the game has them.
  */
-async function buildApp(app, prev, state, stats, now) {
+async function buildApp(app, prev, state, stats, now, rows, overrides) {
   let release = prev?.release ?? null;
   let apkPackage = prev?.package ?? null;
   let abis = prev?.abis ?? [];
@@ -327,37 +421,42 @@ async function buildApp(app, prev, state, stats, now) {
     }
   }
 
-  // covers: kept while the app's artCheckedAt is fresh; a game that has no cover yet is always resolved
-  const artFresh = Boolean(prev?.artCheckedAt && now - Date.parse(prev.artCheckedAt) < ART_MAX_AGE_MS);
+  // identity of each game: kept while the app's identifiedAt is fresh and the game has its keys
+  const appFresh = Boolean(prev?.identifiedAt && now - Date.parse(prev.identifiedAt) < IDENTITY_TTL_MS);
   const prevGames = new Map((prev?.games ?? []).map((g) => [g.id, g]));
-  let artComplete = true;
+  if (!appFresh) await wikidata.prefetch(games.map((g) => g.name));
+  let complete = true;
   const resolved = [];
   for (const game of games) {
     const old = prevGames.get(game.id);
-    if (old && "cover" in old && artFresh) {
-      resolved.push({ ...game, cover: old.cover });
+    if (appFresh && old && "year" in old && "cover" in old) {
+      resolved.push({ ...game, ...identityKeys(old, { games: true }) });
       continue;
     }
-    if (state.stopped) {
-      resolved.push(old && "cover" in old ? { ...game, cover: old.cover } : game);
-      artComplete = false;
+    if (state.stopped || wikidata.stopped) {
+      resolved.push({ ...game, ...identityKeys(old, { games: true }) });
+      complete = false;
       continue;
     }
     try {
-      const art = await artFor(game.name, app.platform);
-      if (!art.complete) artComplete = false;
-      resolved.push(!art.complete && old && "cover" in old ? { ...game, cover: old.cover } : { ...game, cover: art.cover });
+      const identity = await identityOf(game.name, app.platform, null);
+      const art = await artFor(game.name, app.platform, identity);
+      rows.push(reportRow("game", game.id, game.name, app.platform, identity, art));
+      if (!art.complete) complete = false;
+      resolved.push({
+        ...game,
+        year: identity.year,
+        ...(identity.sameName ? { sameName: identity.sameName } : {}),
+        cover: art.cover,
+      });
     } catch (err) {
+      complete = false;
       if (err instanceof RateLimited) onRateLimit(state, err);
-      else console.error(`${app.id}/${game.id}: cover kept (${err.message})`);
-      artComplete = false;
-      resolved.push(old && "cover" in old ? { ...game, cover: old.cover } : game);
+      else console.error(`${app.id}/${game.id}: identity kept (${err.message})`);
+      resolved.push({ ...game, ...identityKeys(old, { games: true }) });
     }
   }
-  games = resolved;
-  const artCheckedAt = artComplete && games.every((g) => "cover" in g)
-    ? new Date(now).toISOString().replace(/\.\d{3}Z$/, "Z")
-    : (prev?.artCheckedAt ?? null);
+  games = resolved.map((g) => applyOverride(g, overrides));
 
   return {
     id: app.id,
@@ -372,37 +471,46 @@ async function buildApp(app, prev, state, stats, now) {
     release,
     launch,
     games,
-    artCheckedAt,
+    ...(complete && games.length ? { identifiedAt: isoNow(now) } : prev?.identifiedAt ? { identifiedAt: prev.identifiedAt } : {}),
   };
+}
+
+/** A hand-made cover (cover-overrides.json, by id) wins over the computed one; null means "no cover". */
+function applyOverride(entry, overrides) {
+  if (!overrides || !Object.prototype.hasOwnProperty.call(overrides, entry.id)) return entry;
+  return { ...entry, cover: overrides[entry.id] };
 }
 
 async function main() {
   if (!token) console.error("GITHUB_TOKEN is not set: GitHub allows only 60 API calls per hour");
-  mkdirSync(dirname(LISTING_CACHE_PATH), { recursive: true });
+  mkdirSync(CACHE_DIR, { recursive: true });
   const now = Date.now();
   const catalogue = JSON.parse(readFileSync(CATALOGUE_PATH, "utf8"));
   const apps = readJson(APPS_PATH, []);
+  const overrides = readJson(OVERRIDES_PATH, {});
   const previous = readJson(OUT_PATH, { ports: {}, apps: [] });
   const previousPorts = previous.ports ?? {};
   const previousApps = new Map((previous.apps ?? []).map((a) => [a.id, a]));
 
   const state = makeState();
-  const stats = { read: 0, unchanged: 0, skipped: 0, keptAfterError: 0, failed: [], notVisited: 0, artResolved: 0 };
+  const rows = [];
+  const stats = { read: 0, unchanged: 0, skipped: 0, keptAfterError: 0, failed: [], notVisited: 0, identityResolved: 0 };
   const failureReasons = {};
 
   const androidPorts = catalogue.ports.filter((p) => p.assets?.android);
+  await wikidata.prefetch(androidPorts.map((p) => p.title));
   const built = new Map();
   await forEachLimited(androidPorts, CONCURRENCY, state, async (port) => {
     const prev = previousPorts[port.id];
     try {
-      const result = await buildPort(port, prev, state, now);
+      const result = await buildPort(port, prev, state, now, rows);
       if (result.skip) {
         stats.skipped += 1;
         console.log(`${port.id}: skipped (${result.skip})`);
         return;
       }
-      built.set(port.id, result.entry);
-      if (result.artRead) stats.artResolved += 1;
+      built.set(port.id, cleanEntry(result.entry));
+      if (result.artRead) stats.identityResolved += 1;
       if (result.unchanged) stats.unchanged += 1;
       else {
         stats.read += 1;
@@ -414,7 +522,7 @@ async function main() {
         return;
       }
       if (prev) {
-        built.set(port.id, prev);
+        built.set(port.id, cleanEntry(prev));
         stats.keptAfterError += 1;
       }
       stats.failed.push(`${port.id}: ${err.message}`);
@@ -426,41 +534,39 @@ async function main() {
   // Catalogue order, so the file does not change order between runs. A port not visited keeps its previous entry.
   const ports = {};
   for (const port of androidPorts) {
-    if (built.has(port.id)) ports[port.id] = built.get(port.id);
+    if (built.has(port.id)) ports[port.id] = applyOverride({ id: port.id, ...built.get(port.id) }, overrides);
     else if (previousPorts[port.id]) {
-      ports[port.id] = previousPorts[port.id];
+      ports[port.id] = applyOverride({ id: port.id, ...cleanEntry(previousPorts[port.id]) }, overrides);
       stats.notVisited += 1;
     }
   }
+  for (const p of Object.values(ports)) delete p.id;
 
   const appList = [];
   for (const app of apps) {
     try {
-      appList.push(await buildApp(app, previousApps.get(app.id), state, stats, now));
+      appList.push(await buildApp(app, previousApps.get(app.id), state, stats, now, rows, overrides));
     } catch (err) {
       stats.failed.push(`${app.id}: ${err.message}`);
       if (previousApps.has(app.id)) appList.push(previousApps.get(app.id));
     }
   }
 
-  libretro.save();
-
-  // hand corrections: a remake or reboot can have exactly the same name as the original
-  for (const [id, cover] of Object.entries(readJson(OVERRIDES_PATH, {}))) if (ports[id]) ports[id].cover = cover;
+  wikidata.save();
+  writeFileSync(REPORT_PATH, `${JSON.stringify({ at: isoNow(now), rows }, null, 1)}\n`);
 
   const body = JSON.stringify({ schema: SCHEMA, ports, apps: appList });
   const previousBody = JSON.stringify({ schema: previous.schema, ports: previous.ports, apps: previous.apps });
   const changed = body !== previousBody;
-  const updatedAt = changed || !previous.updatedAt
-    ? new Date(now).toISOString().replace(/\.\d{3}Z$/, "Z")
-    : previous.updatedAt;
+  const updatedAt = changed || !previous.updatedAt ? isoNow(now) : previous.updatedAt;
   writeFileSync(OUT_PATH, `${JSON.stringify({ schema: SCHEMA, updatedAt, ports, apps: appList }, null, 2)}\n`);
 
   if (state.stopped) console.error(`GitHub rate limit reached (${state.reason}): the later fetches were not made, previous data kept.`);
+  if (wikidata.stopped) console.error(`Wikidata stopped (${wikidata.stats.stoppedBy}): the titles left kept their previous identity.`);
   if (steam.stopped) console.error("Steam answered 429: the rest of the Steam lookups were skipped; they run again next time.");
   console.log(`Ports in file: ${Object.keys(ports).length} of ${androidPorts.length} with an Android asset`);
   console.log(`  APK read now: ${stats.read}, unchanged: ${stats.unchanged}, skipped (no matching release): ${stats.skipped}, previous entry kept after an error: ${stats.keptAfterError}, not visited: ${stats.notVisited}`);
-  console.log(`  ports whose art was resolved this run: ${stats.artResolved}`);
+  console.log(`  ports whose identity was resolved this run: ${stats.identityResolved}`);
   if (Object.keys(failureReasons).length) console.log(`  port failures by reason: ${JSON.stringify(failureReasons)}`);
   if (stats.failed.length) console.log(`  failed (port or app): ${stats.failed.length}`);
   console.log(`Apps: ${appList.length}`);

@@ -42,7 +42,7 @@ Covers are matched by name, so a remake with the same name as the original can b
 
 Its `apps` list comes from `multi-apps.json`, a hand-edited list of apps that run many games (Peanuts Native, Swap2-Native, Banana Native). Each entry gives the page, platform, `ramGb` and the minimum Android version by hand; the package, `abis` and release come from the APK when there is one, and the games come from the app's own game list (`parser` names the reader in `scripts/build-android.mjs`). `"{package}"` in `launch.class` is replaced by the APK's package. `minSdk` is the larger of the hand value and the APK's.
 
-Art: `cover` and `gameplay` (up to 5 images) of each port come from [libretro-thumbnails](https://github.com/libretro-thumbnails) (box art, snaps and title screen, matched by name the way the Android app matches them). Platforms without a libretro repo, and the consoles listed in `STEAM_FOR_CONSOLE` (PS2, PS4, Xbox, Xbox 360, PSP) when libretro has no cover, use the Steam store, but only for an exact name match: the cover is the Steam library art. Each entry has `artCheckedAt`; the art is resolved again after 30 days. The libretro listings are cached in `.cache/` (git-ignored). Apps' games have a `cover` too.
+Art: `cover` and `gameplay` (up to 5 images) of each port come from [libretro-thumbnails](https://github.com/libretro-thumbnails) (box art, snaps and title screen, matched by name the way the Android app matches them). Platforms without a libretro repo, and the consoles listed in `STEAM_FOR_CONSOLE` (PS2, PS4, Xbox, Xbox 360, PSP) when libretro has no cover, use the Steam store, but only for an exact name match: the cover is the Steam library art. Each entry has `artCheckedAt`; the art is resolved again after 30 days. Identity: each title is looked up in Wikidata (one batched SPARQL query per 40 titles, 5 minutes per run at most) to get the year of the game the port is based on (`year`, from the stated year, the candidates and the platform; never a Steam date). When several different games share the name and the year cannot be told, `year` is null and `sameName` lists their years. `cover-overrides.json` holds the hand-made covers that the rules cannot decide. The libretro listings are cached in `.cache/` (git-ignored). Apps' games have a `cover` too.
 
 The APK reader is `scripts/lib/apk.mjs`, tested in `scripts/lib/apk.test.mjs`.
 
@@ -65,7 +65,7 @@ The APK reader is `scripts/lib/apk.mjs`, tested in `scripts/lib/apk.test.mjs`.
 | `scripts/validate.mjs` | Checks both JSON files. Pass a path to check one file. |
 | `scripts/lib/heuristics.mjs` | Pure helpers (platform map, candidate rules, asset patterns, merge). Tested in `scripts/lib/heuristics.test.mjs`. |
 | `scripts/lib/github-sources.mjs` | Pure helpers for the GitHub sources (accept and deny rules, release pick, titles, platform tokens). Tested in `scripts/lib/github-sources.test.mjs`. |
-| `scripts/lib/apk.mjs`, `releases.mjs`, `screenshots.mjs`, `games.mjs`, `art.mjs` | Pure helpers for `android.json` (APK zip and manifest, release pick, README images, game lists, cover matching). Tested in the matching `*.test.mjs`. `scripts/lib/art-sources.mjs` does the libretro and Steam requests. |
+| `scripts/lib/apk.mjs`, `releases.mjs`, `screenshots.mjs`, `games.mjs`, `art.mjs`, `identify.mjs` | Pure helpers for `android.json` (APK zip and manifest, release pick, README images, game lists, cover matching). Tested in the matching `*.test.mjs`. `scripts/lib/art-sources.mjs` does the libretro and Steam requests. |
 
 To run the daily steps yourself:
 

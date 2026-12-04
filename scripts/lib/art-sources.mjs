@@ -130,5 +130,28 @@ export function makeSteam({ fetchImpl = fetch, gapMs = STEAM_GAP_MS, sleep = (ms
     });
   }
 
-  return { coverFor, get stopped() { return stopped; } };
+  /** Cover of a known Steam app id (from Wikidata): only the HEAD check, the same status rules as coverFor. */
+  async function coverById(appId) {
+    if (stopped) return { url: null, status: "stopped" };
+    return turn(async () => {
+      if (stopped) return { url: null, status: "stopped" };
+      const cdn = steamCoverUrl(appId);
+      let head;
+      try {
+        head = await fetchImpl(cdn, { method: "HEAD", signal: AbortSignal.timeout(20_000) });
+      } catch {
+        return { url: null, status: "error" };
+      }
+      await head.body?.cancel?.();
+      if (head.status === 429) {
+        stopped = true;
+        return { url: null, status: "stopped" };
+      }
+      const type = head.headers.get("content-type") ?? "";
+      if (head.status === 200 && type.startsWith("image/")) return { url: cdn, status: "found" };
+      return { url: null, status: "none" };
+    });
+  }
+
+  return { coverFor, coverById, get stopped() { return stopped; } };
 }
