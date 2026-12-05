@@ -74,3 +74,8 @@ test("images inside the game's own resources are not screenshots, and leave an o
   assert.equal(keepsImage(`${raw}/main/anything/shown/in/readme.png`), true);
   assert.equal(keepsImage("https://github.com/user-attachments/assets/00fa9b4a"), true);
 });
+
+test("charts of stars and of contributors are not game images", () => {
+  assert.equal(isGameImageUrl("https://api.star-history.com/chart?repos=a/b&type=date"), false);
+  assert.equal(isGameImageUrl("https://contrib.rocks/image?repo=a/b"), false);
+});

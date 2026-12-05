@@ -9,7 +9,7 @@ const IMG_TAG = /<img\b[^>]*>/gi;
 const SRC_ATTR = /(?<![\w-])src\s*=\s*["']([^"']+)["']/i;
 const ALT_ATTR = /(?<![\w-])alt\s*=\s*["']([^"']*)["']/i;
 const BLOB_GITHUB = /^https:\/\/github\.com\/([^/]+)\/([^/]+)\/(?:blob|raw)\/([^/?#]+)\/([^?#]+)/;
-const BADGE_MARKS = ["shields.io", "badge", "appveyor", "travis-ci", "codecov", "/actions/workflows/"];
+const BADGE_MARKS = ["shields.io", "star-history.com", "contrib.rocks", "badge", "appveyor", "travis-ci", "codecov", "/actions/workflows/"];
 /** Store art, not a screenshot: the Play Store feature graphic. */
 const STORE_ART_MARKS = ["featuregraphic"];
 const SVG_QUERY = /[?&]svg(=|&|$)/i;
