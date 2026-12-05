@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-05T00:31:24Z",
+  "updatedAt": "2026-12-05T01:34:38Z",
   "ports": {
     "00-evan-shattered-pixel-dungeon": {
       "package": "com.shatteredpixel.shatteredpixeldungeon",
@@ -53,7 +53,11 @@
         "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Titles/007%20-%20From%20Russia%20with%20Love%20(USA).png"
       ],
       "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "007FRWL",
+        "saves": "port"
+      }
     },
     "1nsec-naruto-the-broken-bond-android-port": {
       "package": "org.brokenbond.port",
@@ -1004,7 +1008,10 @@
       "year": 2002,
       "identifiedAt": "2026-12-04T16:25:20Z",
       "platform": "xbox",
-      "artRule": 2
+      "artRule": 2,
+      "gameFolder": {
+        "path": "BMX3X"
+      }
     },
     "bonfire-of-ds-1-and-ds-2-sot-fs": {
       "package": "com.dfdx047.bonfire",
@@ -1181,7 +1188,10 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
       "platform": "pc",
-      "title": "BioShock"
+      "title": "BioShock",
+      "gameFolder": {
+        "path": "BioShock/game"
+      }
     },
     "buckdroid-roulette": {
       "package": "com.buckdroid.roulette",
@@ -1690,7 +1700,11 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
       "platform": "pc",
-      "title": "Crashday Redline Edition"
+      "title": "Crashday Redline Edition",
+      "gameFolder": {
+        "path": "Crashday/game",
+        "saves": "elsewhere"
+      }
     },
     "cerulean": {
       "package": "dev.lgpe.port",
@@ -1934,7 +1948,11 @@
       "gameplay": [],
       "year": 2006,
       "identifiedAt": "2026-12-04T02:05:36Z",
-      "coverFrom": "wii"
+      "coverFrom": "wii",
+      "gameFolder": {
+        "path": "NFSCARBON",
+        "saves": "port"
+      }
     },
     "codepdbh-nfscarbonpc-androidevolved": {
       "package": "com.nfscarbon.androidevolved",
@@ -1957,7 +1975,10 @@
       "gameplay": [],
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
-      "platform": "pc"
+      "platform": "pc",
+      "gameFolder": {
+        "path": "nfsc"
+      }
     },
     "codepdbh-nfsmw-android": {
       "package": "com.nfsmw.android",
@@ -1980,7 +2001,11 @@
       "year": 2005,
       "identifiedAt": "2026-12-04T16:25:20Z",
       "platform": "xbox360",
-      "artRule": 2
+      "artRule": 2,
+      "gameFolder": {
+        "path": "nsfmw-androidevolved",
+        "saves": "port"
+      }
     },
     "codepdbh-nfsmwpc-recompiled": {
       "package": "com.nfsmw.androidevolved",
@@ -2002,7 +2027,10 @@
       "cover": "https://images.launchbox-app.com/8ca700f3-ef48-4905-88b2-439b5b71dfe1.png",
       "gameplay": [],
       "identifiedAt": "2026-12-04T16:34:23Z",
-      "artRule": 3
+      "artRule": 3,
+      "gameFolder": {
+        "path": "nfsmw"
+      }
     },
     "codepdbh-nfsu2-recompiled": {
       "package": "com.nfsu2.androidevolved",
@@ -2031,7 +2059,10 @@
       "gameplay": [],
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
-      "platform": "pc"
+      "platform": "pc",
+      "gameFolder": {
+        "path": "nfsu2"
+      }
     },
     "compalarios18-mh4ultimatedc": {
       "package": "io.github.compalarios18.mh4u",
@@ -2184,7 +2215,10 @@
       "cover": null,
       "gameplay": [],
       "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "Darkwatch"
+      }
     },
     "dcurrent-openbor": {
       "package": "org.openbor.engine",
@@ -2431,7 +2465,10 @@
       "cover": null,
       "gameplay": [],
       "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "redahm/game"
+      }
     },
     "dfdx047-dragon-burst": {
       "package": "com.dfdx047.dragonburst",
@@ -3290,12 +3327,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v2026.12.03.1",
-        "publishedAt": "2026-12-04T13:28:03Z",
-        "url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.03.1/xenogears-pc-2026.12.03.1-android-arm64-v8a.apk",
-        "size": 41750236,
-        "versionName": "2026.12.03.1",
-        "versionCode": 2026120301
+        "tag": "v2026.12.04.0",
+        "publishedAt": "2026-12-05T01:16:35Z",
+        "url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.04.0/xenogears-pc-2026.12.04.0-android-arm64-v8a.apk",
+        "size": 43236320,
+        "versionName": "2026.12.04.0",
+        "versionCode": 2026120400
       },
       "screenshots": [
         "https://raw.githubusercontent.com/EtherAura/xenogears-pc/main/docs/img/clip-readme.webp",
@@ -3414,7 +3451,10 @@
       "year": null,
       "cover": null,
       "gameplay": [],
-      "identifiedAt": "2026-12-04T12:14:18Z"
+      "identifiedAt": "2026-12-04T12:14:18Z",
+      "gameFolder": {
+        "path": "FF-Collection"
+      }
     },
     "ffta-wear-os": {
       "package": "com.fftarecomp.port.wear",
@@ -3460,7 +3500,10 @@
       "year": null,
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
-      "platform": "xbox360"
+      "platform": "xbox360",
+      "gameFolder": {
+        "path": "jogos/ForzaHorizon2"
+      }
     },
     "fifastreet-2012": {
       "package": "com.fifastreet.recomp",
@@ -3892,7 +3935,10 @@
         "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Genma%20Onimusha%20(USA).png"
       ],
       "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "GenmaOnimusha"
+      }
     },
     "genrythefox0-project-2099": {
       "package": "org.genry.project2099",
@@ -4277,12 +4323,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.7.1",
-        "publishedAt": "2026-12-04T10:19:23Z",
-        "url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android/releases/download/v0.7.1/GTA2-Recompiled-Android-0.7.1.apk",
-        "size": 82249684,
-        "versionName": "0.7.1",
-        "versionCode": 12
+        "tag": "v0.8.0",
+        "publishedAt": "2026-12-05T01:24:49Z",
+        "url": "https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android/releases/download/v0.8.0/GTA2-Recompiled-Android-0.8.0.apk",
+        "size": 82379448,
+        "versionName": "0.8.0",
+        "versionCode": 13
       },
       "screenshots": [],
       "year": 1999,
@@ -4365,7 +4411,11 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
       "platform": "pc",
-      "title": "Grief Syndrome"
+      "title": "Grief Syndrome",
+      "gameFolder": {
+        "path": "GriefSyndrome/game",
+        "saves": "elsewhere"
+      }
     },
     "gu": {
       "package": "com.mhgu.recomp",
@@ -7112,7 +7162,11 @@
       "cover": null,
       "gameplay": [],
       "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "OpenCrown/dump",
+        "saves": "elsewhere"
+      }
     },
     "nier": {
       "package": "io.github.nierrecomp",
@@ -7136,7 +7190,10 @@
       "identifiedAt": "2026-12-04T16:25:20Z",
       "platform": "switch",
       "artRule": 2,
-      "title": "NieR:Automata"
+      "title": "NieR:Automata",
+      "gameFolder": {
+        "path": "NieR Automata"
+      }
     },
     "nightmare-creatures": {
       "package": "org.nightmarecreatures.port.test",
@@ -7951,7 +8008,11 @@
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/40950/library_600x900.jpg",
       "gameplay": [],
       "year": 2001,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "Stronghold/game",
+        "saves": "elsewhere"
+      }
     },
     "phys-winner-pc-decomp-ut3": {
       "package": "org.ut3.port",
@@ -7972,7 +8033,10 @@
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/13210/library_600x900.jpg",
       "gameplay": [],
       "year": 2007,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "UT3/game"
+      }
     },
     "pillars-of-eternity-complete-edition": {
       "package": "org.pillars.mobile",
@@ -8077,7 +8141,11 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
       "platform": "pc",
-      "title": "Painkiller: Black Edition"
+      "title": "Painkiller: Black Edition",
+      "gameFolder": {
+        "path": "Painkiller/game",
+        "saves": "elsewhere"
+      }
     },
     "pok-mon-let-s-go-pikachu-let-s-go-eevee-let-s-go-recomp": {
       "package": "com.letsgorecomp",
@@ -8236,7 +8304,10 @@
         "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Conflict%20-%20Global%20Terror%20(USA).png"
       ],
       "year": 2005,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "CGT"
+      }
     },
     "power-pudu-egg-of-time": {
       "package": "org.eggoftime",
@@ -8305,7 +8376,10 @@
       "year": 2017,
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/480490/library_600x900.jpg",
       "gameplay": [],
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "Prey_2017"
+      }
     },
     "prince-of-persia-the-sands-of-time": {
       "package": "com.cleverdee.popsot",
@@ -8433,7 +8507,11 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
       "platform": "pc",
-      "title": "Prototype"
+      "title": "Prototype",
+      "gameFolder": {
+        "path": "Prototype",
+        "saves": "folder"
+      }
     },
     "psi29a-d2decomped": {
       "package": "io.github.psi29a.d2decomped",
@@ -8595,7 +8673,11 @@
         "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Titles/Black%20(USA).png"
       ],
       "year": 2006,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "Black",
+        "saves": "port"
+      }
     },
     "ranggacasper-mostwanted-android": {
       "package": "com.racas.mostwanted",
@@ -8623,7 +8705,11 @@
       "year": 2005,
       "identifiedAt": "2026-12-04T16:25:20Z",
       "platform": "xbox",
-      "artRule": 2
+      "artRule": 2,
+      "gameFolder": {
+        "path": "MostWanted",
+        "saves": "folder"
+      }
     },
     "ranggacasper-shaolinmonks-android": {
       "package": "com.racas.shaolinmonks",
@@ -8649,7 +8735,11 @@
         "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Titles/Mortal%20Kombat%20-%20Shaolin%20Monks%20(USA).png"
       ],
       "year": 2005,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "ShaolinMonks",
+        "saves": "port"
+      }
     },
     "rayman-origins": {
       "package": "io.github.belmantegu.raymanpc",
@@ -10529,7 +10619,11 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3,
       "platform": "pc",
-      "title": "The Sims 2"
+      "title": "The Sims 2",
+      "gameFolder": {
+        "path": "Sims2/game",
+        "saves": "elsewhere"
+      }
     },
     "ttom795-lbm-android": {
       "package": "com.tj.legobatman",
@@ -10787,7 +10881,11 @@
       "identifiedAt": "2026-12-04T16:25:20Z",
       "platform": "xbox",
       "artRule": 2,
-      "title": "Need for Speed: Underground 2"
+      "title": "Need for Speed: Underground 2",
+      "gameFolder": {
+        "path": "Underground2",
+        "saves": "folder"
+      }
     },
     "updated-of-descent-ii": {
       "package": "wootbeer.descent2",
@@ -11024,7 +11122,10 @@
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/17390/library_600x900.jpg",
       "gameplay": [],
       "year": 2008,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "Spore"
+      }
     },
     "vita-recomps-ss-delta": {
       "package": "io.github.vitarecomps.ssdelta",
@@ -11749,7 +11850,11 @@
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/881100/library_600x900.jpg",
       "gameplay": [],
       "year": 2019,
-      "identifiedAt": "2026-12-04T02:05:36Z"
+      "identifiedAt": "2026-12-04T02:05:36Z",
+      "gameFolder": {
+        "path": "noitadroid/Noita",
+        "saves": "elsewhere"
+      }
     },
     "zinexda-sonic-r-android": {
       "package": "org.sonicr.android",
@@ -13001,7 +13106,7 @@
           "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/587620/library_600x900.jpg"
         }
       ],
-      "identifiedAt": "2026-12-05T00:31:24Z"
+      "identifiedAt": "2026-12-05T01:34:38Z"
     },
     {
       "id": "swap2-native",
@@ -13099,7 +13204,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-05T00:31:24Z"
+      "identifiedAt": "2026-12-05T01:34:38Z"
     },
     {
       "id": "banana-native",
@@ -13181,7 +13286,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-05T00:31:24Z"
+      "identifiedAt": "2026-12-05T01:34:38Z"
     }
   ]
 }

@@ -23,6 +23,7 @@ import { parseBananaReadme, parsePeanutsGames, parseSwap2Readme } from "./lib/ga
 import { exactBoxName, identify } from "./lib/identify.mjs";
 import { HANDHELD, coverPlatformOrder, isHandheldBox, pcSourceIn, platformDetail, standInOf } from "./lib/platform.mjs";
 import { pickRelease } from "./lib/releases.mjs";
+import { withFolder } from "./lib/folders.mjs";
 import { MAX_REPO_SCREENSHOTS, keepsImage, readmeImages, treeImages } from "./lib/screenshots.mjs";
 import { makeWikidata } from "./lib/wikidata.mjs";
 
@@ -31,6 +32,7 @@ const OUT_PATH = resolve(ROOT, "android.json");
 const CATALOGUE_PATH = resolve(ROOT, "ports-catalogue.json");
 const APPS_PATH = resolve(ROOT, "multi-apps.json");
 const OVERRIDES_PATH = resolve(ROOT, "cover-overrides.json");
+const FOLDERS_PATH = resolve(ROOT, "game-folders.json");
 const CACHE_DIR = resolve(ROOT, ".cache");
 const LISTING_CACHE_PATH = resolve(CACHE_DIR, "libretro-listings.json");
 const WIKIDATA_CACHE_PATH = resolve(CACHE_DIR, "wikidata.json");
@@ -569,6 +571,7 @@ async function main() {
   const catalogue = JSON.parse(readFileSync(CATALOGUE_PATH, "utf8"));
   const apps = readJson(APPS_PATH, []);
   const overrides = readJson(OVERRIDES_PATH, {});
+  const folders = readJson(FOLDERS_PATH, {});
   const previous = readJson(OUT_PATH, { ports: {}, apps: [] });
   const previousPorts = previous.ports ?? {};
   const previousApps = new Map((previous.apps ?? []).map((a) => [a.id, a]));
@@ -627,6 +630,7 @@ async function main() {
     const byHand = overrides[port.id] === null || typeof overrides[port.id] === "string" || "cover" in (overrides[port.id] ?? {});
     const from = entry && !byHand ? standInOf(entry.cover, entry.platform ?? port.platform) : null;
     if (from) entry.coverFrom = from;
+    if (entry) ports[port.id] = withFolder(entry, folders[port.id]);
   }
   for (const p of Object.values(ports)) delete p.id;
 
