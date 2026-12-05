@@ -218,3 +218,10 @@ export function isHandheldBox(cover) {
   if (typeof cover !== "string") return false;
   return [...HANDHELD].some((id) => cover.startsWith(`${LIBRETRO_BASE}/${LIBRETRO_REPOS[id]}/`));
 }
+
+/** The other console a libretro box belongs to (its platform id), when it is not the port's own. Null when it is, or when the cover is not libretro's. */
+export function standInOf(cover, platform) {
+  if (!cover || !platform || platform === "other") return null;
+  const found = Object.keys(LIBRETRO_REPOS).filter((id) => cover.startsWith(`${LIBRETRO_BASE}/${LIBRETRO_REPOS[id]}/`));
+  return found.length === 0 || found.includes(platform) ? null : found[0];
+}

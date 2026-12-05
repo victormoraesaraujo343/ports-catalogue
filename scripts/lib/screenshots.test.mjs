@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { extractImages, isGameImagePath, isGameImageUrl, readmeImages, resolveImage, treeImages } from "./screenshots.mjs";
+import { extractImages, isGameImagePath, isGameImageUrl, keepsImage, readmeImages, resolveImage, treeImages } from "./screenshots.mjs";
 
 const BASE = "https://raw.githubusercontent.com/owner/game/main/README.md";
 
@@ -60,4 +60,17 @@ test("tree images become raw URLs with each path part encoded", () => {
   assert.deepEqual(treeImages("owner/game", ["docs/a b.png", "src/x.png"]), [
     "https://raw.githubusercontent.com/owner/game/HEAD/docs/a%20b.png",
   ]);
+});
+
+test("images inside the game's own resources are not screenshots, and leave an old list too", () => {
+  assert.equal(isGameImagePath("UnleashedRecompResources/images/common/raw/kb_enter_0.png"), false);
+  assert.equal(isGameImagePath("assets/skins/gb_anim/img/a.png"), false);
+  assert.equal(isGameImagePath("win/win32/vs2017/images/a.png"), false);
+  assert.equal(isGameImagePath("docs/images/race.png"), true);
+  assert.equal(isGameImagePath("port/screenshots/race.png"), true);
+  const raw = "https://raw.githubusercontent.com/o/g";
+  assert.equal(keepsImage(`${raw}/HEAD/Res/images/common/raw/kb_enter_0.png`), false);
+  assert.equal(keepsImage(`${raw}/HEAD/docs/a%20b.png`), true);
+  assert.equal(keepsImage(`${raw}/main/anything/shown/in/readme.png`), true);
+  assert.equal(keepsImage("https://github.com/user-attachments/assets/00fa9b4a"), true);
 });

@@ -21,9 +21,9 @@ import { makeLibretro, makeSteam } from "./lib/art-sources.mjs";
 import { LIBRETRO_BASE, LIBRETRO_REPOS, libretroArt, libretroUrl, steamAllowed } from "./lib/art.mjs";
 import { parseBananaReadme, parsePeanutsGames, parseSwap2Readme } from "./lib/games.mjs";
 import { exactBoxName, identify } from "./lib/identify.mjs";
-import { HANDHELD, coverPlatformOrder, isHandheldBox, pcSourceIn, platformDetail } from "./lib/platform.mjs";
+import { HANDHELD, coverPlatformOrder, isHandheldBox, pcSourceIn, platformDetail, standInOf } from "./lib/platform.mjs";
 import { pickRelease } from "./lib/releases.mjs";
-import { MAX_REPO_SCREENSHOTS, isGameImageUrl, readmeImages, treeImages } from "./lib/screenshots.mjs";
+import { MAX_REPO_SCREENSHOTS, keepsImage, readmeImages, treeImages } from "./lib/screenshots.mjs";
 import { makeWikidata } from "./lib/wikidata.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
@@ -354,7 +354,7 @@ async function buildPort(port, previous, state, now, rows) {
     let entry = previous;
     if (Array.isArray(previous.screenshots)) {
       // the same image filter as a fresh read, applied to the kept list (no API call)
-      entry = { ...previous, screenshots: previous.screenshots.filter((u) => isGameImageUrl(u)) };
+      entry = { ...previous, screenshots: previous.screenshots.filter(keepsImage) };
     } else {
       // only the screenshots are missing (an entry from before they existed)
       entry = { ...previous, screenshots: await screenshotsOf(port.repo) };
@@ -620,6 +620,13 @@ async function main() {
       ports[port.id] = applyOverride({ id: port.id, ...cleanEntry(previousPorts[port.id]) }, overrides);
       stats.notVisited += 1;
     }
+  }
+  // a box of another console is marked as a stand-in, so the app can look for a better one; a hand-made cover stays as chosen
+  for (const port of androidPorts) {
+    const entry = ports[port.id];
+    const byHand = overrides[port.id] === null || typeof overrides[port.id] === "string" || "cover" in (overrides[port.id] ?? {});
+    const from = entry && !byHand ? standInOf(entry.cover, entry.platform ?? port.platform) : null;
+    if (from) entry.coverFrom = from;
   }
   for (const p of Object.values(ports)) delete p.id;
 

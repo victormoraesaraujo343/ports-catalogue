@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { consoleInReadme, coverPlatformOrder, inferPlatform, isHandheldBox, platformDetail, pcSourceIn, visibleOpening } from "./platform.mjs";
+import { consoleInReadme, coverPlatformOrder, inferPlatform, isHandheldBox, platformDetail, pcSourceIn, visibleOpening, standInOf } from "./platform.mjs";
 
 /** The first part of the real README of each repo (a copy in testdata/). */
 const readme = (name) => readFileSync(fileURLToPath(new URL(`./testdata/readme-${name}.md`, import.meta.url)), "utf8");
@@ -133,4 +133,13 @@ test("the port's own Windows build is not the source; the console named in the d
   assert.equal(of(["3u", "3u-native", "Monster Hunter 3 Ultimate recompiled to native code for Android and PC."], "Play on Android and on a Windows PC with a controller (PC (Windows))."), "other");
   assert.equal(of(["Painkiller", "x", null], "The original Windows x86 code is recompiled ahead of time."), "pc");
   assert.equal(of(["Zelda", "x", null], "Works with any pad (Xbox, PlayStation)."), "other");
+});
+
+test("a box of another console is a stand-in, whatever the port's console has at libretro", () => {
+  const wii = "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20Unleashed%20(USA).png";
+  assert.equal(standInOf(wii, "xbox360"), "wii");
+  assert.equal(standInOf(wii, "wii"), null);
+  assert.equal(standInOf(wii, "other"), null);
+  assert.equal(standInOf("https://cdn.cloudflare.steamstatic.com/steam/apps/1/library_600x900.jpg", "xbox360"), null);
+  assert.equal(standInOf(null, "xbox360"), null);
 });

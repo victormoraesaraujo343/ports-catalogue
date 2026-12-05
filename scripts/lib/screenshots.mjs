@@ -16,7 +16,12 @@ const SVG_QUERY = /[?&]svg(=|&|$)/i;
 const LOGO_MARKS = ["logo", "icon", "banner", "sponsor", "donate", "discord", "kofi", "ko-fi", "patreon"];
 
 const IMAGE_EXTENSIONS = [".png", ".jpg", ".jpeg", ".webp", ".gif"];
-const IMAGE_FOLDERS = ["screenshot", "screens", "docs/", "media/", "images/", "img/"];
+/** Folders that only hold screens, wherever they are. */
+const SCREEN_FOLDERS = ["screenshot", "screens", "capturas", "shots/"];
+/** Folders that show the project. "images" alone is not one: inside the game's resources it holds keys, letters and menus. */
+const SHOWCASE_START = /^(?:[^/]+\/)?(?:docs?|media|images|img|site|\.github|fastlane|metadata|promo)\//;
+/** Game data and code, even under a showcase folder. */
+const DATA_PARTS = ["/resources/", "/data/", "/datafiles/", "/raw/", "/skins/", "/mods/", "/win32/", "/windows/", "/sys/", "/externals/", "/locale", "/examples/", "/artifacts/", "/achievements/", "/skybox/", "/manual/"];
 const REFUSED_PATH_PARTS = ["icon", "logo", "mipmap", "drawable", "/res/", "badge", "font", "ui/", "sprite", "secondary"];
 /** Third-party code shipped inside the repo: its images are its own docs, not the game's. */
 const VENDORED_PARTS = ["/jni/", "/vendor/", "/third_party/", "/thirdparty/", "/external/", "/deps/", "/node_modules/", "/libs/", "/submodules/"];
@@ -84,9 +89,18 @@ export function readmeImages(markdown, base) {
 export function isGameImagePath(path) {
   const p = path.toLowerCase();
   return IMAGE_EXTENSIONS.some((e) => p.endsWith(e))
-    && IMAGE_FOLDERS.some((f) => p.includes(f))
+    && (SCREEN_FOLDERS.some((f) => p.includes(f)) || SHOWCASE_START.test(p))
+    && !DATA_PARTS.some((d) => `/${p}`.includes(d))
     && !REFUSED_PATH_PARTS.some((r) => `/${p}`.includes(r))
     && !VENDORED_PARTS.some((v) => `/${p}`.includes(v));
+}
+
+const FROM_TREE = /^https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/HEAD\/(.+)$/;
+
+/** An image already in the list still follows today's rules. Those read from the repo tree have the HEAD ref; the others are the README's. */
+export function keepsImage(url) {
+  const m = FROM_TREE.exec(url.split(/[?#]/)[0]);
+  return isGameImageUrl(url) && (!m || isGameImagePath(decodeURIComponent(m[1])));
 }
 
 /** Raw URL of a repo file. `HEAD` is the default branch on raw.githubusercontent.com. */
