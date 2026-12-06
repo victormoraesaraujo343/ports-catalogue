@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-05T16:10:24Z",
+  "updatedAt": "2026-12-06T16:12:22Z",
   "ports": {
     "00-evan-shattered-pixel-dungeon": {
       "package": "com.shatteredpixel.shatteredpixeldungeon",
@@ -536,35 +536,6 @@
       ],
       "year": 1997,
       "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "and-of-zelda-spirit-tracks": {
-      "package": "com.strecomp.st",
-      "minSdk": 26,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.5.7",
-        "publishedAt": "2026-12-02T19:01:23Z",
-        "url": "https://github.com/dguillot-gh/spirit-tracks-recomp/releases/download/v0.5.7/SpiritTracks.apk",
-        "size": 77401022,
-        "versionName": "0.5.7",
-        "versionCode": 483548
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/dguillot-gh/spirit-tracks-recomp/main/docs/images/phone-21x9-minimap.jpg",
-        "https://raw.githubusercontent.com/dguillot-gh/spirit-tracks-recomp/main/docs/images/phone-21x9-cutscene.jpg",
-        "https://raw.githubusercontent.com/dguillot-gh/spirit-tracks-recomp/main/docs/images/phone-two-screen-joined.jpg",
-        "https://raw.githubusercontent.com/dguillot-gh/spirit-tracks-recomp/HEAD/docs/images/phone-21x9-cutscene.jpg",
-        "https://raw.githubusercontent.com/dguillot-gh/spirit-tracks-recomp/HEAD/docs/images/phone-21x9-minimap.jpg"
-      ],
-      "year": null,
-      "cover": null,
-      "gameplay": [],
-      "platform": "ds",
-      "identifiedAt": "2026-12-05T16:10:24Z",
-      "artRule": 3
     },
     "andrewnakas-gtav-recomp": {
       "package": "com.gtavrecomp.app",
@@ -2361,36 +2332,6 @@
       "year": 2014,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "crash-team-racing": {
-      "package": "com.ctrnative.wear",
-      "minSdk": 23,
-      "abis": [
-        "armeabi-v7a",
-        "x86"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.1.0-beta.7.5",
-        "publishedAt": "2026-12-03T14:21:07Z",
-        "url": "https://github.com/gusdslara/ctr-wearos/releases/download/v0.1.0-beta.7.5/ctr-wearos-0.1.0-beta.7.5-watch.apk",
-        "size": 9737007,
-        "versionName": "0.1.0-beta.7.5",
-        "versionCode": 100075
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/gusdslara/ctr-wearos/master/watch_ctr_gyro_demo.png"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/CTR%20-%20Crash%20Team%20Racing%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/CTR%20-%20Crash%20Team%20Racing%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl)%20(EDC).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/CTR%20-%20Crash%20Team%20Racing%20(USA)%20(Beta).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/CTR%20-%20Crash%20Team%20Racing%20(USA)%20(Demo).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Spyro%202%20-%20Ripto's%20Rage!%20_%20Crash%20Team%20Racing%20(USA)%20(Demo).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Titles/CTR%20-%20Crash%20Team%20Racing%20(USA).png"
-      ],
-      "year": 1999,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
     "daid-emptyepsilon": {
       "package": "eu.daid.EmptyEpsilon",
       "minSdk": 16,
@@ -2795,38 +2736,6 @@
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/235460/library_600x900.jpg",
       "gameplay": [],
       "year": 2013,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "dguillot-gh-phantom-hourglass-recomp": {
-      "package": "com.phrecomp.ph",
-      "minSdk": 26,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.4.7",
-        "publishedAt": "2026-12-02T19:02:57Z",
-        "url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/download/v0.4.7/PhantomHourglass.apk",
-        "size": 77555465,
-        "versionName": "0.4.7",
-        "versionCode": 483555
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/dguillot-gh/phantom-hourglass-recomp/main/docs/images/pc-16x9-gpu.jpg",
-        "https://raw.githubusercontent.com/dguillot-gh/phantom-hourglass-recomp/main/docs/images/phone-16x9-compute-4x.png",
-        "https://raw.githubusercontent.com/dguillot-gh/phantom-hourglass-recomp/main/docs/images/pc-menu.jpg",
-        "https://raw.githubusercontent.com/dguillot-gh/phantom-hourglass-recomp/main/docs/images/phone-minimap-temple.jpg",
-        "https://raw.githubusercontent.com/dguillot-gh/phantom-hourglass-recomp/HEAD/docs/images/pc-16x9-gpu.jpg"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(USA)%20(DPAD).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt)%20(Demo)%20(Kiosk).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(USA)%20(DPAD).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(USA)%20(DPAD).png"
-      ],
-      "year": 2007,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
     "diasurgical-devilutionx": {
@@ -3278,28 +3187,6 @@
       "platform": "ps1",
       "artRule": 2
     },
-    "dw-4": {
-      "package": "org.dw4pc.game",
-      "minSdk": 33,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.2.3",
-        "publishedAt": "2026-12-02T20:04:54Z",
-        "url": "https://github.com/Dekirai/DW4_PC/releases/download/v0.2.3/DW4_PC-0.2.3-android-arm64.apk",
-        "size": 12104552,
-        "versionName": "0.48.0",
-        "versionCode": 480000
-      },
-      "screenshots": [],
-      "cover": null,
-      "gameplay": [],
-      "year": null,
-      "identifiedAt": "2026-12-04T16:34:23Z",
-      "artRule": 3
-    },
     "dyzz-srw64-recomp": {
       "package": "org.srw64.game",
       "minSdk": 28,
@@ -3590,30 +3477,6 @@
       ],
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "eukaryot-sonic3air": {
-      "package": "org.eukaryot.sonic3air",
-      "minSdk": 23,
-      "abis": [
-        "arm64-v8a",
-        "armeabi-v7a",
-        "x86",
-        "x86_64"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v26.03.28.0-stable",
-        "publishedAt": "2026-03-28T15:37:07Z",
-        "url": "https://github.com/Eukaryot/sonic3air/releases/download/v26.03.28.0-stable/sonic3air_game.apk",
-        "size": 43770194,
-        "versionName": "26.03.28.0",
-        "versionCode": 1
-      },
-      "screenshots": [],
-      "cover": null,
-      "gameplay": [],
-      "year": 1994,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
     "exult-exult": {
       "package": "info.exult",
       "minSdk": 28,
@@ -3695,29 +3558,6 @@
       "gameFolder": {
         "path": "FF-Collection"
       }
-    },
-    "ffta-wear-os": {
-      "package": "com.fftarecomp.port.wear",
-      "minSdk": 30,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v3.1-wear.5",
-        "publishedAt": "2026-12-03T14:43:08Z",
-        "url": "https://github.com/gusdslara/FFTARecomp-wearOS/releases/download/v3.1-wear.5/FFTARecomp-wearos-arm64.apk",
-        "size": 10037452,
-        "versionName": "3.1-wear.5",
-        "versionCode": 42
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/gusdslara/FFTARecomp-wearOS/main/AndroidPort/android/wear/watch_fftarecomp_demo.png"
-      ],
-      "cover": null,
-      "gameplay": [],
-      "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
     },
     "fh-2": {
       "package": "com.forzahorizon2.android",
@@ -4128,30 +3968,6 @@
         "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Ninja%20Gaiden%20Black%20(USA).png",
         "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Titles/Ninja%20Gaiden%20Black%20(USA).png"
       ],
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "gen1recomp-wearos": {
-      "package": "com.wearports.firered",
-      "minSdk": 30,
-      "abis": [
-        "arm64-v8a",
-        "armeabi-v7a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v1.0.3",
-        "publishedAt": "2026-12-03T16:09:27Z",
-        "url": "https://github.com/gusdslara/gen1recomp-wearos/releases/download/v1.0.3/firered-wearos-1.0.3-watch.apk",
-        "size": 37000878,
-        "versionName": "1.0.3",
-        "versionCode": 10003
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/gusdslara/gen1recomp-wearos/dev/docs/images/watch_firered_controls_demo.png"
-      ],
-      "cover": null,
-      "gameplay": [],
-      "year": null,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
     "genma-onimusha-genma-onimusha-pc-port": {
@@ -5537,37 +5353,6 @@
       "year": null,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "jbcgames-sms-android": {
-      "package": "com.jbcgames.sunshine",
-      "minSdk": 26,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v1.0.0",
-        "publishedAt": "2026-10-07T05:34:36Z",
-        "url": "https://github.com/jbcgames/sms-android/releases/download/v1.0.0/SuperMarioSunshine-v1.0.0-Android.apk",
-        "size": 11223921,
-        "versionName": "1.0.0",
-        "versionCode": 1
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/jbcgames/sms-android/HEAD/docs/images/before-after.jpg",
-        "https://raw.githubusercontent.com/jbcgames/sms-android/HEAD/docs/images/coop-plaza.jpg",
-        "https://raw.githubusercontent.com/jbcgames/sms-android/HEAD/docs/images/delfino-plaza-5x-hd.jpg",
-        "https://raw.githubusercontent.com/jbcgames/sms-android/HEAD/docs/images/gameplay-fludd.jpg"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Super%20Mario%20Sunshine%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Mario%20Sunshine%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Mario%20Sunshine%20(Japan)%20(Rev%201).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Mario%20Sunshine%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Titles/Super%20Mario%20Sunshine%20(USA).png"
-      ],
-      "year": 2002,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
     "jhaizhou-ops-d2r-mobile": {
       "package": "com.xiaoboluo.d2r",
       "minSdk": 31,
@@ -6443,31 +6228,6 @@
       "year": null,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "maniscat2-sm64coopdx": {
-      "package": "com.maniscat2.sm64coopdx",
-      "minSdk": 24,
-      "abis": [
-        "arm64-v8a",
-        "x86_64"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "Av1.5.1",
-        "publishedAt": "2026-06-01T11:14:00Z",
-        "url": "https://github.com/ManIsCat2/sm64coopdx/releases/download/Av1.5.1/sm64coopdx.apk",
-        "size": 155226130,
-        "versionName": "1.5.1",
-        "versionCode": 42
-      },
-      "screenshots": [],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Super%20Mario%2064%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Super%20Mario%2064%20(Europe)%20(En%2CFr%2CDe).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Titles/Super%20Mario%2064%20(USA).png"
-      ],
-      "year": 1996,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
     "marathon": {
       "package": "com.sega.sonic2006",
       "minSdk": 28,
@@ -6658,34 +6418,6 @@
       "year": null,
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3
-    },
-    "metal-gear-solid": {
-      "package": "com.mgsnative.wear",
-      "minSdk": 26,
-      "abis": [],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.2.1",
-        "publishedAt": "2026-12-03T14:26:56Z",
-        "url": "https://github.com/gusdslara/mgsone-recomp-wearos/releases/download/v0.2.1/mgsone-wearos-v0.2.1-phone.apk",
-        "size": 1578121,
-        "versionName": "0.2.1",
-        "versionCode": 5
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/gusdslara/mgsone-recomp-wearos/main/watch_mgs_stealth_demo.png",
-        "https://raw.githubusercontent.com/gusdslara/mgsone-recomp-wearos/HEAD/docs/images/mgsone-header.png"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Metal%20Gear%20Solid%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Metal%20Gear%20Solid%20(Asia)%20(Demo).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Metal%20Gear%20Solid%20(Europe)%20(Demo%201).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Metal%20Gear%20Solid%20(Europe)%20(Demo%202).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Metal%20Gear%20Solid%20(Japan)%20(Demo%201).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Titles/Metal%20Gear%20Solid%20(USA).png"
-      ],
-      "year": 1998,
-      "identifiedAt": "2026-12-04T02:05:36Z"
     },
     "metal-gear-solid-2-hd": {
       "package": "jp.konami.mgs2hd.shield",
@@ -8743,39 +8475,6 @@
       "year": null,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "prototype": {
-      "package": "com.protodroid",
-      "minSdk": 26,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": true,
-      "release": {
-        "tag": "protodroid-v0.15",
-        "publishedAt": "2026-11-03T15:36:19Z",
-        "url": "https://github.com/Nazatric/ProtoDroid/releases/download/protodroid-v0.15/prototype.apk",
-        "size": 59023246,
-        "versionName": "0.15",
-        "versionCode": 15
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/Nazatric/ProtoDroid/main/.github/assets/readme/01-setup-file-access.webp",
-        "https://raw.githubusercontent.com/Nazatric/ProtoDroid/main/.github/assets/readme/02-launcher-ready.webp",
-        "https://raw.githubusercontent.com/Nazatric/ProtoDroid/main/.github/assets/readme/03-gameplay-controls.webp",
-        "https://raw.githubusercontent.com/Nazatric/ProtoDroid/main/.github/assets/readme/04-bink-cutscene.webp"
-      ],
-      "year": 2009,
-      "cover": null,
-      "gameplay": [],
-      "identifiedAt": "2026-12-04T16:34:23Z",
-      "artRule": 3,
-      "platform": "pc",
-      "title": "Prototype",
-      "gameFolder": {
-        "path": "Prototype",
-        "saves": "folder"
-      }
-    },
     "psi29a-d2decomped": {
       "package": "io.github.psi29a.d2decomped",
       "minSdk": 28,
@@ -9032,32 +8731,6 @@
       "identifiedAt": "2026-12-04T16:25:20Z",
       "artRule": 2
     },
-    "re": {
-      "package": "dev.dandelion.store",
-      "minSdk": 24,
-      "abis": [],
-      "vulkan": false,
-      "release": {
-        "tag": "v1.1.0",
-        "publishedAt": "2026-11-10T14:16:27Z",
-        "url": "https://github.com/Nazatric/Re-Port/releases/download/v1.1.0/Re-Port.apk",
-        "size": 5519602,
-        "versionName": "1.1.0",
-        "versionCode": 1001000
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/Nazatric/Re-Port/main/docs/screenshots/home.jpg",
-        "https://raw.githubusercontent.com/Nazatric/Re-Port/main/docs/screenshots/browse.jpg",
-        "https://raw.githubusercontent.com/Nazatric/Re-Port/main/docs/screenshots/game-details.jpg",
-        "https://raw.githubusercontent.com/Nazatric/Re-Port/main/docs/screenshots/profile.jpg",
-        "https://raw.githubusercontent.com/Nazatric/Re-Port/main/docs/screenshots/themes.jpg"
-      ],
-      "year": null,
-      "cover": null,
-      "gameplay": [],
-      "identifiedAt": "2026-12-04T16:34:23Z",
-      "artRule": 3
-    },
     "re-5-steam-version": {
       "package": "com.re5.recompiled",
       "minSdk": 29,
@@ -9166,40 +8839,6 @@
       "year": null,
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3
-    },
-    "retroportingtoolkit-f-zeroforever": {
-      "package": "org.retroporting.fzero",
-      "minSdk": 28,
-      "abis": [
-        "arm64-v8a",
-        "x86_64"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v2.1.0",
-        "publishedAt": "2026-11-17T07:49:19Z",
-        "url": "https://github.com/RetroPortingToolKit/F-ZeroForever/releases/download/v2.1.0/F-Zero-Forever-2.1.0-android.apk",
-        "size": 37666867,
-        "versionName": "2.1.0",
-        "versionCode": 20100
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/RetroPortingToolKit/F-ZeroForever/main/docs/screenshots/11-Bower-Red-Canyon-III.png",
-        "https://raw.githubusercontent.com/RetroPortingToolKit/F-ZeroForever/main/docs/screenshots/12-MAX-Metal-Forest.png",
-        "https://raw.githubusercontent.com/RetroPortingToolKit/F-ZeroForever/main/docs/screenshots/15-CGP-Rainbow-Road.png",
-        "https://raw.githubusercontent.com/RetroPortingToolKit/F-ZeroForever/main/docs/screenshots/16-CGP-Dragon-Bird.png",
-        "https://raw.githubusercontent.com/RetroPortingToolKit/F-ZeroForever/main/docs/screenshots/02-Satellaview-Blue-Thunder.png"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/F-Zero%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/F-Zero%20(Europe).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/F-Zero%20(Japan)%20(En)%20(Virtual%20Console%2C%20Switch%20Online).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/F-Zero%20(Japan)%20(En).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/F-Zero%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Titles/F-Zero%20(USA).png"
-      ],
-      "year": 1990,
-      "identifiedAt": "2026-12-04T02:05:36Z"
     },
     "rodoly-harvestmoonanimalparaderecomp": {
       "package": "io.github.hmaprecomp.animalparade",
@@ -10159,71 +9798,6 @@
       "year": 2005,
       "identifiedAt": "2026-12-04T02:05:36Z",
       "coverFrom": "gamecube"
-    },
-    "super-mario-world": {
-      "package": "net.freyta.smw.wear",
-      "minSdk": 30,
-      "abis": [
-        "arm64-v8a",
-        "armeabi-v7a",
-        "x86",
-        "x86_64"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v1.0.5",
-        "publishedAt": "2026-12-03T14:34:14Z",
-        "url": "https://github.com/gusdslara/smw-wearos/releases/download/v1.0.5/smw-watch-v1.0.5.apk",
-        "size": 20892287,
-        "versionName": "1.0.5",
-        "versionCode": 7
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/gusdslara/smw-wearos/master/docs/watch_smw_jump_demo.png",
-        "https://raw.githubusercontent.com/gusdslara/smw-wearos/master/docs/screenshots/01_title.png",
-        "https://raw.githubusercontent.com/gusdslara/smw-wearos/master/docs/screenshots/06_world_map.png",
-        "https://raw.githubusercontent.com/gusdslara/smw-wearos/master/docs/screenshots/08_running.png",
-        "https://raw.githubusercontent.com/gusdslara/smw-wearos/master/docs/screenshots/10_jump.png"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20World%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20All-Stars%20%2B%20Super%20Mario%20World%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20World%20(Europe)%20(Rev%201).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20World%20(Europe).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20World%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Titles/Super%20Mario%20World%20(USA).png"
-      ],
-      "year": 1990,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "super-monkey-ball-jr": {
-      "package": "com.wearosports.smbjr.wear",
-      "minSdk": 26,
-      "abis": [
-        "arm64-v8a",
-        "armeabi-v7a",
-        "x86_64"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v1.0.4",
-        "publishedAt": "2026-12-03T15:49:59Z",
-        "url": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.4/smbjr-v1.0.4-wearos.apk",
-        "size": 5993587,
-        "versionName": "1.0.4",
-        "versionCode": 104
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/gusdslara/supermonkeyballjr-recomp/main/watch_smbjr_gyro_demo.png"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Monkey%20Ball%20Jr.%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Super%20Monkey%20Ball%20Jr.%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Super%20Monkey%20Ball%20Jr.%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Titles/Super%20Monkey%20Ball%20Jr.%20(USA).png"
-      ],
-      "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
     },
     "super-smash-bros-ultimate": {
       "package": "me.hapke.opensmash",
@@ -11472,38 +11046,6 @@
       "year": 1996,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "war-of-the-monsters": {
-      "package": "com.ps2x.runner",
-      "minSdk": 24,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v1.2.0",
-        "publishedAt": "2026-12-01T13:39:12Z",
-        "url": "https://github.com/moralesrenzo31-dot/WarOfTheMonsters-Android/releases/download/v1.2.0/WarOfTheMonsters-Native.apk",
-        "size": 46159293,
-        "versionName": "1.2.0",
-        "versionCode": 3
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/moralesrenzo31-dot/WarOfTheMonsters-Android/main/docs/cover.png",
-        "https://raw.githubusercontent.com/moralesrenzo31-dot/WarOfTheMonsters-Android/main/docs/screenshots/01_main_menu_drivein.jpg",
-        "https://raw.githubusercontent.com/moralesrenzo31-dot/WarOfTheMonsters-Android/main/docs/screenshots/02_character_select_congar.jpg",
-        "https://raw.githubusercontent.com/moralesrenzo31-dot/WarOfTheMonsters-Android/main/docs/screenshots/03_save_files_adventure.jpg",
-        "https://raw.githubusercontent.com/moralesrenzo31-dot/WarOfTheMonsters-Android/main/docs/screenshots/04_monster_unlocks.jpg"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/War%20of%20the%20Monsters%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Primal%20%2B%20The%20Mark%20of%20Kri%20%2B%20War%20of%20the%20Monsters%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/War%20of%20the%20Monsters%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/War%20of%20the%20Monsters%20(USA)%20(Demo).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/War%20of%20the%20Monsters%20(USA).png"
-      ],
-      "year": 2003,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
     "warecomp": {
       "package": "io.github.wootbeer.warecomp",
       "minSdk": 28,
@@ -11755,28 +11297,6 @@
       "gameplay": [],
       "identifiedAt": "2026-12-04T02:05:36Z",
       "coverFrom": "wii"
-    },
-    "x-droid-360": {
-      "package": "com.udarmolota.xdroid360",
-      "minSdk": 29,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": true,
-      "release": {
-        "tag": "0.1.4",
-        "publishedAt": "2026-12-03T13:35:04Z",
-        "url": "https://github.com/udarmolota/XDroid360/releases/download/0.1.4/xdroid360-launcher-release-0.1.4.apk",
-        "size": 141488477,
-        "versionName": "0.1.4",
-        "versionCode": 14
-      },
-      "screenshots": [],
-      "year": null,
-      "cover": null,
-      "gameplay": [],
-      "identifiedAt": "2026-12-05T16:10:24Z",
-      "artRule": 3
     },
     "xenophobentx-takedawn": {
       "package": "io.github.xenophobentx.takedawn",
@@ -13342,7 +12862,7 @@
           "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/587620/library_600x900.jpg"
         }
       ],
-      "identifiedAt": "2026-12-05T16:10:24Z"
+      "identifiedAt": "2026-12-06T16:12:22Z"
     },
     {
       "id": "swap2-native",
@@ -13440,7 +12960,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-05T16:10:24Z"
+      "identifiedAt": "2026-12-06T16:12:22Z"
     },
     {
       "id": "banana-native",
@@ -13522,7 +13042,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-05T16:10:24Z"
+      "identifiedAt": "2026-12-06T16:12:22Z"
     }
   ]
 }
