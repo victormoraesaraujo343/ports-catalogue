@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-08T18:58:08Z",
+  "updatedAt": "2026-12-09T21:33:31Z",
   "ports": {
     "1nsec-naruto-the-broken-bond-android-port": {
       "package": "org.brokenbond.port",
@@ -721,27 +721,6 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3
     },
-    "banjo-kazooie-nuts-and-bolts": {
-      "package": "org.renut.android",
-      "minSdk": 29,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "0.6.1",
-        "publishedAt": "2026-11-27T06:32:47Z",
-        "url": "https://github.com/Innersargento/Renut-Android/releases/download/0.6.1/renut-0.6.1.apk",
-        "size": 92954436,
-        "versionName": "0.6.1",
-        "versionCode": 7
-      },
-      "screenshots": [],
-      "cover": null,
-      "gameplay": [],
-      "year": null,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
     "better-simpsons-hit-and-run": {
       "package": "com.luisxl15.simpsons",
       "minSdk": 24,
@@ -841,34 +820,6 @@
       "gameplay": [],
       "year": 1997,
       "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "birdman-64": {
-      "package": "app.birdman64",
-      "minSdk": 26,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v1.5.1",
-        "publishedAt": "2026-10-21T10:30:45Z",
-        "url": "https://github.com/NoahVl/Birdman64/releases/download/v1.5.1/Birdman64-android-arm64.apk",
-        "size": 61245551,
-        "versionName": "1.5.1",
-        "versionCode": 10501
-      },
-      "screenshots": [
-        "https://github.com/NoahVl/Birdman64/releases/download/media/hero.jpg",
-        "https://github.com/NoahVl/Birdman64/releases/download/media/split-screen.jpg",
-        "https://github.com/NoahVl/Birdman64/releases/download/media/before-after.jpg",
-        "https://github.com/NoahVl/Birdman64/releases/download/media/rocket-belt-21x9.jpg",
-        "https://github.com/NoahVl/Birdman64/releases/download/media/briefing.jpg"
-      ],
-      "year": null,
-      "cover": null,
-      "gameplay": [],
-      "identifiedAt": "2026-12-05T16:10:24Z",
-      "artRule": 3
     },
     "bithack-principia": {
       "package": "com.bithack.principia",
@@ -3253,38 +3204,6 @@
       "year": 2007,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "fridinator1-safehouse": {
-      "package": "org.safehouse.android",
-      "minSdk": 21,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.4.189",
-        "publishedAt": "2026-12-03T00:23:07Z",
-        "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Android-arm64-v8a.apk",
-        "size": 37593777,
-        "versionName": "0.4.189",
-        "versionCode": 400189
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/FridiNaTor1/SafeHouse/main/docs/images/launcher.png",
-        "https://raw.githubusercontent.com/FridiNaTor1/SafeHouse/main/docs/images/ultrawide-hud-placement.webp",
-        "https://raw.githubusercontent.com/FridiNaTor1/SafeHouse/main/docs/images/keyboard-mouse.jpg",
-        "https://raw.githubusercontent.com/FridiNaTor1/SafeHouse/main/docs/images/high-refresh.jpg",
-        "https://raw.githubusercontent.com/FridiNaTor1/SafeHouse/main/docs/images/pc-extras-carmelita-aim.webp"
-      ],
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sly%20Cooper%20and%20the%20Thievius%20Raccoonus%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Sly%20Cooper%20and%20the%20Thievius%20Raccoonus%20(USA)%20(Demo).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Sly%20Cooper%20and%20the%20Thievius%20Raccoonus%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Sly%20Cooper%20and%20the%20Thievius%20Raccoonus.png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Sly%20Cooper%20and%20the%20Thievius%20Raccoonus%20(USA).png"
-      ],
-      "year": 2002,
-      "identifiedAt": "2026-12-04T02:05:36Z"
-    },
     "fulgernet-repop": {
       "package": "com.fulger.resot",
       "minSdk": 29,
@@ -3901,35 +3820,6 @@
       "platform": "xbox360",
       "artRule": 2
     },
-    "harmonyhoney-rota": {
-      "package": "harmonyhoney.rota",
-      "minSdk": 19,
-      "abis": [
-        "arm64-v8a",
-        "armeabi-v7a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "2026.03.12",
-        "publishedAt": "2026-03-12T06:11:35Z",
-        "url": "https://github.com/HarmonyHoney/ROTA/releases/download/2026.03.12/ROTA.apk",
-        "size": 66528801,
-        "versionName": "1.0",
-        "versionCode": 1
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/HarmonyHoney/ROTA/master4/media/image/assets/main_capsule.png",
-        "https://raw.githubusercontent.com/HarmonyHoney/ROTA/master4/media/image/assets/screens/thumb/1.png",
-        "https://raw.githubusercontent.com/HarmonyHoney/ROTA/master4/media/image/assets/screens/thumb/2.png",
-        "https://raw.githubusercontent.com/HarmonyHoney/ROTA/master4/media/image/assets/screens/thumb/3.png",
-        "https://raw.githubusercontent.com/HarmonyHoney/ROTA/master4/media/image/assets/screens/thumb/4.png"
-      ],
-      "cover": null,
-      "gameplay": [],
-      "year": null,
-      "identifiedAt": "2026-12-04T16:34:23Z",
-      "artRule": 3
-    },
     "harvest-moon-64": {
       "package": "io.github.hm64recomp",
       "minSdk": 28,
@@ -4034,29 +3924,6 @@
       "year": null,
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3
-    },
-    "heavenfall": {
-      "package": "io.github.popzol.heavenfall",
-      "minSdk": 28,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": true,
-      "release": {
-        "tag": "v1.1.1",
-        "publishedAt": "2026-12-02T19:42:51Z",
-        "url": "https://github.com/popzol/heavenfall-recomp-android/releases/download/v1.1.1/Heavenfall-android.apk",
-        "size": 9159347,
-        "versionName": "1.1.1",
-        "versionCode": 10101
-      },
-      "screenshots": [],
-      "cover": null,
-      "gameplay": [],
-      "year": null,
-      "identifiedAt": "2026-12-04T16:25:20Z",
-      "platform": "3ds",
-      "artRule": 2
     },
     "hidden-leaf": {
       "package": "com.dfdx047.hiddenleaf",
@@ -8161,29 +8028,6 @@
       "year": 2008,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "sb-3-utage": {
-      "package": "io.github.dezer04.sb3utage",
-      "minSdk": 29,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": true,
-      "release": {
-        "tag": "v1.0.8",
-        "publishedAt": "2026-12-04T13:19:04Z",
-        "url": "https://github.com/DeZer04/sb3utage-indo/releases/download/v1.0.8/sb3utage-1.0.8-android-arm64.apk",
-        "size": 87183354,
-        "versionName": "1.0.8",
-        "versionCode": 191
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/DeZer04/sb3utage-indo/HEAD/docs/assets/launcher.jpg"
-      ],
-      "year": null,
-      "cover": null,
-      "gameplay": [],
-      "identifiedAt": "2026-12-04T15:27:17Z"
-    },
     "sengoku-basara-2-heroes": {
       "package": "com.shiinobu.basara",
       "minSdk": 29,
@@ -11710,7 +11554,7 @@
           "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/587620/library_600x900.jpg"
         }
       ],
-      "identifiedAt": "2026-12-08T18:58:08Z"
+      "identifiedAt": "2026-12-09T21:33:31Z"
     },
     {
       "id": "swap2-native",
@@ -11808,7 +11652,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-08T18:58:08Z"
+      "identifiedAt": "2026-12-09T21:33:31Z"
     },
     {
       "id": "banana-native",
@@ -11890,7 +11734,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-08T18:58:08Z"
+      "identifiedAt": "2026-12-09T21:33:31Z"
     }
   ]
 }
