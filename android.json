@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T03:02:29Z",
+  "updatedAt": "2026-12-16T17:56:57Z",
   "ports": {
     "100-clean-room": {
       "package": "ch.plum.divinityos2",
@@ -128,12 +128,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.1.0",
-        "publishedAt": "2026-12-16T01:10:21Z",
-        "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.0/batman-arkham-origins-0.1.0.apk",
-        "size": 70270692,
-        "versionName": "0.1.0",
-        "versionCode": 10099
+        "tag": "v0.1.1",
+        "publishedAt": "2026-12-16T17:19:13Z",
+        "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/download/v0.1.1/batman-arkham-origins-0.1.1.apk",
+        "size": 70274788,
+        "versionName": "0.1.1",
+        "versionCode": 10199
       },
       "screenshots": [],
       "year": null,
@@ -150,12 +150,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.1.1",
-        "publishedAt": "2026-12-13T23:38:34Z",
-        "url": "https://github.com/Plastiquewind/RisenRecomp/releases/download/v0.1.1/risen-0.1.1.apk",
-        "size": 60005678,
-        "versionName": "0.1.1",
-        "versionCode": 10199
+        "tag": "v0.1.2",
+        "publishedAt": "2026-12-16T17:18:41Z",
+        "url": "https://github.com/Plastiquewind/RisenRecomp/releases/download/v0.1.2/risen-0.1.2.apk",
+        "size": 60013870,
+        "versionName": "0.1.2",
+        "versionCode": 10299
       },
       "screenshots": [],
       "year": null,
@@ -649,12 +649,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v1.0.1",
-        "publishedAt": "2026-12-16T02:16:35Z",
-        "url": "https://github.com/eendor/amazing-adventures-android/releases/download/v1.0.1/AmazingAdventuresAroundtheWorld-arm.apk",
-        "size": 51152077,
-        "versionName": "1.0.1",
-        "versionCode": 2
+        "tag": "v1.0.2",
+        "publishedAt": "2026-12-16T06:10:56Z",
+        "url": "https://github.com/eendor/amazing-adventures-android/releases/download/v1.0.2/AmazingAdventuresAroundtheWorld-arm.apk",
+        "size": 51164365,
+        "versionName": "1.0.2",
+        "versionCode": 3
       },
       "screenshots": [],
       "year": null,
@@ -936,6 +936,28 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3
     },
+    "banjo-kazooie-nuts-and-bolts": {
+      "package": "org.renut.android",
+      "minSdk": 29,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": false,
+      "release": {
+        "tag": "0.7.1",
+        "publishedAt": "2026-12-16T03:22:33Z",
+        "url": "https://github.com/Innersargento/reNut-Android/releases/download/0.7.1/renut-0.7.1.apk",
+        "size": 94960224,
+        "versionName": "0.7.1",
+        "versionCode": 8
+      },
+      "screenshots": [],
+      "year": null,
+      "cover": null,
+      "gameplay": [],
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
     "barbie-wild-horse-rescue-qilin": {
       "package": "io.github.qilin1066.wildhorserescue.device",
       "minSdk": 33,
@@ -1116,12 +1138,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.4.23",
-        "publishedAt": "2026-12-14T21:33:05Z",
-        "url": "https://github.com/bhuiyah/ff8-recomp-android/releases/download/v0.4.23/FF8Recomp-0.4.23.apk",
-        "size": 110747633,
-        "versionName": "0.4.23",
-        "versionCode": 149
+        "tag": "v0.4.24",
+        "publishedAt": "2026-12-16T17:02:01Z",
+        "url": "https://github.com/bhuiyah/ff8-recomp-android/releases/download/v0.4.24/FF8Recomp-0.4.24.apk",
+        "size": 110762889,
+        "versionName": "0.4.24",
+        "versionCode": 150
       },
       "screenshots": [
         "https://raw.githubusercontent.com/bhuiyah/ff8-recomp-android/main/docs/images/dual-screen-battle.jpg",
@@ -1145,12 +1167,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v1.0.48",
-        "publishedAt": "2026-12-15T20:22:39Z",
-        "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/download/v1.0.48/FF9Recomp-1.0.48.apk",
-        "size": 49099772,
-        "versionName": "1.0.48",
-        "versionCode": 112
+        "tag": "v1.0.49",
+        "publishedAt": "2026-12-16T14:28:52Z",
+        "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/download/v1.0.49/FF9Recomp-1.0.49.apk",
+        "size": 49101916,
+        "versionName": "1.0.49",
+        "versionCode": 113
       },
       "screenshots": [
         "https://raw.githubusercontent.com/bhuiyah/ff9-recomp-android/main/docs/images/dual-screen-field.jpg",
@@ -1291,36 +1313,6 @@
       "gameplay": [],
       "year": 1997,
       "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "black": {
-      "package": "com.black.unofficial",
-      "minSdk": 29,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": true,
-      "release": {
-        "tag": "v3.5",
-        "publishedAt": "2026-10-31T12:36:13Z",
-        "url": "https://github.com/UnknuwProjects/Black-Android/releases/download/v3.5/Black-3.5.apk",
-        "size": 22329322,
-        "versionName": "3.5",
-        "versionCode": 29
-      },
-      "screenshots": [
-        "https://img.youtube.com/vi/x5bczwTuyhw/maxresdefault.jpg"
-      ],
-      "year": 2006,
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Black%20(USA).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Black%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Black%20Stone%20-%20Magic%20%26%20Steel%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Delta%20Force%20-%20Black%20Hawk%20Down%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Ninja%20Gaiden%20Black%20(USA).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Titles/Black%20(USA).png"
-      ],
-      "identifiedAt": "2026-12-16T03:02:29Z",
-      "artRule": 3
     },
     "blue-dragon": {
       "package": "org.reblue.android",
@@ -1516,12 +1508,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.4.13",
-        "publishedAt": "2026-12-14T22:14:32Z",
-        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.13/gen1recomp-0.4.13-android.apk",
-        "size": 46593162,
-        "versionName": "0.4.13",
-        "versionCode": 4013
+        "tag": "v0.4.15",
+        "publishedAt": "2026-12-16T17:45:00Z",
+        "url": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.15/gen1recomp-0.4.15-android.apk",
+        "size": 46595525,
+        "versionName": "0.4.15",
+        "versionCode": 4015
       },
       "screenshots": [
         "https://img.youtube.com/vi/Q87iK8u_52o/maxresdefault.jpg"
@@ -1904,29 +1896,6 @@
         "saves": "elsewhere"
       }
     },
-    "cgt-xbe": {
-      "package": "com.datfooldive.cgt",
-      "minSdk": 29,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": true,
-      "release": {
-        "tag": "v1.0",
-        "publishedAt": "2026-11-16T07:41:22Z",
-        "url": "https://github.com/UnknuwProjects/CGT-XBERecomp/releases/download/v1.0/CGT-XBERecomp-v1.0.apk",
-        "size": 27710621,
-        "versionName": "v1.0",
-        "versionCode": 3
-      },
-      "screenshots": [],
-      "year": null,
-      "cover": null,
-      "gameplay": [],
-      "platform": "xbox",
-      "identifiedAt": "2026-12-16T03:02:29Z",
-      "artRule": 3
-    },
     "chaotix": {
       "package": "org.chaotixrecompiled",
       "minSdk": 26,
@@ -1936,12 +1905,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.16.7",
-        "publishedAt": "2026-12-15T18:51:35Z",
-        "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.7/ChaotixRecompiled-0.16.7-android.apk",
-        "size": 33631064,
-        "versionName": "0.16.7",
-        "versionCode": 75
+        "tag": "v0.17.1",
+        "publishedAt": "2026-12-16T15:47:04Z",
+        "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-android.apk",
+        "size": 34362748,
+        "versionName": "0.17.1",
+        "versionCode": 77
       },
       "screenshots": [
         "https://raw.githubusercontent.com/YuutaTsubasa/ChaotixRecompiled/main/docs/images/issue-181-codes.png",
@@ -2572,12 +2541,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "cdda-experimental-2026-12-15-1745",
-        "publishedAt": "2026-12-15T17:45:22Z",
-        "url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-15-1745/cdda-android-x32-2026-12-15-1745.apk",
-        "size": 369121903,
-        "versionName": "6d6f18f309-dirty",
-        "versionCode": 34374
+        "tag": "cdda-experimental-2026-12-16-0713",
+        "publishedAt": "2026-12-16T07:13:12Z",
+        "url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-16-0713/cdda-android-x32-2026-12-16-0713.apk",
+        "size": 369164383,
+        "versionName": "82b44001b4-dirty",
+        "versionCode": 34377
       },
       "screenshots": [
         "https://raw.githubusercontent.com/CleverRaven/Cataclysm-DDA/master/data/screenshots/ultica-showcase-sep-2021.png",
@@ -2727,6 +2696,34 @@
         "path": "nfsu2"
       }
     },
+    "commonloon102-restunts-bb11": {
+      "package": "org.restunts.android",
+      "minSdk": 21,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": false,
+      "release": {
+        "tag": "v1.4.2",
+        "publishedAt": "2026-12-16T13:54:12Z",
+        "url": "https://github.com/CommonLoon102/restunts-bb11/releases/download/v1.4.2/ChocolateStunts-v1.4.2-android-arm64.apk",
+        "size": 12410781,
+        "versionName": "v1.4.2",
+        "versionCode": 13
+      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/main/screenshot.png",
+        "https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/HEAD/docs/cars/mcmurtry-cockpit-hires.png",
+        "https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/HEAD/docs/cars/mcmurtry-cockpit-left-hires.png",
+        "https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/HEAD/docs/cars/mcmurtry-cockpit-left.png",
+        "https://raw.githubusercontent.com/CommonLoon102/restunts-bb11/HEAD/docs/cars/mcmurtry-cockpit-right-hires.png"
+      ],
+      "year": null,
+      "cover": null,
+      "gameplay": [],
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
     "compalarios18-mh4ultimatedc": {
       "package": "io.github.compalarios18.mh4u",
       "minSdk": 29,
@@ -2818,10 +2815,10 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.3.9",
-        "publishedAt": "2026-12-15T16:46:34Z",
-        "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.9/ctr-rs-android-beta.apk",
-        "size": 86319125,
+        "tag": "v0.3.10",
+        "publishedAt": "2026-12-16T10:50:27Z",
+        "url": "https://github.com/elipp/ctr-rs/releases/download/v0.3.10/ctr-rs-android-beta.apk",
+        "size": 86321701,
         "versionName": "0.1",
         "versionCode": 1
       },
@@ -3265,33 +3262,6 @@
       "gameplay": [],
       "year": 2013,
       "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "dguillot-gh-phantom-tracks": {
-      "package": "com.strecomp.st",
-      "minSdk": 26,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "st-v0.6.3",
-        "publishedAt": "2026-12-14T00:48:40Z",
-        "url": "https://github.com/dguillot-gh/phantom-tracks/releases/download/st-v0.6.3/SpiritTracks.apk",
-        "size": 78091786,
-        "versionName": "0.6.3",
-        "versionCode": 499724
-      },
-      "screenshots": [],
-      "year": 2007,
-      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(USA)%20(DPAD).png",
-      "gameplay": [
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt)%20(Demo)%20(Kiosk).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(USA)%20(DPAD).png",
-        "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Titles/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20(USA)%20(DPAD).png"
-      ],
-      "identifiedAt": "2026-12-10T23:19:36Z",
-      "artRule": 3
     },
     "diablo-iii": {
       "package": "org.diablo3.odin",
@@ -3772,10 +3742,10 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v1.1",
-        "publishedAt": "2026-12-09T14:56:18Z",
-        "url": "https://github.com/aynthor-recomps/dragon-ball-z-infinite-world/releases/download/v1.1/DBZ-Converter-Android.apk",
-        "size": 67341577,
+        "tag": "v1.2",
+        "publishedAt": "2026-12-16T03:50:21Z",
+        "url": "https://github.com/aynthor-recomps/dragon-ball-z-infinite-world/releases/download/v1.2/DBZ-Converter-Android.apk",
+        "size": 67343271,
         "versionName": "1.0",
         "versionCode": 1
       },
@@ -3850,6 +3820,30 @@
       "cover": null,
       "gameplay": [],
       "identifiedAt": "2026-12-10T23:19:36Z",
+      "artRule": 3
+    },
+    "dynomite-deluxe": {
+      "package": "org.popcap.dynomite.recomp",
+      "minSdk": 26,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "vulkan": true,
+      "release": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-16T16:37:46Z",
+        "url": "https://github.com/eendor/dynomite-deluxe-android/releases/download/v1.0.0/DynomiteDeluxe-stretch-arm.apk",
+        "size": 26257786,
+        "versionName": "0.1.0",
+        "versionCode": 1
+      },
+      "screenshots": [],
+      "year": null,
+      "cover": null,
+      "gameplay": [],
+      "platform": "pc",
+      "identifiedAt": "2026-12-16T17:56:57Z",
       "artRule": 3
     },
     "dyzz-srw64-recomp": {
@@ -4075,34 +4069,6 @@
       "year": 2002,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
-    "eendor-battle-realms-recomp": {
-      "package": "org.battlerealms.recomp",
-      "minSdk": 24,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.11.33-recomp",
-        "publishedAt": "2026-12-15T15:07:06Z",
-        "url": "https://github.com/eendor/battle-realms-recomp/releases/download/v0.11.33-recomp/BattleRealmsRecomp-v0.11.33-clean.apk",
-        "size": 86039614,
-        "versionName": "0.11.33-recomp",
-        "versionCode": 51
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/eendor/battle-realms-recomp/master/docs/media/tour.gif",
-        "https://raw.githubusercontent.com/eendor/battle-realms-recomp/master/docs/media/gcash-qr.jpg",
-        "https://raw.githubusercontent.com/eendor/battle-realms-recomp/master/docs/media/main-menu.jpg",
-        "https://raw.githubusercontent.com/eendor/battle-realms-recomp/master/docs/media/skirmish-lobby.jpg",
-        "https://raw.githubusercontent.com/eendor/battle-realms-recomp/master/docs/media/gameplay.jpg"
-      ],
-      "year": 2001,
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1025600/library_600x900.jpg",
-      "gameplay": [],
-      "identifiedAt": "2026-12-15T02:16:19Z",
-      "artRule": 3
-    },
     "eglantine-community-eglantine": {
       "package": "dev.eglantine.eglantine_emulator",
       "minSdk": 33,
@@ -4260,12 +4226,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v2026.12.14.0",
-        "publishedAt": "2026-12-14T15:26:34Z",
-        "url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.14.0/xenogears-pc-2026.12.14.0-android-arm64-v8a.apk",
-        "size": 49916965,
-        "versionName": "2026.12.14.0",
-        "versionCode": 2026121400
+        "tag": "v2026.12.15.0",
+        "publishedAt": "2026-12-16T08:03:06Z",
+        "url": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.15.0/xenogears-pc-2026.12.15.0-android-arm64-v8a.apk",
+        "size": 46852949,
+        "versionName": "2026.12.15.0",
+        "versionCode": 2026121500
       },
       "screenshots": [
         "https://raw.githubusercontent.com/EtherAura/xenogears-pc/main/docs/img/clip-readme.webp",
@@ -4294,9 +4260,9 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "snapshot-v1.13.1.20261215",
-        "publishedAt": "2026-12-15T21:01:57Z",
-        "url": "https://github.com/exult/exult/releases/download/snapshot-v1.13.1.20261215/exult-snapshot-signed.apk",
+        "tag": "snapshot-v1.13.1.20261216",
+        "publishedAt": "2026-12-16T07:45:12Z",
+        "url": "https://github.com/exult/exult/releases/download/snapshot-v1.13.1.20261216/exult-snapshot-signed.apk",
         "size": 72167990,
         "versionName": "1.13.1git (2d5a9a2)",
         "versionCode": 1
@@ -4415,6 +4381,36 @@
         "path": "jogos/ForzaHorizon2"
       }
     },
+    "fifa-street-2": {
+      "package": "Recomp.PrdnID.FifaStreet2",
+      "minSdk": 29,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": true,
+      "release": {
+        "tag": "v0.2.6",
+        "publishedAt": "2026-12-16T11:19:48Z",
+        "url": "https://github.com/PrdnID/FS2-Android/releases/download/v0.2.6/FIFAStreet2-0.2.6.apk",
+        "size": 32427596,
+        "versionName": "0.2.6",
+        "versionCode": 1000000129
+      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/PrdnID/FS2-Android/main/menu.jpg",
+        "https://raw.githubusercontent.com/PrdnID/FS2-Android/main/match.jpg",
+        "https://raw.githubusercontent.com/PrdnID/FS2-Android/main/setting.jpg",
+        "https://raw.githubusercontent.com/PrdnID/FS2-Android/main/credit.jpg"
+      ],
+      "year": 2006,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/FIFA%20Street%202%20(USA).png",
+      "gameplay": [
+        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/FIFA%20Street%202%20(USA).png",
+        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Titles/FIFA%20Street%202%20(USA).png"
+      ],
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
     "final-fantasy-dimensions": {
       "package": "com.ffdimensions.recomp",
       "minSdk": 29,
@@ -4423,12 +4419,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.5.0",
-        "publishedAt": "2026-12-16T02:23:29Z",
-        "url": "https://github.com/ogdanimal/FFDimensions-Recomp/releases/download/v0.5.0/FFDimensions-android-arm64-v0.5.0.apk",
-        "size": 46765438,
-        "versionName": "0.5.0",
-        "versionCode": 500
+        "tag": "v0.5.1",
+        "publishedAt": "2026-12-16T05:48:35Z",
+        "url": "https://github.com/ogdanimal/FFDimensions-Recomp/releases/download/v0.5.1/FFDimensions-android-arm64-v0.5.1.apk",
+        "size": 46769534,
+        "versionName": "0.5.1",
+        "versionCode": 501
       },
       "screenshots": [],
       "year": 2010,
@@ -4656,12 +4652,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v1.3.1",
-        "publishedAt": "2026-12-14T10:43:51Z",
-        "url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.3.1/ReSettlered2-v1.3.1-android-arm64.apk",
-        "size": 71284802,
-        "versionName": "v1.3.1",
-        "versionCode": 146
+        "tag": "v1.3.2",
+        "publishedAt": "2026-12-16T15:42:05Z",
+        "url": "https://github.com/fthomys/ReSettlered2/releases/download/v1.3.2/ReSettlered2-v1.3.2-android-arm64.apk",
+        "size": 71285770,
+        "versionName": "v1.3.2",
+        "versionCode": 156
       },
       "screenshots": [],
       "year": 1996,
@@ -4805,12 +4801,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.4.2",
-        "publishedAt": "2026-12-15T15:35:40Z",
-        "url": "https://github.com/GeigeeTech/AtmaRecomp/releases/download/v0.4.2/AtmaRecomp-0.4.2.apk",
-        "size": 126516475,
-        "versionName": "0.4.2",
-        "versionCode": 15
+        "tag": "v0.5.0",
+        "publishedAt": "2026-12-16T05:27:19Z",
+        "url": "https://github.com/GeigeeTech/AtmaRecomp/releases/download/v0.5.0/AtmaRecomp-0.5.0.apk",
+        "size": 126583639,
+        "versionName": "0.5.0",
+        "versionCode": 16
       },
       "screenshots": [
         "https://raw.githubusercontent.com/GeigeeTech/AtmaRecomp/main/docs/images/companion-party.png",
@@ -5860,6 +5856,30 @@
       "year": 2017,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
+    "iggle-pop-deluxe": {
+      "package": "org.popcap.igglepop.recomp",
+      "minSdk": 26,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "vulkan": true,
+      "release": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-16T16:39:11Z",
+        "url": "https://github.com/eendor/iggle-pop-deluxe-android/releases/download/v1.0.0/IgglePopDeluxe-r6-stretch-skip-arm.apk",
+        "size": 31086549,
+        "versionName": "1.0.0",
+        "versionCode": 1
+      },
+      "screenshots": [],
+      "year": null,
+      "cover": null,
+      "gameplay": [],
+      "platform": "pc",
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
     "iirg4x-mp6-native-port": {
       "package": "com.mp6.game",
       "minSdk": 28,
@@ -6011,12 +6031,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.9.11",
-        "publishedAt": "2026-12-15T04:57:28Z",
-        "url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.11/Pokemon-XD-PC-0.9.11-android.apk",
-        "size": 121664393,
-        "versionName": "0.9.11",
-        "versionCode": 91100
+        "tag": "v0.9.12",
+        "publishedAt": "2026-12-16T04:24:10Z",
+        "url": "https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port/releases/download/v0.9.12/Pokemon-XD-PC-0.9.12-android.apk",
+        "size": 122369012,
+        "versionName": "0.9.12",
+        "versionCode": 91200
       },
       "screenshots": [],
       "year": 2005,
@@ -6027,28 +6047,6 @@
         "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Titles/Pokemon%20XD%20-%20Gale%20of%20Darkness%20(USA).png"
       ],
       "identifiedAt": "2026-12-04T02:05:36Z"
-    },
-    "innersargento-renut-android": {
-      "package": "org.renut.android",
-      "minSdk": 29,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "0.7.0",
-        "publishedAt": "2026-12-05T21:49:51Z",
-        "url": "https://github.com/Innersargento/reNut-Android/releases/download/0.7.0/renut-0.7.0.apk",
-        "size": 94379108,
-        "versionName": "0.7.0",
-        "versionCode": 8
-      },
-      "screenshots": [],
-      "year": 2008,
-      "cover": null,
-      "gameplay": [],
-      "identifiedAt": "2026-12-16T03:02:29Z",
-      "artRule": 3
     },
     "isledecomp-isle-portable": {
       "package": "org.legoisland.isle",
@@ -6272,11 +6270,11 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v2.4",
-        "publishedAt": "2026-12-16T00:59:56Z",
-        "url": "https://github.com/james2doyle/ffta-recomp/releases/download/v2.4/FFTARecomp-v2.4-android-arm64-v8a.apk",
-        "size": 35622459,
-        "versionName": "2.4",
+        "tag": "v2.4.1",
+        "publishedAt": "2026-12-16T15:48:38Z",
+        "url": "https://github.com/james2doyle/ffta-recomp/releases/download/v2.4.1/FFTARecomp-v2.4.1-android-arm64-v8a.apk",
+        "size": 35622463,
+        "versionName": "2.4.1",
         "versionCode": 3
       },
       "screenshots": [],
@@ -6547,6 +6545,30 @@
       "identifiedAt": "2026-12-04T16:34:23Z",
       "artRule": 3
     },
+    "jonathandc64-soulbrandt": {
+      "package": "org.soulbrandt.app",
+      "minSdk": 33,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": false,
+      "release": {
+        "tag": "v0.2.3-pre.1",
+        "publishedAt": "2026-12-16T11:52:21Z",
+        "url": "https://github.com/JonathanDC64/Soulbrandt/releases/download/v0.2.3-pre.1/Soulbrandt-0.2.3-pre.1-android.apk",
+        "size": 39052416,
+        "versionName": "0.2.3-pre.1",
+        "versionCode": 3101
+      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/JonathanDC64/Soulbrandt/master/assets/brand/soulbrandt-title.webp"
+      ],
+      "year": 2009,
+      "cover": null,
+      "gameplay": [],
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
     "joolace-t5-jool-black-ops-recomp": {
       "package": "com.joolace.t5jool",
       "minSdk": 29,
@@ -6716,12 +6738,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v2.2.7.1",
-        "publishedAt": "2026-12-08T05:12:30Z",
-        "url": "https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/download/v2.2.7.1/SvR2011-Android-v2.2.7.1.apk",
-        "size": 97659453,
-        "versionName": "2.2.7.1",
-        "versionCode": 202071
+        "tag": "v2.2.8",
+        "publishedAt": "2026-12-16T14:32:53Z",
+        "url": "https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/download/v2.2.8/SvR2011-Android-v2.2.8.apk",
+        "size": 97905213,
+        "versionName": "2.2.8",
+        "versionCode": 202085
       },
       "screenshots": [
         "https://raw.githubusercontent.com/KaikoClanworth1/wwe-svr2011-pc/main/docs/screenshots/title.jpg",
@@ -7052,12 +7074,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v1.0.138",
-        "publishedAt": "2026-12-09T14:36:18Z",
-        "url": "https://github.com/klark231/mhrise-recomp/releases/download/v1.0.138/mhriseport-v1.0.138.apk",
-        "size": 6831431,
-        "versionName": "1.0.138",
-        "versionCode": 1000138
+        "tag": "v1.0.139",
+        "publishedAt": "2026-12-16T11:30:00Z",
+        "url": "https://github.com/klark231/mhrise-recomp/releases/download/v1.0.139/mhriseport-v1.0.139.apk",
+        "size": 7036231,
+        "versionName": "1.0.139",
+        "versionCode": 1000139
       },
       "screenshots": [],
       "year": 2021,
@@ -7161,11 +7183,11 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.7.0",
-        "publishedAt": "2026-12-09T16:50:02Z",
-        "url": "https://github.com/kvse/dsr-native/releases/download/v0.7.0/dsr-loader-v0.7.0.apk",
-        "size": 9321228,
-        "versionName": "0.1.623",
+        "tag": "v0.7.1",
+        "publishedAt": "2026-12-16T04:12:01Z",
+        "url": "https://github.com/kvse/dsr-native/releases/download/v0.7.1/dsr-loader-v0.7.1.apk",
+        "size": 9561869,
+        "versionName": "0.1.644",
         "versionCode": 1000
       },
       "screenshots": [
@@ -7342,12 +7364,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v5.0.1.ports.6.1",
-        "publishedAt": "2026-12-14T19:43:20Z",
-        "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.6.1/2Ship-Android-v5.0.1.ports.6.1.apk",
-        "size": 38688417,
-        "versionName": "5.0.1.ports.6.1",
-        "versionCode": 5001061
+        "tag": "v5.0.1.ports.7",
+        "publishedAt": "2026-12-16T15:28:11Z",
+        "url": "https://github.com/linkzenic/2ship2harkinian-Ports/releases/download/v5.0.1.ports.7/2Ship-Android-v5.0.1.ports.7.apk",
+        "size": 38722425,
+        "versionName": "5.0.1.ports.7",
+        "versionCode": 5001070
       },
       "screenshots": [
         "https://raw.githubusercontent.com/linkzenic/2ship2harkinian-Ports/HEAD/docs/poweredbylus.darkmode.png",
@@ -7366,12 +7388,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v1.8",
-        "publishedAt": "2026-12-16T02:25:15Z",
-        "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.8/LittleBigPlanet.apk",
-        "size": 75384575,
-        "versionName": "1.8",
-        "versionCode": 21
+        "tag": "v1.9",
+        "publishedAt": "2026-12-16T10:46:32Z",
+        "url": "https://github.com/aynthor-recomps/littlebigplanet-vita/releases/download/v1.9/LittleBigPlanet.apk",
+        "size": 75413247,
+        "versionName": "1.9",
+        "versionCode": 22
       },
       "screenshots": [
         "https://raw.githubusercontent.com/aynthor-recomps/littlebigplanet-vita/main/docs/images/hero.jpg",
@@ -7421,10 +7443,10 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v0.5.9-android-preview.4",
-        "publishedAt": "2026-12-10T20:30:55Z",
-        "url": "https://github.com/lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-/releases/download/v0.5.9-android-preview.4/HulkRecompiled-v0.5.9-android-preview.4-arm64-debug.apk",
-        "size": 79446088,
+        "tag": "v0.5.9-android-preview.5",
+        "publishedAt": "2026-12-16T07:53:02Z",
+        "url": "https://github.com/lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-/releases/download/v0.5.9-android-preview.5/HulkRecompiled-v0.5.9-android-preview.5-arm64-debug.apk",
+        "size": 79658030,
         "versionName": "0.1-android",
         "versionCode": 1
       },
@@ -7630,12 +7652,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v1.4.8-android.1",
-        "publishedAt": "2026-12-16T00:26:10Z",
-        "url": "https://github.com/machinebreak/mk9-lauta/releases/download/v1.4.8-android.1/mk9-lauta-v1.4.8-android.1-android-arm64.apk",
-        "size": 58577868,
-        "versionName": "1.4.8-android.1",
-        "versionCode": 1040801
+        "tag": "v1.4.8-android.3",
+        "publishedAt": "2026-12-16T13:12:32Z",
+        "url": "https://github.com/machinebreak/mk9-lauta/releases/download/v1.4.8-android.3/mk9-lauta-v1.4.8-android.3-android-arm64.apk",
+        "size": 61272692,
+        "versionName": "1.4.8-android.3",
+        "versionCode": 1040803
       },
       "screenshots": [
         "https://raw.githubusercontent.com/machinebreak/mk9-lauta/main/docs/assets/pelea-online.jpg",
@@ -7789,12 +7811,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.3.27",
-        "publishedAt": "2026-12-12T17:21:32Z",
-        "url": "https://github.com/mario910/buzz-quizworld-recomp/releases/download/v0.3.27/BuzzSetup-android-arm64.apk",
-        "size": 81954616,
-        "versionName": "0.3.27",
-        "versionCode": 3027
+        "tag": "v0.3.29",
+        "publishedAt": "2026-12-16T16:01:34Z",
+        "url": "https://github.com/mario910/buzz-quizworld-recomp/releases/download/v0.3.29/BuzzSetup-android-arm64.apk",
+        "size": 81979192,
+        "versionName": "0.3.29",
+        "versionCode": 3029
       },
       "screenshots": [
         "https://raw.githubusercontent.com/mario910/buzz-quizworld-recomp/main/docs/screenshots/us-point-builder.jpg",
@@ -7978,12 +8000,12 @@
       "abis": [],
       "vulkan": false,
       "release": {
-        "tag": "v0.2.1",
-        "publishedAt": "2026-12-03T14:26:56Z",
-        "url": "https://github.com/gusdslara/mgsone-recomp-wearos/releases/download/v0.2.1/mgsone-wearos-v0.2.1-phone.apk",
-        "size": 1578121,
-        "versionName": "0.2.1",
-        "versionCode": 5
+        "tag": "v0.2.2",
+        "publishedAt": "2026-12-16T14:07:29Z",
+        "url": "https://github.com/gusdslara/mgsone-recomp-wearos/releases/download/v0.2.2/mgsone-wearos-v0.2.2-phone.apk",
+        "size": 1542073,
+        "versionName": "0.2.2",
+        "versionCode": 6
       },
       "screenshots": [
         "https://raw.githubusercontent.com/gusdslara/mgsone-recomp-wearos/main/watch_mgs_stealth_demo.png",
@@ -8509,12 +8531,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v2.0.0-unstable.10",
-        "publishedAt": "2026-12-16T01:55:14Z",
-        "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.0.0-unstable.10/SuperMetroid-Rebirth-android-arm64.apk",
-        "size": 50505640,
-        "versionName": "2.0.0-unstable.10",
-        "versionCode": 193
+        "tag": "v2.0.0",
+        "publishedAt": "2026-12-16T17:32:17Z",
+        "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.0.0/SuperMetroid-Rebirth-android-arm64.apk",
+        "size": 50490320,
+        "versionName": "2.0.0",
+        "versionCode": 206
       },
       "screenshots": [
         "https://raw.githubusercontent.com/MrJackSpade/SuperMetroidDecomp/main/docs/images/rebirth-landing-site.png",
@@ -8675,6 +8697,30 @@
       "year": 2009,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
+    "mystery-p-i-collection": {
+      "package": "org.popcap.mysterypi.recomp",
+      "minSdk": 26,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "vulkan": true,
+      "release": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-16T07:34:32Z",
+        "url": "https://github.com/eendor/mystery-pi-android/releases/download/v1.0.0/MysteryPICollection-arm.apk",
+        "size": 199630708,
+        "versionName": "1.0.0",
+        "versionCode": 1
+      },
+      "screenshots": [],
+      "year": null,
+      "cover": null,
+      "gameplay": [],
+      "platform": "pc",
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
     "mystical-ninja-starring-goemon": {
       "package": "com.goemon64.recomp",
       "minSdk": 28,
@@ -8738,12 +8784,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.12.4",
-        "publishedAt": "2026-12-12T20:04:15Z",
-        "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.4/ico-pc-v0.12.4-android.apk",
-        "size": 20346956,
-        "versionName": "v0.12.4",
-        "versionCode": 12756
+        "tag": "v0.12.5",
+        "publishedAt": "2026-12-15T12:28:59Z",
+        "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-android.apk",
+        "size": 20679005,
+        "versionName": "v0.12.5",
+        "versionCode": 12878
       },
       "screenshots": [],
       "year": null,
@@ -8840,12 +8886,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v1.3",
-        "publishedAt": "2026-11-26T07:24:13Z",
-        "url": "https://github.com/Nezara/OpenCrown-PC/releases/download/v1.3/OpenCrownMobile-v1.9.5-beta-arm64.apk",
-        "size": 13711336,
-        "versionName": "1.9.5",
-        "versionCode": 15
+        "tag": "v1.4",
+        "publishedAt": "2026-12-15T11:47:57Z",
+        "url": "https://github.com/Nezara/OpenCrown-PC/releases/download/v1.4/OpenCrownMobile-v1.9.6-beta-arm64.apk",
+        "size": 13993966,
+        "versionName": "1.9.6",
+        "versionCode": 16
       },
       "screenshots": [
         "https://raw.githubusercontent.com/Nezara/OpenCrown-PC/main/docs/img/launcher-online.jpg",
@@ -8854,9 +8900,9 @@
         "https://raw.githubusercontent.com/Nezara/OpenCrown-PC/HEAD/docs/img/launcher-game.jpg",
         "https://raw.githubusercontent.com/Nezara/OpenCrown-PC/HEAD/docs/img/launcher-online.jpg"
       ],
+      "year": null,
       "cover": null,
       "gameplay": [],
-      "year": null,
       "identifiedAt": "2026-12-04T02:05:36Z",
       "gameFolder": {
         "path": "OpenCrown/dump",
@@ -8941,6 +8987,28 @@
       "identifiedAt": "2026-12-10T23:19:36Z",
       "artRule": 3
     },
+    "notquite28-gravity-rush-recomp": {
+      "package": "com.gravityport.app.bootstrap",
+      "minSdk": 29,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": true,
+      "release": {
+        "tag": "bootstrap-v0.4.1",
+        "publishedAt": "2026-12-13T00:31:38Z",
+        "url": "https://github.com/notquite28/gravity-rush-recomp/releases/download/bootstrap-v0.4.1/gravity-rush-bootstrap-arm64.apk",
+        "size": 91417591,
+        "versionName": "0.4.1",
+        "versionCode": 14
+      },
+      "screenshots": [],
+      "year": 2012,
+      "cover": null,
+      "gameplay": [],
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
     "nsmbu-recomp-nsmbu-recomp": {
       "package": "org.nsmbrecomp.nsmbu",
       "minSdk": 33,
@@ -8949,12 +9017,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.14.0",
-        "publishedAt": "2026-12-13T21:55:21Z",
-        "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-android-arm64.apk",
-        "size": 138314198,
-        "versionName": "0.14.0",
-        "versionCode": 128
+        "tag": "v0.15.1",
+        "publishedAt": "2026-12-15T22:25:11Z",
+        "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.1/NSMBU-v0.15.1-android-arm64.apk",
+        "size": 138430026,
+        "versionName": "0.15.1",
+        "versionCode": 134
       },
       "screenshots": [],
       "year": 2012,
@@ -9003,17 +9071,17 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.12.1",
-        "publishedAt": "2026-12-01T20:37:17Z",
-        "url": "https://github.com/Nycolazs/ProjectDodo/releases/download/v0.12.1/ACNHRecomp-v0.12.1-android.apk",
-        "size": 97454926,
-        "versionName": "0.12.1",
-        "versionCode": 1201
+        "tag": "v0.13.0",
+        "publishedAt": "2026-12-15T17:19:58Z",
+        "url": "https://github.com/Nycolazs/ProjectDodo/releases/download/v0.13.0/ACNHRecomp-v0.13.0-android.apk",
+        "size": 100634385,
+        "versionName": "0.13.0",
+        "versionCode": 1300
       },
       "screenshots": [],
+      "year": 2020,
       "cover": null,
       "gameplay": [],
-      "year": 2020,
       "identifiedAt": "2026-12-04T02:05:36Z"
     },
     "nycolazs-windwakerhd-android-plus": {
@@ -9140,6 +9208,35 @@
       "cover": null,
       "gameplay": [],
       "identifiedAt": "2026-12-04T16:34:23Z",
+      "artRule": 3
+    },
+    "open-grimdawn": {
+      "package": "org.opengrimdawn.android",
+      "minSdk": 29,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": true,
+      "release": {
+        "tag": "v1.0.6",
+        "publishedAt": "2026-12-16T06:54:05Z",
+        "url": "https://github.com/Mokomis/open-grimdawn-android/releases/download/v1.0.6/open-grimdawn-v1.0.6.apk",
+        "size": 116582681,
+        "versionName": "1.0.6",
+        "versionCode": 8
+      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/Mokomis/open-grimdawn-android/main/docs/screenshots/gameplay_crucible.png",
+        "https://raw.githubusercontent.com/Mokomis/open-grimdawn-android/main/docs/screenshots/setup_installer.png",
+        "https://raw.githubusercontent.com/Mokomis/open-grimdawn-android/main/docs/screenshots/imgui_settings.png",
+        "https://raw.githubusercontent.com/Mokomis/open-grimdawn-android/main/docs/screenshots/crash_report.png",
+        "https://raw.githubusercontent.com/Mokomis/open-grimdawn-android/main/docs/screenshots/lan_multiplayer.png"
+      ],
+      "year": null,
+      "cover": null,
+      "gameplay": [],
+      "platform": "pc",
+      "identifiedAt": "2026-12-16T17:56:57Z",
       "artRule": 3
     },
     "open-rune": {
@@ -9371,12 +9468,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "v1.0.1",
-        "publishedAt": "2026-12-14T18:12:18Z",
-        "url": "https://github.com/Deez-coder/ori-blind-forest-android-port/releases/download/v1.0.1/Ori-BF-Port-1.0.1.apk",
-        "size": 40392625,
-        "versionName": "1.0.1",
-        "versionCode": 24
+        "tag": "v1.0.2",
+        "publishedAt": "2026-12-15T13:29:35Z",
+        "url": "https://github.com/Deez-coder/ori-blind-forest-android-port/releases/download/v1.0.2/Ori-BF-Port-1.0.2.apk",
+        "size": 40816213,
+        "versionName": "1.0.2",
+        "versionCode": 28
       },
       "screenshots": [],
       "year": null,
@@ -9386,26 +9483,57 @@
       "identifiedAt": "2026-12-15T02:16:19Z",
       "artRule": 3
     },
-    "ortarecomp": {
-      "package": "io.github.wootbeer.ortarecomp",
-      "minSdk": 30,
+    "original-xbox-halo-2": {
+      "package": "org.halo2recomp.game",
+      "minSdk": 33,
       "abis": [
         "arm64-v8a"
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.1.17",
-        "publishedAt": "2026-12-03T22:42:02Z",
-        "url": "https://github.com/wootbeer/ortarecomp/releases/download/v0.1.17/OrtaRecomp-v0.1.17-android.apk",
-        "size": 19758065,
-        "versionName": "0.1.17",
-        "versionCode": 117
+        "tag": "v1.2.2",
+        "publishedAt": "2026-12-16T07:46:35Z",
+        "url": "https://github.com/dalves408/halo2-recomp/releases/download/v1.2.2/Halo2-Recomp-1.2.2-Android-arm64.apk",
+        "size": 26289390,
+        "versionName": "1.2.2",
+        "versionCode": 122
       },
-      "screenshots": [],
+      "screenshots": [
+        "https://raw.githubusercontent.com/dalves408/halo2-recomp/main/docs/screenshots/linux-setup.png",
+        "https://raw.githubusercontent.com/dalves408/halo2-recomp/main/docs/screenshots/linux-settings.png",
+        "https://raw.githubusercontent.com/dalves408/halo2-recomp/main/docs/screenshots/android-touch.png",
+        "https://raw.githubusercontent.com/dalves408/halo2-recomp/main/docs/screenshots/lcd-hat.png",
+        "https://raw.githubusercontent.com/dalves408/halo2-recomp/HEAD/docs/screenshots/android-touch.png"
+      ],
+      "year": null,
       "cover": null,
       "gameplay": [],
-      "year": null,
-      "identifiedAt": "2026-12-04T16:34:23Z",
+      "identifiedAt": "2026-12-16T17:56:57Z",
+      "artRule": 3
+    },
+    "orkosoftware-tje3-recomp": {
+      "package": "com.orkosoftware.tje3",
+      "minSdk": 28,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": true,
+      "release": {
+        "tag": "v2.0.1",
+        "publishedAt": "2026-12-16T00:43:08Z",
+        "url": "https://github.com/orkosoftware/tje3-recomp/releases/download/v2.0.1/TJE3-Recomp-Android-arm64-v2.0.1.apk",
+        "size": 5728345,
+        "versionName": "2.0.1",
+        "versionCode": 8
+      },
+      "screenshots": [],
+      "year": 2002,
+      "cover": "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/ToeJam%20%26%20Earl%20III%20-%20Mission%20to%20Earth%20(USA).png",
+      "gameplay": [
+        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/ToeJam%20%26%20Earl%20III%20-%20Mission%20to%20Earth%20(USA).png",
+        "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Titles/ToeJam%20%26%20Earl%20III%20-%20Mission%20to%20Earth%20(USA).png"
+      ],
+      "identifiedAt": "2026-12-16T17:56:57Z",
       "artRule": 3
     },
     "outlast": {
@@ -9416,12 +9544,12 @@
       ],
       "vulkan": true,
       "release": {
-        "tag": "v0.2.1",
-        "publishedAt": "2026-12-12T09:27:12Z",
-        "url": "https://github.com/VinTeRuS/outlast-re/releases/download/v0.2.1/outlast-0.2.1.apk",
+        "tag": "v0.2.2",
+        "publishedAt": "2026-12-15T21:11:46Z",
+        "url": "https://github.com/VinTeRuS/outlast-re/releases/download/v0.2.2/outlast-0.2.2.apk",
         "size": 150568139,
-        "versionName": "0.2.1",
-        "versionCode": 11
+        "versionName": "0.2.2",
+        "versionCode": 12
       },
       "screenshots": [],
       "year": 2013,
@@ -9547,12 +9675,12 @@
       ],
       "vulkan": false,
       "release": {
-        "tag": "build-20261215-001241-39eac7d9a629",
-        "publishedAt": "2026-12-15T00:19:18Z",
-        "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261215-001241-39eac7d9a629/SpaceRangersHD-Android-arm64.apk",
-        "size": 5408635,
-        "versionName": "0.1+39eac7d9a629",
-        "versionCode": 10037
+        "tag": "build-20261215-173036-bafdfa46c892",
+        "publishedAt": "2026-12-15T17:46:29Z",
+        "url": "https://github.com/pakompom/SpaceRangersHD_FPC/releases/download/build-20261215-173036-bafdfa46c892/SpaceRangersHD-Android-arm64.apk",
+        "size": 6686806,
+        "versionName": "0.1+bafdfa46c892",
+        "versionCode": 10038
       },
       "screenshots": [],
       "year": 2013,
@@ -9874,6 +10002,22 @@
       "gameplay": [],
       "identifiedAt": "2026-12-10T23:19:36Z",
       "artRule": 3
+    },
+    "phys-winner-pc-decomp-pk": {
+      "package": "org.painkiller.port",
+      "minSdk": 26,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "vulkan": false,
+      "release": {
+        "tag": "v1.0.1-release",
+        "publishedAt": "2026-12-13T19:14:11Z",
+        "url": "https://github.com/phys-winner/pc_decomp_pk/releases/download/v1.0.1-release/painkiller-1.0.1-release-909b055d.apk",
+        "size": 50036972,
+        "versionName": "1.0.1-release",
+        "versionCode": 5
+      }
     },
     "phys-winner-pc-decomp-pr-2k17": {
       "package": "com.prey.staticrecomp",
@@ -12144,30 +12288,6 @@
         "https://github.com/user-attachments/assets/47dab977-1311-4963-a11a-81b78005b12b",
         "https://github.com/user-attachments/assets/29bddfd9-fcf1-420c-b7e0-958493051a3c",
         "https://github.com/user-attachments/assets/efe3528f-a962-4dc0-aa8c-9ca963c246e5"
-      ],
-      "cover": null,
-      "gameplay": [],
-      "year": null,
-      "identifiedAt": "2026-12-04T16:34:23Z",
-      "artRule": 3
-    },
-    "teamflos-phira": {
-      "package": "org.flos.phira",
-      "minSdk": 22,
-      "abis": [
-        "arm64-v8a"
-      ],
-      "vulkan": false,
-      "release": {
-        "tag": "v0.8.3",
-        "publishedAt": "2026-11-04T06:22:05Z",
-        "url": "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-android-arm64-v8a-v0.8.3.apk",
-        "size": 43835616,
-        "versionName": "0.8.3",
-        "versionCode": 40
-      },
-      "screenshots": [
-        "https://phira.5wyxi.com/files/github-showcase.png"
       ],
       "cover": null,
       "gameplay": [],
@@ -15733,7 +15853,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-16T03:02:29Z"
+      "identifiedAt": "2026-12-16T17:56:57Z"
     },
     {
       "id": "banana-native",
@@ -15815,7 +15935,7 @@
           "cover": null
         }
       ],
-      "identifiedAt": "2026-12-16T03:02:29Z"
+      "identifiedAt": "2026-12-16T17:56:57Z"
     }
   ]
 }
