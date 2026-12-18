@@ -1,7 +1,7 @@
 {
   "$schema": "./ports-catalogue.schema.json",
   "version": 1,
-  "updatedAt": "2026-12-17T13:44:00Z",
+  "updatedAt": "2026-12-18T13:26:05Z",
   "generatedFrom": "https://github.com/SubmitGame/awesome-decomp-games",
   "ports": [
     {
@@ -147,7 +147,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 958,
+        "stars": 961,
         "pushedAt": "2026-09-13T19:53:43Z"
       }
     },
@@ -183,7 +183,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1,
+        "stars": 2,
         "pushedAt": "2026-12-14T00:28:18Z"
       }
     },
@@ -202,11 +202,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^\\d+Wheeler-on-device-preview\\.apk$",
+          "pattern": "^\\d+Wheeler--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -220,7 +220,7 @@
       "setupHint": null,
       "stats": {
         "stars": 3,
-        "pushedAt": "2026-12-17T01:01:20Z"
+        "pushedAt": "2026-12-17T22:41:30Z"
       }
     },
     {
@@ -376,7 +376,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2590,
+        "stars": 2593,
         "pushedAt": "2026-12-01T23:43:46Z"
       }
     },
@@ -484,8 +484,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 19,
-        "pushedAt": "2026-12-16T21:11:06Z"
+        "stars": 22,
+        "pushedAt": "2026-12-17T22:17:13Z"
       }
     },
     {
@@ -521,7 +521,7 @@
       "setupHint": null,
       "stats": {
         "stars": 5,
-        "pushedAt": "2026-12-16T17:18:29Z"
+        "pushedAt": "2026-12-17T22:16:26Z"
       }
     },
     {
@@ -721,7 +721,7 @@
       },
       "coverImageUrl": null,
       "heroImageUrl": null,
-      "status": "partial",
+      "status": "playable",
       "tested": false,
       "channel": "latest",
       "source": "auto",
@@ -745,7 +745,7 @@
       "setupHint": null,
       "stats": {
         "stars": 11,
-        "pushedAt": "2026-12-06T23:16:12Z"
+        "pushedAt": "2026-12-17T20:34:04Z"
       }
     },
     {
@@ -829,8 +829,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 78,
-        "pushedAt": "2026-12-16T21:05:27Z"
+        "stars": 79,
+        "pushedAt": "2026-12-17T17:06:18Z"
       }
     },
     {
@@ -878,7 +878,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 631,
+        "stars": 634,
         "pushedAt": "2026-10-20T23:52:18Z"
       }
     },
@@ -950,7 +950,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 13,
+        "stars": 14,
         "pushedAt": "2026-11-23T14:02:29Z"
       }
     },
@@ -1023,7 +1023,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 48,
+        "stars": 49,
         "pushedAt": "2026-09-06T00:54:13Z"
       }
     },
@@ -1184,7 +1184,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 20,
+        "stars": 21,
         "pushedAt": "2026-12-13T16:49:04Z"
       }
     },
@@ -1299,7 +1299,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2241,
+        "stars": 2250,
         "pushedAt": "2026-12-17T11:37:32Z"
       }
     },
@@ -1336,7 +1336,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 865,
+        "stars": 866,
         "pushedAt": "2026-12-15T13:54:13Z"
       }
     },
@@ -1372,7 +1372,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 45,
+        "stars": 46,
         "pushedAt": "2026-12-16T07:58:30Z"
       }
     },
@@ -1574,7 +1574,7 @@
       "setupHint": null,
       "stats": {
         "stars": 456,
-        "pushedAt": "2026-12-16T21:00:54Z"
+        "pushedAt": "2026-12-17T23:22:35Z"
       }
     },
     {
@@ -1659,6 +1659,42 @@
       }
     },
     {
+      "id": "alex-kidd-in-miracle-world",
+      "title": "Alex Kidd in Miracle World",
+      "platform": "pc",
+      "repo": "mr-finster/akmw40",
+      "authors": [
+        "mr-finster"
+      ],
+      "description": {
+        "en": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-search",
+      "assets": {
+        "android": {
+          "pattern": "^AlexKidd-android\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 53,
+        "pushedAt": "2026-12-16T23:40:27Z"
+      }
+    },
+    {
       "id": "alex-kidd-in-miracle-world-dx-via-nx2android",
       "title": "Alex Kidd in Miracle World DX Via Nx2android",
       "platform": "other",
@@ -1726,7 +1762,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 3025,
+        "stars": 3028,
         "pushedAt": "2025-01-15T18:47:51Z"
       }
     },
@@ -1762,7 +1798,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2548,
+        "stars": 2550,
         "pushedAt": "2025-02-17T17:21:50Z"
       }
     },
@@ -2414,7 +2450,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
+        "stars": 25,
         "pushedAt": "2026-11-15T23:19:58Z"
       }
     },
@@ -3680,7 +3716,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
+        "stars": 26,
         "pushedAt": "2026-12-13T16:01:23Z"
       }
     },
@@ -3889,7 +3925,7 @@
       "setupHint": null,
       "stats": {
         "stars": 57,
-        "pushedAt": "2026-12-17T13:33:42Z"
+        "pushedAt": "2026-12-17T15:22:29Z"
       }
     },
     {
@@ -4112,7 +4148,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 41,
+        "stars": 42,
         "pushedAt": "2026-12-09T19:48:55Z"
       }
     },
@@ -4156,8 +4192,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 71,
-        "pushedAt": "2026-12-17T06:47:45Z"
+        "stars": 73,
+        "pushedAt": "2026-12-18T07:54:57Z"
       }
     },
     {
@@ -4242,7 +4278,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 463,
+        "stars": 467,
         "pushedAt": "2026-12-16T16:46:52Z"
       }
     },
@@ -4427,7 +4463,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 230,
+        "stars": 231,
         "pushedAt": "2026-10-20T23:08:41Z"
       }
     },
@@ -4858,7 +4894,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 39,
+        "stars": 40,
         "pushedAt": "2026-11-10T23:34:51Z"
       }
     },
@@ -5196,7 +5232,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 313,
+        "stars": 314,
         "pushedAt": "2026-12-06T02:02:48Z"
       }
     },
@@ -5237,7 +5273,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2249,
+        "stars": 2258,
         "pushedAt": "2026-12-07T02:42:58Z"
       }
     },
@@ -5274,7 +5310,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 219,
+        "stars": 220,
         "pushedAt": "2026-12-16T00:59:15Z"
       }
     },
@@ -5322,8 +5358,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 8989,
-        "pushedAt": "2026-12-16T18:51:15Z"
+        "stars": 9001,
+        "pushedAt": "2026-12-17T19:06:47Z"
       }
     },
     {
@@ -5366,8 +5402,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1563,
-        "pushedAt": "2026-12-16T18:51:33Z"
+        "stars": 1565,
+        "pushedAt": "2026-12-17T19:10:10Z"
       }
     },
     {
@@ -5550,7 +5586,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 30,
+        "stars": 32,
         "pushedAt": "2026-12-02T12:49:45Z"
       }
     },
@@ -5587,7 +5623,7 @@
       "setupHint": null,
       "stats": {
         "stars": 10,
-        "pushedAt": "2026-12-16T04:57:31Z"
+        "pushedAt": "2026-12-17T19:03:12Z"
       }
     },
     {
@@ -5649,11 +5685,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^BarbieWildHorseRescue-on-device-preview\\.apk$",
+          "pattern": "^BarbieWildHorseRescue--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -5667,7 +5703,7 @@
       "setupHint": null,
       "stats": {
         "stars": 2,
-        "pushedAt": "2026-12-17T01:11:28Z"
+        "pushedAt": "2026-12-17T22:40:03Z"
       }
     },
     {
@@ -5903,7 +5939,7 @@
       },
       "coverImageUrl": null,
       "heroImageUrl": null,
-      "status": "partial",
+      "status": "playable",
       "tested": false,
       "channel": "latest",
       "source": "auto",
@@ -5914,7 +5950,7 @@
           "executable": null
         },
         "linux": {
-          "pattern": "^GTA-SA-PS\\d+-Recompiled-\\d+\\.\\d+\\.\\d+-Linux-x\\d+\\.zip$",
+          "pattern": "^GTA-SA-PS\\d+-Recompiled-\\d+\\.\\d+\\.\\d+-Linux-x\\d+\\.AppImage$",
           "executable": null
         },
         "darwin": {
@@ -5922,7 +5958,7 @@
           "executable": null
         },
         "android": {
-          "pattern": "^GTASARecompiled-release\\.apk$",
+          "pattern": "^GTA-SA-PS\\d+-Recompiled-\\d+\\.\\d+\\.\\d+-Android-arm\\d+\\.apk$",
           "executable": null
         }
       },
@@ -5935,8 +5971,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 349,
-        "pushedAt": "2026-12-13T11:46:39Z"
+        "stars": 357,
+        "pushedAt": "2026-12-18T12:42:59Z"
       }
     },
     {
@@ -5971,7 +6007,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 146,
+        "stars": 150,
         "pushedAt": "2026-12-09T05:18:06Z"
       }
     },
@@ -6007,7 +6043,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 3,
+        "stars": 4,
         "pushedAt": "2026-12-14T19:46:29Z"
       }
     },
@@ -6047,7 +6083,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 51,
+        "stars": 53,
         "pushedAt": "2026-12-13T16:46:14Z"
       }
     },
@@ -6121,7 +6157,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 334,
+        "stars": 336,
         "pushedAt": "2026-12-11T12:34:40Z"
       }
     },
@@ -6271,7 +6307,7 @@
       "setupHint": null,
       "stats": {
         "stars": 14,
-        "pushedAt": "2026-12-17T03:45:50Z"
+        "pushedAt": "2026-12-18T04:37:11Z"
       }
     },
     {
@@ -6428,8 +6464,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 125,
-        "pushedAt": "2026-12-17T06:23:03Z"
+        "stars": 127,
+        "pushedAt": "2026-12-18T02:17:20Z"
       }
     },
     {
@@ -6466,7 +6502,7 @@
       "setupHint": null,
       "stats": {
         "stars": 47,
-        "pushedAt": "2026-12-16T23:00:41Z"
+        "pushedAt": "2026-12-17T20:22:12Z"
       }
     },
     {
@@ -6635,11 +6671,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^BillyHatcher-on-device-preview\\.apk$",
+          "pattern": "^BillyHatcher--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -6653,7 +6689,7 @@
       "setupHint": null,
       "stats": {
         "stars": 8,
-        "pushedAt": "2026-12-17T01:13:12Z"
+        "pushedAt": "2026-12-17T22:43:06Z"
       }
     },
     {
@@ -6689,7 +6725,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
+        "stars": 25,
         "pushedAt": "2026-11-11T22:32:04Z"
       }
     },
@@ -6725,7 +6761,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 3,
+        "stars": 4,
         "pushedAt": "2026-12-14T19:50:35Z"
       }
     },
@@ -6773,7 +6809,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 251,
+        "stars": 252,
         "pushedAt": "2026-12-03T20:21:41Z"
       }
     },
@@ -6818,7 +6854,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 451,
+        "stars": 450,
         "pushedAt": "2026-12-03T13:21:01Z"
       }
     },
@@ -6942,8 +6978,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1243,
-        "pushedAt": "2026-12-16T23:13:31Z"
+        "stars": 1246,
+        "pushedAt": "2026-12-17T19:07:30Z"
       }
     },
     {
@@ -7004,7 +7040,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "win32": {
           "pattern": "^parasite-eve-native-only-\\d+f\\d+d\\d+a\\d+-windows-x\\d+\\.zip$",
@@ -7166,7 +7201,7 @@
         "pt-BR": "Em Game & effects, escolha a pasta do jogo (a que tem o eboot.bin) e depois clique em PLAY."
       },
       "stats": {
-        "stars": 5987,
+        "stars": 5991,
         "pushedAt": "2026-12-08T11:03:43Z"
       }
     },
@@ -7353,42 +7388,6 @@
       }
     },
     {
-      "id": "bonfire-of-ds-1-and-ds-2-sot-fs",
-      "title": "Bonfire of DS 1 and DS 2 Sot FS",
-      "platform": "xbox360",
-      "repo": "dfdx047/Bonfire",
-      "authors": [
-        "dfdx047"
-      ],
-      "description": {
-        "en": "Bonfire: native Android ports of DS1 and DS2 SotFS (Xbox 360 static recompilation, ReXGlue, Vulkan). Bring your own disc. · Nativo no Android · Nativo en Android"
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-search",
-      "assets": {
-        "android": {
-          "pattern": "^Bonfire-v\\d+\\.\\d+\\.\\d+\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 38,
-        "pushedAt": "2026-12-17T13:32:50Z"
-      }
-    },
-    {
       "id": "boodyandmustafa-create-moh-europeanassault-pc-port",
       "title": "Medal of Honor: European Assault (Medal of Honor: European Assault — PC Port)",
       "platform": "xbox",
@@ -7457,8 +7456,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 13,
-        "pushedAt": "2026-12-17T05:04:41Z"
+        "stars": 15,
+        "pushedAt": "2026-12-18T06:40:49Z"
       }
     },
     {
@@ -7583,8 +7582,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 63964,
-        "pushedAt": "2026-12-17T10:59:12Z"
+        "stars": 63969,
+        "pushedAt": "2026-12-18T06:14:25Z"
       }
     },
     {
@@ -7832,8 +7831,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 4287,
-        "pushedAt": "2026-12-16T18:21:31Z"
+        "stars": 4290,
+        "pushedAt": "2026-12-17T20:59:21Z"
       }
     },
     {
@@ -7981,7 +7980,7 @@
       "setupHint": null,
       "stats": {
         "stars": 19,
-        "pushedAt": "2026-12-04T09:10:47Z"
+        "pushedAt": "2026-12-17T15:31:37Z"
       }
     },
     {
@@ -8057,12 +8056,48 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 23,
-        "pushedAt": "2026-12-16T22:39:12Z"
+        "stars": 24,
+        "pushedAt": "2026-12-18T10:03:46Z"
       }
     },
     {
       "id": "build-it-yourself",
+      "title": "Build It Yourself",
+      "platform": "pc",
+      "repo": "zwaetschge/trackmania-turbo-android",
+      "authors": [
+        "zwaetschge"
+      ],
+      "description": {
+        "en": "Build-it-yourself Android (arm64) port of the PC game Trackmania Turbo via static recompilation - bring your own copy, no game files included"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-author",
+      "assets": {
+        "android": {
+          "pattern": "^TrackmaniaTurbo-Android-Lazy-\\d+\\.\\d+\\.\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 8,
+        "pushedAt": "2026-12-14T20:49:43Z"
+      }
+    },
+    {
+      "id": "build-it-yourself-2",
       "title": "Build It Yourself",
       "platform": "pc",
       "repo": "zwaetschge/mewgenics-android",
@@ -8093,12 +8128,12 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
+        "stars": 26,
         "pushedAt": "2026-12-12T14:03:31Z"
       }
     },
     {
-      "id": "build-it-yourself-2",
+      "id": "build-it-yourself-3",
       "title": "Build It Yourself",
       "platform": "pc",
       "repo": "zwaetschge/hatintime-android",
@@ -8134,42 +8169,6 @@
       }
     },
     {
-      "id": "build-it-yourself-3",
-      "title": "Build It Yourself",
-      "platform": "pc",
-      "repo": "zwaetschge/trackmania-turbo-android",
-      "authors": [
-        "zwaetschge"
-      ],
-      "description": {
-        "en": "Build-it-yourself Android (arm64) port of the PC game Trackmania Turbo via static recompilation - bring your own copy, no game files included"
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-search",
-      "assets": {
-        "android": {
-          "pattern": "^TrackmaniaTurbo-Android-Lazy-\\d+\\.\\d+\\.\\d+\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 8,
-        "pushedAt": "2026-12-14T20:49:43Z"
-      }
-    },
-    {
       "id": "bvschaik-julius",
       "title": "Caesar III (Julius)",
       "platform": "pc",
@@ -8201,7 +8200,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 3471,
+        "stars": 3473,
         "pushedAt": "2026-12-15T18:41:25Z"
       }
     },
@@ -8237,7 +8236,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
+        "stars": 16,
         "pushedAt": "2026-11-13T22:03:51Z"
       }
     },
@@ -8467,7 +8466,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5,
+        "stars": 6,
         "pushedAt": "2026-12-13T21:59:57Z"
       }
     },
@@ -8563,11 +8562,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^CaptainToad-on-device-preview\\.apk$",
+          "pattern": "^CaptainToad--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -8581,7 +8580,7 @@
       "setupHint": null,
       "stats": {
         "stars": 0,
-        "pushedAt": "2026-12-17T03:14:32Z"
+        "pushedAt": "2026-12-17T22:41:59Z"
       }
     },
     {
@@ -8698,7 +8697,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 207,
+        "stars": 206,
         "pushedAt": "2026-12-06T17:36:43Z"
       }
     },
@@ -8806,8 +8805,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 447,
-        "pushedAt": "2026-12-17T08:10:21Z"
+        "stars": 448,
+        "pushedAt": "2026-12-17T18:34:35Z"
       }
     },
     {
@@ -8843,8 +8842,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1335,
-        "pushedAt": "2026-12-17T07:28:38Z"
+        "stars": 1336,
+        "pushedAt": "2026-12-18T07:59:15Z"
       }
     },
     {
@@ -8884,7 +8883,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 43,
+        "stars": 44,
         "pushedAt": "2026-12-10T21:00:55Z"
       }
     },
@@ -8929,7 +8928,7 @@
       "setupHint": null,
       "stats": {
         "stars": 40,
-        "pushedAt": "2026-12-07T05:21:05Z"
+        "pushedAt": "2026-12-18T03:50:51Z"
       }
     },
     {
@@ -9052,7 +9051,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 110,
+        "stars": 111,
         "pushedAt": "2026-04-26T09:36:28Z"
       }
     },
@@ -9092,7 +9091,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 10323,
+        "stars": 10329,
         "pushedAt": "2026-12-17T11:45:41Z"
       }
     },
@@ -9133,7 +9132,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 345,
+        "stars": 346,
         "pushedAt": "2026-11-12T16:12:38Z"
       }
     },
@@ -9241,8 +9240,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 86,
-        "pushedAt": "2026-12-17T13:30:47Z"
+        "stars": 87,
+        "pushedAt": "2026-12-18T01:08:33Z"
       }
     },
     {
@@ -9326,8 +9325,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 254,
-        "pushedAt": "2026-12-17T12:52:11Z"
+        "stars": 255,
+        "pushedAt": "2026-12-18T05:32:10Z"
       }
     },
     {
@@ -9363,7 +9362,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 544,
+        "stars": 545,
         "pushedAt": "2026-11-22T05:09:19Z"
       }
     },
@@ -9408,7 +9407,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 161,
+        "stars": 162,
         "pushedAt": "2026-12-16T14:23:24Z"
       }
     },
@@ -9493,8 +9492,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 735,
-        "pushedAt": "2026-12-17T11:15:21Z"
+        "stars": 736,
+        "pushedAt": "2026-12-18T10:37:55Z"
       }
     },
     {
@@ -9534,8 +9533,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 789,
-        "pushedAt": "2026-12-16T03:21:10Z"
+        "stars": 791,
+        "pushedAt": "2026-12-18T09:53:13Z"
       }
     },
     {
@@ -9940,7 +9939,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2,
+        "stars": 3,
         "pushedAt": "2026-12-14T19:50:21Z"
       }
     },
@@ -10048,7 +10047,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 12,
+        "stars": 15,
         "pushedAt": "2026-12-13T03:24:09Z"
       }
     },
@@ -10156,7 +10155,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 58,
+        "stars": 59,
         "pushedAt": "2026-12-12T22:35:40Z"
       }
     },
@@ -10264,7 +10263,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 4,
+        "stars": 5,
         "pushedAt": "2026-12-14T19:50:28Z"
       }
     },
@@ -10480,8 +10479,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 13669,
-        "pushedAt": "2026-12-17T07:56:14Z"
+        "stars": 13670,
+        "pushedAt": "2026-12-18T09:41:55Z"
       }
     },
     {
@@ -10556,8 +10555,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 14,
-        "pushedAt": "2026-12-15T07:03:50Z"
+        "stars": 15,
+        "pushedAt": "2026-12-18T06:53:54Z"
       }
     },
     {
@@ -10592,7 +10591,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 18,
+        "stars": 22,
         "pushedAt": "2026-12-16T18:51:14Z"
       }
     },
@@ -10628,8 +10627,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
-        "pushedAt": "2026-12-15T07:01:38Z"
+        "stars": 16,
+        "pushedAt": "2026-12-17T18:36:54Z"
       }
     },
     {
@@ -10668,7 +10667,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 111,
+        "stars": 112,
         "pushedAt": "2026-11-15T21:19:18Z"
       }
     },
@@ -10704,7 +10703,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 126,
+        "stars": 127,
         "pushedAt": "2026-10-22T14:10:29Z"
       }
     },
@@ -10848,7 +10847,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 469,
+        "stars": 470,
         "pushedAt": "2026-12-07T16:33:59Z"
       }
     },
@@ -10969,7 +10968,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 173,
+        "stars": 172,
         "pushedAt": "2026-11-06T14:05:00Z"
       }
     },
@@ -11085,7 +11084,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1603,
+        "stars": 1604,
         "pushedAt": "2026-12-10T15:00:42Z"
       }
     },
@@ -11168,42 +11167,6 @@
       "stats": {
         "stars": 50,
         "pushedAt": "2026-10-18T15:47:00Z"
-      }
-    },
-    {
-      "id": "crash-team-racing",
-      "title": "Crash Team Racing",
-      "platform": "ps1",
-      "repo": "gusdslara/ctr-wearos",
-      "authors": [
-        "gusdslara"
-      ],
-      "description": {
-        "en": "Crash Team Racing (PS1 decompilation) on Wear OS, Android, Windows and Linux. Gyro steering, round-screen HUD. Bring your own disc."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "prerelease",
-      "source": "github-author",
-      "assets": {
-        "android": {
-          "pattern": "^ctr-wearos-\\d+\\.\\d+\\.\\d+-beta\\.\\d+\\.\\d+-watch\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-15T18:26:45Z"
       }
     },
     {
@@ -11384,8 +11347,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
-        "pushedAt": "2026-12-16T21:05:05Z"
+        "stars": 16,
+        "pushedAt": "2026-12-18T10:32:33Z"
       }
     },
     {
@@ -11425,7 +11388,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 515,
+        "stars": 518,
         "pushedAt": "2026-12-13T22:18:32Z"
       }
     },
@@ -11465,7 +11428,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 250,
+        "stars": 251,
         "pushedAt": "2026-10-21T01:00:14Z"
       }
     },
@@ -11543,8 +11506,49 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 875,
-        "pushedAt": "2026-12-17T12:28:13Z"
+        "stars": 876,
+        "pushedAt": "2026-12-17T13:40:16Z"
+      }
+    },
+    {
+      "id": "dalves408-automodellista-recomp",
+      "title": "Auto Modellista",
+      "platform": "xbox",
+      "repo": "dalves408/automodellista-recomp",
+      "authors": [
+        "dalves408"
+      ],
+      "description": {
+        "en": "Auto Modellista (Xbox, 2003) recompiled to run natively on Windows, Linux and Steam Deck: widescreen, up to 4x resolution, System Link LAN play, Xbox Live via Insignia, 7 languages, custom music, racing wheels. Bring your own disc."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "playable",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "aiFlag": true,
+      "assets": {
+        "win32": {
+          "pattern": "^AutoModellista-Recomp-v\\d+\\.\\d+\\.\\d+-Windows-x\\d+\\.zip$",
+          "executable": null
+        },
+        "linux": {
+          "pattern": "^AutoModellista-Recomp-\\d+\\.\\d+\\.\\d+-x\\d+_\\d+\\.AppImage$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 54,
+        "pushedAt": "2026-12-18T10:43:40Z"
       }
     },
     {
@@ -11584,7 +11588,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 246,
+        "stars": 247,
         "pushedAt": "2026-11-13T02:13:50Z"
       }
     },
@@ -11782,7 +11786,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 39,
+        "stars": 40,
         "pushedAt": "2026-12-11T09:35:40Z"
       }
     },
@@ -11820,6 +11824,42 @@
       "stats": {
         "stars": 10,
         "pushedAt": "2026-11-13T15:51:27Z"
+      }
+    },
+    {
+      "id": "darkmatter-productions-openq4",
+      "title": "openQ4",
+      "platform": "pc",
+      "repo": "DarkMatter-Productions/openQ4",
+      "authors": [
+        "DarkMatter-Productions"
+      ],
+      "description": {
+        "en": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "playable",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "assets": {
+        "android": {
+          "pattern": "^openq\\d+-\\d+\\.\\d+\\.\\d+-android-arm\\d+-experimental\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 258,
+        "pushedAt": "2026-12-15T23:41:32Z"
       }
     },
     {
@@ -12131,7 +12171,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 31,
+        "stars": 32,
         "pushedAt": "2026-12-17T10:45:23Z"
       }
     },
@@ -12168,47 +12208,7 @@
       "setupHint": null,
       "stats": {
         "stars": 26,
-        "pushedAt": "2026-12-06T20:46:01Z"
-      }
-    },
-    {
-      "id": "davlink-egg-island",
-      "title": "Adventure Island II",
-      "platform": "nes",
-      "repo": "DavLink/egg-island",
-      "authors": [
-        "DavLink"
-      ],
-      "description": {
-        "en": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "playable",
-      "tested": false,
-      "channel": "latest",
-      "source": "auto",
-      "assets": {
-        "win32": {
-          "pattern": "^EggIsland-\\d+\\.\\d+\\.\\d+-windows-x\\d+\\.zip$",
-          "executable": null
-        },
-        "linux": {
-          "pattern": "^EggIsland-\\d+\\.\\d+\\.\\d+-linux-x\\d+\\.AppImage$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-16T15:50:47Z"
+        "pushedAt": "2026-12-18T09:43:10Z"
       }
     },
     {
@@ -12244,7 +12244,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1306,
+        "stars": 1307,
         "pushedAt": "2026-12-05T16:09:46Z"
       }
     },
@@ -12361,7 +12361,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 23,
+        "stars": 24,
         "pushedAt": "2026-12-06T21:31:18Z"
       }
     },
@@ -12402,7 +12402,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 4310,
+        "stars": 4313,
         "pushedAt": "2026-12-15T14:21:26Z"
       }
     },
@@ -12740,7 +12740,7 @@
       "setupHint": null,
       "stats": {
         "stars": 109,
-        "pushedAt": "2026-12-17T12:33:39Z"
+        "pushedAt": "2026-12-17T22:07:13Z"
       }
     },
     {
@@ -12824,6 +12824,43 @@
       }
     },
     {
+      "id": "dfdx047-bonfire",
+      "title": "Dark Souls (Bonfire)",
+      "platform": "xbox360",
+      "repo": "dfdx047/Bonfire",
+      "authors": [
+        "dfdx047"
+      ],
+      "description": {
+        "en": "Bonfire: native Android ports of DS1 and DS2 SotFS (Xbox 360 static recompilation, ReXGlue, Vulkan). Bring your own disc. · Nativo no Android · Nativo en Android"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "playable",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "aiFlag": true,
+      "assets": {
+        "android": {
+          "pattern": "^Bonfire-v\\d+\\.\\d+\\.\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 38,
+        "pushedAt": "2026-12-17T21:09:34Z"
+      }
+    },
+    {
       "id": "dfdx047-dragon-burst",
       "title": "Dragon Ball Z: Burst Limit (Dragon Burst)",
       "platform": "other",
@@ -12856,7 +12893,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 28,
+        "stars": 29,
         "pushedAt": "2026-11-10T13:00:22Z"
       }
     },
@@ -12892,7 +12929,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 183,
+        "stars": 186,
         "pushedAt": "2026-11-28T06:14:29Z"
       }
     },
@@ -12928,8 +12965,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-16T21:52:14Z"
+        "stars": 1,
+        "pushedAt": "2026-12-17T18:24:13Z"
       }
     },
     {
@@ -13001,7 +13038,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 10116,
+        "stars": 10119,
         "pushedAt": "2026-12-11T04:54:39Z"
       }
     },
@@ -13082,7 +13119,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 106,
+        "stars": 107,
         "pushedAt": "2026-11-24T15:45:59Z"
       }
     },
@@ -13106,11 +13143,11 @@
       "aiFlag": true,
       "assets": {
         "win32": {
-          "pattern": "^OrbitalsPCRecomp-\\d+\\.\\d+\\.\\d+\\.\\d+-windows-x\\d+\\.zip$",
+          "pattern": "^OrbitalsPCRecomp-\\d+\\.\\d+\\.\\d+-windows-x\\d+\\.zip$",
           "executable": null
         },
         "linux": {
-          "pattern": "^OrbitalsPCRecomp-\\d+\\.\\d+\\.\\d+\\.\\d+-x\\d+_\\d+\\.AppImage$",
+          "pattern": "^OrbitalsPCRecomp-\\d+\\.\\d+\\.\\d+-x\\d+_\\d+\\.AppImage$",
           "executable": null
         }
       },
@@ -13123,8 +13160,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 261,
-        "pushedAt": "2026-12-16T05:03:38Z"
+        "stars": 262,
+        "pushedAt": "2026-12-18T07:31:05Z"
       }
     },
     {
@@ -13163,7 +13200,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 344,
+        "stars": 345,
         "pushedAt": "2026-12-06T23:10:27Z"
       }
     },
@@ -13240,7 +13277,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 180,
+        "stars": 181,
         "pushedAt": "2026-11-07T18:47:44Z"
       }
     },
@@ -13270,6 +13307,10 @@
           "pattern": "^Recompia-\\d+\\.\\d+\\.\\d+-linux-x\\d+_\\d+\\.tar\\.gz$",
           "executable": null
         },
+        "darwin": {
+          "pattern": "^Recompia-\\d+\\.\\d+\\.\\d+-macos-aarch\\d+\\.zip$",
+          "executable": null
+        },
         "android": {
           "pattern": "^Recompia-\\d+\\.\\d+\\.\\d+-android-arm\\d+\\.apk$",
           "executable": null
@@ -13284,8 +13325,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1324,
-        "pushedAt": "2026-12-17T13:04:19Z"
+        "stars": 1326,
+        "pushedAt": "2026-12-18T12:45:28Z"
       }
     },
     {
@@ -13361,8 +13402,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 141,
-        "pushedAt": "2026-12-17T09:32:43Z"
+        "stars": 152,
+        "pushedAt": "2026-12-18T02:01:00Z"
       }
     },
     {
@@ -13398,7 +13439,7 @@
       "setupHint": null,
       "stats": {
         "stars": 309,
-        "pushedAt": "2026-12-17T02:56:45Z"
+        "pushedAt": "2026-12-18T01:53:00Z"
       }
     },
     {
@@ -13474,7 +13515,7 @@
       "setupHint": null,
       "stats": {
         "stars": 66,
-        "pushedAt": "2026-12-16T23:44:52Z"
+        "pushedAt": "2026-12-18T10:06:34Z"
       }
     },
     {
@@ -13820,7 +13861,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 23,
+        "stars": 25,
         "pushedAt": "2026-12-04T03:43:48Z"
       }
     },
@@ -13893,7 +13934,7 @@
       "setupHint": null,
       "stats": {
         "stars": 12,
-        "pushedAt": "2026-12-15T17:49:26Z"
+        "pushedAt": "2026-12-17T13:53:29Z"
       }
     },
     {
@@ -14037,7 +14078,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1337,
+        "stars": 1338,
         "pushedAt": "2026-12-15T04:15:18Z"
       }
     },
@@ -14113,7 +14154,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 98,
+        "stars": 99,
         "pushedAt": "2026-11-13T16:27:01Z"
       }
     },
@@ -14185,8 +14226,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 35,
-        "pushedAt": "2026-11-27T20:30:05Z"
+        "stars": 36,
+        "pushedAt": "2026-12-18T11:01:12Z"
       }
     },
     {
@@ -14302,8 +14343,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 269,
-        "pushedAt": "2026-12-16T21:35:18Z"
+        "stars": 270,
+        "pushedAt": "2026-12-17T15:07:28Z"
       }
     },
     {
@@ -14343,8 +14384,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 965,
-        "pushedAt": "2026-12-12T11:54:37Z"
+        "stars": 966,
+        "pushedAt": "2026-12-18T12:14:15Z"
       }
     },
     {
@@ -14380,7 +14421,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 247,
+        "stars": 246,
         "pushedAt": "2026-12-13T13:30:42Z"
       }
     },
@@ -14526,7 +14567,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 41,
+        "stars": 40,
         "pushedAt": "2026-11-30T01:15:23Z"
       }
     },
@@ -14563,7 +14604,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 465,
+        "stars": 468,
         "pushedAt": "2026-12-15T05:58:04Z"
       }
     },
@@ -14762,7 +14803,7 @@
       "setupHint": null,
       "stats": {
         "stars": 60,
-        "pushedAt": "2026-12-15T11:39:57Z"
+        "pushedAt": "2026-12-18T11:06:38Z"
       }
     },
     {
@@ -14932,7 +14973,7 @@
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^ReTri-nightly-\\d+-\\d+d\\d+-android\\.apk$",
+          "pattern": "^ReTri-nightly-\\d+-\\d+ff\\d+a-android\\.apk$",
           "executable": null
         }
       },
@@ -14945,8 +14986,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 175,
-        "pushedAt": "2026-12-17T11:41:21Z"
+        "stars": 179,
+        "pushedAt": "2026-12-18T12:09:21Z"
       }
     },
     {
@@ -15065,7 +15106,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 152,
+        "stars": 153,
         "pushedAt": "2026-11-15T15:49:58Z"
       }
     },
@@ -15174,7 +15215,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 31,
+        "stars": 32,
         "pushedAt": "2026-10-15T16:31:08Z"
       }
     },
@@ -15295,8 +15336,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 6865,
-        "pushedAt": "2026-12-17T07:16:36Z"
+        "stars": 6871,
+        "pushedAt": "2026-12-18T12:39:55Z"
       }
     },
     {
@@ -15332,7 +15373,7 @@
       "setupHint": null,
       "stats": {
         "stars": 18,
-        "pushedAt": "2026-12-17T10:24:55Z"
+        "pushedAt": "2026-12-18T01:07:20Z"
       }
     },
     {
@@ -15443,7 +15484,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 199,
+        "stars": 201,
         "pushedAt": "2026-12-15T23:52:24Z"
       }
     },
@@ -15491,7 +15532,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 34,
+        "stars": 35,
         "pushedAt": "2026-12-17T10:18:51Z"
       }
     },
@@ -15531,7 +15572,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 125,
+        "stars": 127,
         "pushedAt": "2026-12-17T11:32:25Z"
       }
     },
@@ -15649,7 +15690,7 @@
       "setupHint": null,
       "stats": {
         "stars": 127,
-        "pushedAt": "2026-12-17T13:14:03Z"
+        "pushedAt": "2026-12-18T00:02:52Z"
       }
     },
     {
@@ -15684,8 +15725,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 16,
-        "pushedAt": "2026-12-17T13:13:47Z"
+        "stars": 17,
+        "pushedAt": "2026-12-18T00:02:16Z"
       }
     },
     {
@@ -15761,7 +15802,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 322,
+        "stars": 324,
         "pushedAt": "2026-09-19T16:18:44Z"
       }
     },
@@ -15802,7 +15843,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 212,
+        "stars": 213,
         "pushedAt": "2026-09-13T22:12:57Z"
       }
     },
@@ -15843,7 +15884,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 167,
+        "stars": 168,
         "pushedAt": "2026-09-13T04:22:22Z"
       }
     },
@@ -15883,7 +15924,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 182,
+        "stars": 183,
         "pushedAt": "2026-09-07T22:43:34Z"
       }
     },
@@ -16032,8 +16073,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 37,
-        "pushedAt": "2026-12-16T20:52:48Z"
+        "stars": 38,
+        "pushedAt": "2026-12-17T21:04:35Z"
       }
     },
     {
@@ -16108,7 +16149,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 133,
+        "stars": 135,
         "pushedAt": "2026-12-13T22:41:43Z"
       }
     },
@@ -16144,7 +16185,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1,
+        "stars": 2,
         "pushedAt": "2026-12-17T01:10:09Z"
       }
     },
@@ -16257,7 +16298,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 208,
+        "stars": 209,
         "pushedAt": "2026-10-21T10:01:17Z"
       }
     },
@@ -16294,7 +16335,7 @@
       "setupHint": null,
       "stats": {
         "stars": 24,
-        "pushedAt": "2026-12-11T09:30:03Z"
+        "pushedAt": "2026-12-18T11:24:07Z"
       }
     },
     {
@@ -16377,7 +16418,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 268,
+        "stars": 269,
         "pushedAt": "2026-11-25T05:01:11Z"
       }
     },
@@ -16421,8 +16462,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 41,
-        "pushedAt": "2026-12-17T04:01:35Z"
+        "stars": 44,
+        "pushedAt": "2026-12-17T15:28:04Z"
       }
     },
     {
@@ -16573,6 +16614,50 @@
       "stats": {
         "stars": 17,
         "pushedAt": "2026-12-06T23:37:37Z"
+      }
+    },
+    {
+      "id": "faligame-parasite-eve-2-hd-remaster",
+      "title": "Parasite Eve 2 HD Remaster",
+      "platform": "ps1",
+      "repo": "faligame/Parasite-Eve-2-HD-Remaster",
+      "authors": [
+        "faligame"
+      ],
+      "description": {
+        "en": "Parasite aeve 2 recomp to Windows."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "partial",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "assets": {
+        "win32": {
+          "pattern": "^ParasiteEve\\d+HD-\\d+\\.\\d+\\.\\d+-win\\d+\\.zip$",
+          "executable": null
+        },
+        "linux": {
+          "pattern": "^ParasiteEve\\d+HD-\\d+\\.\\d+\\.\\d+-linux-x\\d+_\\d+\\.AppImage$",
+          "executable": null
+        },
+        "darwin": {
+          "pattern": "^ParasiteEve\\d+HD-\\d+\\.\\d+\\.\\d+-macos-universal\\.zip$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 318,
+        "pushedAt": "2026-12-18T10:22:35Z"
       }
     },
     {
@@ -16761,7 +16846,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5179,
+        "stars": 5182,
         "pushedAt": "2026-12-15T03:07:42Z"
       }
     },
@@ -16797,44 +16882,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1,
-        "pushedAt": "2026-12-17T12:48:35Z"
-      }
-    },
-    {
-      "id": "ffta-wear-os",
-      "title": "FFTA Wear OS",
-      "platform": "gba",
-      "repo": "gusdslara/FFTARecomp-wearOS",
-      "authors": [
-        "gusdslara"
-      ],
-      "description": {
-        "en": "Final Fantasy Tactics Advance recompiled natively on the watch: Wear OS port of FFTARecomp, plus Windows and Linux builds. Bring your own ROM."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-author",
-      "assets": {
-        "android": {
-          "pattern": "^FFTARecomp-wearos-arm\\d+\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-15T18:31:02Z"
+        "stars": 2,
+        "pushedAt": "2026-12-18T12:44:38Z"
       }
     },
     {
@@ -16910,7 +16959,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 594,
+        "stars": 596,
         "pushedAt": "2026-12-15T12:53:55Z"
       }
     },
@@ -16946,7 +16995,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 4,
+        "stars": 7,
         "pushedAt": "2026-12-17T03:42:42Z"
       }
     },
@@ -16982,8 +17031,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 40,
-        "pushedAt": "2026-12-17T05:26:47Z"
+        "stars": 42,
+        "pushedAt": "2026-12-18T12:18:54Z"
       }
     },
     {
@@ -17090,7 +17139,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 8,
+        "stars": 9,
         "pushedAt": "2026-12-15T21:10:15Z"
       }
     },
@@ -17172,7 +17221,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 90,
+        "stars": 91,
         "pushedAt": "2026-10-30T16:10:04Z"
       }
     },
@@ -17253,7 +17302,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1040,
+        "stars": 1042,
         "pushedAt": "2026-12-07T11:47:02Z"
       }
     },
@@ -17303,7 +17352,7 @@
       "setupHint": null,
       "stats": {
         "stars": 2729,
-        "pushedAt": "2026-12-16T17:03:04Z"
+        "pushedAt": "2026-12-17T16:41:18Z"
       }
     },
     {
@@ -17342,7 +17391,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 23,
+        "stars": 24,
         "pushedAt": "2026-11-14T17:38:44Z"
       }
     },
@@ -17391,7 +17440,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1644,
+        "stars": 1645,
         "pushedAt": "2026-11-08T19:47:02Z"
       }
     },
@@ -17488,7 +17537,7 @@
       },
       "stats": {
         "stars": 1128,
-        "pushedAt": "2026-12-16T16:35:56Z"
+        "pushedAt": "2026-12-17T16:35:11Z"
       }
     },
     {
@@ -17560,7 +17609,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 61,
+        "stars": 63,
         "pushedAt": "2026-12-09T12:21:47Z"
       }
     },
@@ -17605,7 +17654,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1111,
+        "stars": 1112,
         "pushedAt": "2026-11-25T11:33:07Z"
       }
     },
@@ -17646,7 +17695,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 4549,
+        "stars": 4548,
         "pushedAt": "2026-11-21T19:21:10Z"
       }
     },
@@ -17920,7 +17969,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 152,
+        "stars": 153,
         "pushedAt": "2026-12-15T20:45:46Z"
       }
     },
@@ -17961,7 +18010,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 429,
+        "stars": 430,
         "pushedAt": "2026-12-17T01:41:02Z"
       }
     },
@@ -18006,8 +18055,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 456,
-        "pushedAt": "2026-12-15T18:14:41Z"
+        "stars": 458,
+        "pushedAt": "2026-12-17T19:16:09Z"
       }
     },
     {
@@ -18102,11 +18151,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^GrabbedByTheGhoulies-on-device-preview\\.apk$",
+          "pattern": "^GBTGhoulies--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -18120,7 +18169,7 @@
       "setupHint": null,
       "stats": {
         "stars": 7,
-        "pushedAt": "2026-12-17T01:14:27Z"
+        "pushedAt": "2026-12-17T22:39:56Z"
       }
     },
     {
@@ -18193,42 +18242,6 @@
       "stats": {
         "stars": 21,
         "pushedAt": "2026-12-16T05:27:18Z"
-      }
-    },
-    {
-      "id": "gen1recomp-wearos",
-      "title": "Gen1recomp Wearos",
-      "platform": "gba",
-      "repo": "gusdslara/gen1recomp-wearos",
-      "authors": [
-        "gusdslara"
-      ],
-      "description": {
-        "en": "Gen1Recomp on Wear OS and everywhere: Pokémon Gen 1-3 native LÖVE port for watch, Android, Windows, Linux, macOS, iOS and handhelds. Bring your own ROM."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-author",
-      "assets": {
-        "android": {
-          "pattern": "^firered-wearos-\\d+\\.\\d+\\.\\d+-watch\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-15T18:40:25Z"
       }
     },
     {
@@ -18413,7 +18426,7 @@
       "setupHint": null,
       "stats": {
         "stars": 34,
-        "pushedAt": "2026-12-07T05:38:48Z"
+        "pushedAt": "2026-12-17T23:18:08Z"
       }
     },
     {
@@ -18562,7 +18575,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 79,
+        "stars": 80,
         "pushedAt": "2026-12-12T12:50:54Z"
       }
     },
@@ -18603,7 +18616,7 @@
       "setupHint": null,
       "stats": {
         "stars": 299,
-        "pushedAt": "2026-12-15T15:51:54Z"
+        "pushedAt": "2026-12-17T16:15:00Z"
       }
     },
     {
@@ -18643,7 +18656,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 102,
+        "stars": 103,
         "pushedAt": "2026-12-17T10:53:30Z"
       }
     },
@@ -18683,7 +18696,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 120,
+        "stars": 122,
         "pushedAt": "2026-12-17T10:57:38Z"
       }
     },
@@ -18760,7 +18773,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 206,
+        "stars": 207,
         "pushedAt": "2026-12-17T13:37:38Z"
       }
     },
@@ -18796,7 +18809,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 681,
+        "stars": 682,
         "pushedAt": "2026-12-17T08:47:22Z"
       }
     },
@@ -18841,8 +18854,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 131,
-        "pushedAt": "2026-12-13T09:01:10Z"
+        "stars": 132,
+        "pushedAt": "2026-12-18T04:33:42Z"
       }
     },
     {
@@ -18891,7 +18904,7 @@
       "setupHint": null,
       "stats": {
         "stars": 167,
-        "pushedAt": "2026-12-17T02:06:28Z"
+        "pushedAt": "2026-12-18T08:10:11Z"
       }
     },
     {
@@ -18939,7 +18952,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 165,
+        "stars": 177,
         "pushedAt": "2026-12-17T06:52:15Z"
       }
     },
@@ -18984,7 +18997,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 107,
+        "stars": 108,
         "pushedAt": "2026-12-13T09:01:15Z"
       }
     },
@@ -19032,7 +19045,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 387,
+        "stars": 389,
         "pushedAt": "2026-12-17T04:11:55Z"
       }
     },
@@ -19081,7 +19094,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 337,
+        "stars": 345,
         "pushedAt": "2026-12-14T01:59:15Z"
       }
     },
@@ -19215,7 +19228,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 413,
+        "stars": 415,
         "pushedAt": "2026-12-17T02:34:02Z"
       }
     },
@@ -19340,8 +19353,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 311,
-        "pushedAt": "2026-12-17T10:35:06Z"
+        "stars": 313,
+        "pushedAt": "2026-12-18T13:12:23Z"
       }
     },
     {
@@ -19405,7 +19418,7 @@
         "pt-BR": "Abra o God of War III.exe e escolha a pasta do jogo (a que tem o eboot.bin)."
       },
       "stats": {
-        "stars": 5179,
+        "stars": 5182,
         "pushedAt": "2026-12-15T03:07:42Z"
       }
     },
@@ -19441,7 +19454,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 255,
+        "stars": 258,
         "pushedAt": "2026-12-12T03:40:58Z"
       }
     },
@@ -19521,7 +19534,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 554,
+        "stars": 555,
         "pushedAt": "2026-10-30T17:57:22Z"
       }
     },
@@ -19686,7 +19699,7 @@
       "setupHint": null,
       "stats": {
         "stars": 25,
-        "pushedAt": "2026-12-12T20:27:16Z"
+        "pushedAt": "2026-12-17T17:57:38Z"
       }
     },
     {
@@ -19729,7 +19742,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1431,
+        "stars": 1432,
         "pushedAt": "2026-12-17T06:40:29Z"
       }
     },
@@ -19845,7 +19858,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 21,
+        "stars": 22,
         "pushedAt": "2026-12-10T22:27:50Z"
       }
     },
@@ -19886,7 +19899,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 873,
+        "stars": 872,
         "pushedAt": "2026-11-27T01:16:53Z"
       }
     },
@@ -19923,7 +19936,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 168,
+        "stars": 172,
         "pushedAt": "2026-12-03T08:06:15Z"
       }
     },
@@ -20342,7 +20355,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 81,
+        "stars": 83,
         "pushedAt": "2026-12-16T14:46:56Z"
       }
     },
@@ -20743,7 +20756,7 @@
       "setupHint": null,
       "stats": {
         "stars": 55,
-        "pushedAt": "2026-12-17T12:57:53Z"
+        "pushedAt": "2026-12-18T12:12:15Z"
       }
     },
     {
@@ -20815,7 +20828,7 @@
       "setupHint": null,
       "stats": {
         "stars": 53,
-        "pushedAt": "2026-12-17T04:04:06Z"
+        "pushedAt": "2026-12-17T15:12:19Z"
       }
     },
     {
@@ -20895,7 +20908,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 148,
+        "stars": 149,
         "pushedAt": "2026-11-25T16:15:30Z"
       }
     },
@@ -20971,7 +20984,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 58,
+        "stars": 59,
         "pushedAt": "2026-12-16T19:41:27Z"
       }
     },
@@ -21015,13 +21028,13 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 985,
+        "stars": 989,
         "pushedAt": "2026-12-10T15:59:22Z"
       }
     },
     {
       "id": "harbourmasters-lighthouse",
-      "title": "Banjo-Kazooie (Lighthouse)",
+      "title": "Banjo-Kazooie",
       "platform": "n64",
       "repo": "HarbourMasters/Lighthouse",
       "authors": [
@@ -21059,8 +21072,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 581,
-        "pushedAt": "2026-12-17T01:28:45Z"
+        "stars": 582,
+        "pushedAt": "2026-12-18T00:55:34Z"
       }
     },
     {
@@ -21103,7 +21116,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 597,
+        "stars": 599,
         "pushedAt": "2026-12-16T20:11:01Z"
       }
     },
@@ -21147,7 +21160,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 6255,
+        "stars": 6259,
         "pushedAt": "2026-12-13T07:41:47Z"
       }
     },
@@ -21191,7 +21204,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2526,
+        "stars": 2527,
         "pushedAt": "2026-10-22T15:55:20Z"
       }
     },
@@ -21268,7 +21281,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 60,
+        "stars": 61,
         "pushedAt": "2026-11-25T20:35:30Z"
       }
     },
@@ -21502,8 +21515,44 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1358,
-        "pushedAt": "2026-12-12T01:29:03Z"
+        "stars": 1359,
+        "pushedAt": "2026-12-17T23:51:57Z"
+      }
+    },
+    {
+      "id": "hctp-ps-2",
+      "title": "HCTP PS 2",
+      "platform": "ps2",
+      "repo": "PotatoRecomp/HCTP-PS2Recomp",
+      "authors": [
+        "PotatoRecomp"
+      ],
+      "description": {
+        "en": "An unofficial native PC (Windows x64) and Android (ARM64) port of WWE SmackDown! Here Comes the Pain (PS2) via static recompilation."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-author",
+      "assets": {
+        "android": {
+          "pattern": "^HCTP-Android\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 1,
+        "pushedAt": "2026-12-18T10:28:31Z"
       }
     },
     {
@@ -21610,7 +21659,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5489,
+        "stars": 5492,
         "pushedAt": "2026-11-28T12:01:17Z"
       }
     },
@@ -21652,7 +21701,7 @@
       "setupHint": null,
       "stats": {
         "stars": 240,
-        "pushedAt": "2026-12-17T05:03:58Z"
+        "pushedAt": "2026-12-18T07:24:37Z"
       }
     },
     {
@@ -21761,7 +21810,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 20,
+        "stars": 21,
         "pushedAt": "2026-12-14T16:34:08Z"
       }
     },
@@ -21837,7 +21886,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 286,
+        "stars": 285,
         "pushedAt": "2026-12-04T16:31:30Z"
       }
     },
@@ -21874,7 +21923,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 106,
+        "stars": 107,
         "pushedAt": "2026-12-01T18:51:03Z"
       }
     },
@@ -21951,7 +22000,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 29,
+        "stars": 30,
         "pushedAt": "2026-11-27T21:02:20Z"
       }
     },
@@ -22059,8 +22108,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 236,
-        "pushedAt": "2026-12-17T06:10:26Z"
+        "stars": 238,
+        "pushedAt": "2026-12-17T21:26:40Z"
       }
     },
     {
@@ -22085,6 +22134,10 @@
         "win32": {
           "pattern": "^Fable_\\d+_recomp_v\\d+\\.\\d+\\.\\d+_windows\\.zip$",
           "executable": null
+        },
+        "linux": {
+          "pattern": "^Fable_\\d+_recomp_v\\d+\\.\\d+\\.\\d+_linux\\.tar\\.gz$",
+          "executable": null
         }
       },
       "game": {
@@ -22096,8 +22149,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 767,
-        "pushedAt": "2026-12-17T05:14:22Z"
+        "stars": 777,
+        "pushedAt": "2026-12-17T18:41:03Z"
       }
     },
     {
@@ -22206,7 +22259,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 13,
+        "stars": 14,
         "pushedAt": "2026-11-27T15:50:13Z"
       }
     },
@@ -22243,7 +22296,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 109,
+        "stars": 108,
         "pushedAt": "2026-11-18T12:49:31Z"
       }
     },
@@ -22279,7 +22332,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 108,
+        "stars": 109,
         "pushedAt": "2026-11-21T15:16:52Z"
       }
     },
@@ -22392,7 +22445,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 255,
+        "stars": 256,
         "pushedAt": "2026-11-23T18:17:53Z"
       }
     },
@@ -22650,7 +22703,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 49,
+        "stars": 48,
         "pushedAt": "2026-11-26T20:07:41Z"
       }
     },
@@ -22764,7 +22817,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 33,
+        "stars": 34,
         "pushedAt": "2026-09-13T21:05:58Z"
       }
     },
@@ -22809,8 +22862,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 207,
-        "pushedAt": "2026-12-16T11:28:05Z"
+        "stars": 208,
+        "pushedAt": "2026-12-18T13:16:13Z"
       }
     },
     {
@@ -22849,8 +22902,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 98,
-        "pushedAt": "2026-12-14T23:18:37Z"
+        "stars": 99,
+        "pushedAt": "2026-12-17T22:54:55Z"
       }
     },
     {
@@ -22890,8 +22943,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 142,
-        "pushedAt": "2026-12-09T16:53:51Z"
+        "stars": 143,
+        "pushedAt": "2026-12-17T14:16:29Z"
       }
     },
     {
@@ -22926,7 +22979,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 76,
+        "stars": 78,
         "pushedAt": "2026-08-23T15:46:56Z"
       }
     },
@@ -22998,7 +23051,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 120,
+        "stars": 121,
         "pushedAt": "2026-10-19T15:11:36Z"
       }
     },
@@ -23114,7 +23167,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 14,
+        "stars": 15,
         "pushedAt": "2026-12-12T20:41:09Z"
       }
     },
@@ -23173,7 +23226,7 @@
       "source": "auto",
       "assets": {
         "win32": {
-          "pattern": "^Engage-Setup-windows\\.zip$",
+          "pattern": "^Rengage-Setup-windows\\.zip$",
           "executable": null
         }
       },
@@ -23187,7 +23240,7 @@
       "setupHint": null,
       "stats": {
         "stars": 16,
-        "pushedAt": "2026-11-18T16:40:40Z"
+        "pushedAt": "2026-12-18T12:21:52Z"
       }
     },
     {
@@ -23223,7 +23276,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 109,
+        "stars": 111,
         "pushedAt": "2026-11-11T17:14:55Z"
       }
     },
@@ -23335,7 +23388,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1519,
+        "stars": 1526,
         "pushedAt": "2026-12-10T00:10:57Z"
       }
     },
@@ -23495,8 +23548,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 147,
-        "pushedAt": "2026-12-17T04:16:37Z"
+        "stars": 149,
+        "pushedAt": "2026-12-18T10:15:44Z"
       }
     },
     {
@@ -23616,8 +23669,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1118,
-        "pushedAt": "2026-12-17T05:42:12Z"
+        "stars": 1119,
+        "pushedAt": "2026-12-17T23:29:30Z"
       }
     },
     {
@@ -23805,7 +23858,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 928,
+        "stars": 931,
         "pushedAt": "2026-11-27T23:45:35Z"
       }
     },
@@ -23926,8 +23979,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 290,
-        "pushedAt": "2026-12-17T01:07:02Z"
+        "stars": 292,
+        "pushedAt": "2026-12-18T09:26:20Z"
       }
     },
     {
@@ -23964,7 +24017,7 @@
       "setupHint": null,
       "stats": {
         "stars": 556,
-        "pushedAt": "2026-12-13T15:27:33Z"
+        "pushedAt": "2026-12-18T12:03:00Z"
       }
     },
     {
@@ -24000,7 +24053,7 @@
       "setupHint": null,
       "stats": {
         "stars": 30,
-        "pushedAt": "2026-12-17T08:59:15Z"
+        "pushedAt": "2026-12-18T10:19:41Z"
       }
     },
     {
@@ -24137,7 +24190,7 @@
       "setupHint": null,
       "stats": {
         "stars": 202,
-        "pushedAt": "2026-12-09T01:57:37Z"
+        "pushedAt": "2026-12-18T01:50:09Z"
       }
     },
     {
@@ -24209,7 +24262,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 222,
+        "stars": 224,
         "pushedAt": "2026-12-13T14:09:28Z"
       }
     },
@@ -24246,7 +24299,7 @@
       "setupHint": null,
       "stats": {
         "stars": 30,
-        "pushedAt": "2026-12-17T00:28:17Z"
+        "pushedAt": "2026-12-17T23:09:52Z"
       }
     },
     {
@@ -24330,7 +24383,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 74,
+        "stars": 75,
         "pushedAt": "2026-12-07T22:30:38Z"
       }
     },
@@ -24404,7 +24457,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 32,
+        "stars": 33,
         "pushedAt": "2026-11-10T22:57:33Z"
       }
     },
@@ -24477,7 +24530,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 33,
+        "stars": 34,
         "pushedAt": "2026-11-07T18:15:02Z"
       }
     },
@@ -24519,7 +24572,7 @@
     },
     {
       "id": "jayeldragon-paper-boat-android-port",
-      "title": "Paper Mario 64 (PaperBoat (Android))",
+      "title": "Paper Mario (PaperBoat Android Port)",
       "platform": "n64",
       "repo": "JayElDragon/Paper-Boat-Android-Port",
       "authors": [
@@ -24534,7 +24587,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "android": {
           "pattern": "^Paper\\.Boat\\.apk$",
@@ -24587,7 +24639,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
+        "stars": 16,
         "pushedAt": "2026-11-13T08:40:08Z"
       }
     },
@@ -24629,7 +24681,7 @@
     },
     {
       "id": "jedeyesniv-art-pacman-ce-pc-recomp",
-      "title": "Pac-Man Championship Edition (Pac-Man Championship Edition (2007): native PC port)",
+      "title": "PAC-MAN Championship Edition (Pac-Man Championship Edition: native PC port)",
       "platform": "xbox360",
       "repo": "jedeyesniv-art/Pacman-CE-PC-Recomp",
       "authors": [
@@ -24644,7 +24696,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "win32": {
           "pattern": "^PacManCE-\\d+\\.\\d+\\.\\d+-windows\\.zip$",
@@ -24749,7 +24800,7 @@
       "setupHint": null,
       "stats": {
         "stars": 28,
-        "pushedAt": "2026-12-17T00:36:13Z"
+        "pushedAt": "2026-12-17T16:45:12Z"
       }
     },
     {
@@ -24872,7 +24923,7 @@
       "setupHint": null,
       "stats": {
         "stars": 17,
-        "pushedAt": "2026-12-17T00:22:29Z"
+        "pushedAt": "2026-12-17T19:25:22Z"
       }
     },
     {
@@ -24911,7 +24962,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 26,
+        "stars": 28,
         "pushedAt": "2026-12-17T00:28:34Z"
       }
     },
@@ -24947,8 +24998,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 115,
-        "pushedAt": "2026-12-17T12:03:34Z"
+        "stars": 116,
+        "pushedAt": "2026-12-18T09:43:23Z"
       }
     },
     {
@@ -25020,7 +25071,7 @@
       "setupHint": null,
       "stats": {
         "stars": 72,
-        "pushedAt": "2026-12-14T13:17:48Z"
+        "pushedAt": "2026-12-18T07:47:25Z"
       }
     },
     {
@@ -25092,7 +25143,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5486,
+        "stars": 5493,
         "pushedAt": "2026-12-14T20:16:35Z"
       }
     },
@@ -25247,7 +25298,7 @@
       "setupHint": null,
       "stats": {
         "stars": 100,
-        "pushedAt": "2026-12-14T21:35:51Z"
+        "pushedAt": "2026-12-17T18:25:07Z"
       }
     },
     {
@@ -25286,8 +25337,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 464,
-        "pushedAt": "2026-12-17T04:00:18Z"
+        "stars": 465,
+        "pushedAt": "2026-12-17T21:22:30Z"
       }
     },
     {
@@ -25323,7 +25374,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 50,
+        "stars": 51,
         "pushedAt": "2026-12-16T03:23:00Z"
       }
     },
@@ -25408,7 +25459,7 @@
       "setupHint": null,
       "stats": {
         "stars": 83,
-        "pushedAt": "2026-12-17T02:04:06Z"
+        "pushedAt": "2026-12-17T21:23:05Z"
       }
     },
     {
@@ -25534,7 +25585,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 258,
+        "stars": 259,
         "pushedAt": "2026-10-31T07:03:33Z"
       }
     },
@@ -25847,8 +25898,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 555,
-        "pushedAt": "2026-12-16T18:59:05Z"
+        "stars": 556,
+        "pushedAt": "2026-12-17T15:10:22Z"
       }
     },
     {
@@ -25959,7 +26010,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 22,
+        "stars": 23,
         "pushedAt": "2026-11-11T05:27:01Z"
       }
     },
@@ -26008,7 +26059,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 354,
+        "stars": 355,
         "pushedAt": "2026-12-14T17:05:09Z"
       }
     },
@@ -26052,8 +26103,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 439,
-        "pushedAt": "2026-12-17T06:28:15Z"
+        "stars": 446,
+        "pushedAt": "2026-12-18T13:15:10Z"
       }
     },
     {
@@ -26286,7 +26337,7 @@
       "setupHint": null,
       "stats": {
         "stars": 30,
-        "pushedAt": "2026-12-12T11:29:11Z"
+        "pushedAt": "2026-12-18T04:20:19Z"
       }
     },
     {
@@ -26321,7 +26372,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 74,
+        "stars": 75,
         "pushedAt": "2026-12-15T00:25:16Z"
       }
     },
@@ -26358,7 +26409,7 @@
       "setupHint": null,
       "stats": {
         "stars": 81,
-        "pushedAt": "2026-12-15T15:45:57Z"
+        "pushedAt": "2026-12-18T08:39:46Z"
       }
     },
     {
@@ -26402,8 +26453,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 740,
-        "pushedAt": "2026-12-17T10:34:42Z"
+        "stars": 750,
+        "pushedAt": "2026-12-18T12:20:12Z"
       }
     },
     {
@@ -26511,7 +26562,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2171,
+        "stars": 2173,
         "pushedAt": "2026-12-14T13:16:00Z"
       }
     },
@@ -26551,8 +26602,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 41,
-        "pushedAt": "2026-12-16T02:05:53Z"
+        "stars": 43,
+        "pushedAt": "2026-12-17T19:44:56Z"
       }
     },
     {
@@ -26587,7 +26638,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 11,
+        "stars": 12,
         "pushedAt": "2026-12-13T14:01:40Z"
       }
     },
@@ -26627,7 +26678,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 75,
+        "stars": 77,
         "pushedAt": "2026-12-16T00:41:56Z"
       }
     },
@@ -26669,7 +26720,7 @@
     },
     {
       "id": "khasinski-parasite-eve-ii-pc",
-      "title": "Parasite Eve II (Parasite Eve II PC)",
+      "title": "Parasite Eve II (Parasite Eve II native PC port)",
       "platform": "ps1",
       "repo": "khasinski/parasite-eve-ii-pc",
       "authors": [
@@ -26680,11 +26731,10 @@
       },
       "coverImageUrl": null,
       "heroImageUrl": null,
-      "status": "experimental",
+      "status": "playable",
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "win32": {
           "pattern": "^Parasite-Eve-II-\\d+\\.\\d+\\.\\d+-windows-x\\d+_\\d+-experimental\\.zip$",
@@ -26708,7 +26758,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
+        "stars": 25,
         "pushedAt": "2026-12-06T17:08:46Z"
       }
     },
@@ -26729,7 +26779,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "win32": {
           "pattern": "^Parasite-Eve-\\d+\\.\\d+\\.\\d+-windows-x\\d+_\\d+-experimental\\.zip$",
@@ -26757,7 +26806,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 159,
+        "stars": 161,
         "pushedAt": "2026-12-16T01:16:02Z"
       }
     },
@@ -26797,7 +26846,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 57,
+        "stars": 58,
         "pushedAt": "2026-12-13T23:01:23Z"
       }
     },
@@ -26837,7 +26886,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 203,
+        "stars": 204,
         "pushedAt": "2026-12-13T23:00:47Z"
       }
     },
@@ -26878,7 +26927,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 375,
+        "stars": 376,
         "pushedAt": "2026-12-13T22:59:09Z"
       }
     },
@@ -26962,7 +27011,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
+        "stars": 17,
         "pushedAt": "2026-11-02T20:18:35Z"
       }
     },
@@ -27011,7 +27060,7 @@
       "setupHint": null,
       "stats": {
         "stars": 13,
-        "pushedAt": "2026-12-17T07:30:07Z"
+        "pushedAt": "2026-12-18T03:26:01Z"
       }
     },
     {
@@ -27091,13 +27140,13 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 148,
-        "pushedAt": "2026-12-14T15:02:35Z"
+        "stars": 150,
+        "pushedAt": "2026-12-17T22:44:05Z"
       }
     },
     {
       "id": "kirby1237-parappatherapperrecomp",
-      "title": "PaRappa The Rapper (PaRappaTheRapper Recomp)",
+      "title": "PaRappa the Rapper (PaRappaTheRapperRecomp)",
       "platform": "ps1",
       "repo": "kirby1237/PaRappaTheRapperRecomp",
       "authors": [
@@ -27112,7 +27161,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "win32": {
           "pattern": "^prtr-v\\d+\\.\\d+\\.\\d+-windows-x\\d+\\.zip$",
@@ -27205,7 +27253,7 @@
       "setupHint": null,
       "stats": {
         "stars": 6,
-        "pushedAt": "2026-12-17T13:39:12Z"
+        "pushedAt": "2026-12-17T13:45:07Z"
       }
     },
     {
@@ -27242,7 +27290,7 @@
       "setupHint": null,
       "stats": {
         "stars": 13,
-        "pushedAt": "2026-11-15T21:44:37Z"
+        "pushedAt": "2026-12-18T00:36:12Z"
       }
     },
     {
@@ -27277,8 +27325,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 185,
-        "pushedAt": "2026-12-17T03:41:33Z"
+        "stars": 187,
+        "pushedAt": "2026-12-18T07:29:32Z"
       }
     },
     {
@@ -27357,7 +27405,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 348,
+        "stars": 349,
         "pushedAt": "2026-11-22T11:52:54Z"
       }
     },
@@ -27374,7 +27422,7 @@
       },
       "coverImageUrl": null,
       "heroImageUrl": null,
-      "status": "partial",
+      "status": "playable",
       "tested": false,
       "channel": "latest",
       "source": "auto",
@@ -27393,8 +27441,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
-        "pushedAt": "2026-12-16T19:13:51Z"
+        "stars": 16,
+        "pushedAt": "2026-12-17T17:23:42Z"
       }
     },
     {
@@ -27470,7 +27518,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 124,
+        "stars": 125,
         "pushedAt": "2026-12-13T21:12:17Z"
       }
     },
@@ -27668,8 +27716,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 366,
-        "pushedAt": "2026-12-16T16:54:39Z"
+        "stars": 367,
+        "pushedAt": "2026-12-18T12:07:07Z"
       }
     },
     {
@@ -27708,7 +27756,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1004,
+        "stars": 1005,
         "pushedAt": "2026-11-23T21:45:13Z"
       }
     },
@@ -27781,8 +27829,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 296,
-        "pushedAt": "2026-12-17T03:44:06Z"
+        "stars": 298,
+        "pushedAt": "2026-12-18T05:18:09Z"
       }
     },
     {
@@ -27863,7 +27911,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 13131,
+        "stars": 13134,
         "pushedAt": "2026-12-04T01:23:55Z"
       }
     },
@@ -27941,6 +27989,42 @@
       }
     },
     {
+      "id": "lanceur-pour-jeux-3-ds-et-game-cube-recompil-s-en-natif",
+      "title": "Lanceur Pour Jeux 3 DS Et Game Cube Recompilés En Natif",
+      "platform": "gamecube",
+      "repo": "zeranemesis/Decompii",
+      "authors": [
+        "zeranemesis"
+      ],
+      "description": {
+        "en": "Lanceur pour jeux 3DS et GameCube recompilés en natif (ctrnative, dolnative)"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-author",
+      "assets": {
+        "android": {
+          "pattern": "^Decompii-android-arm\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 0,
+        "pushedAt": "2026-12-18T11:15:30Z"
+      }
+    },
+    {
       "id": "lancommander-tonywasaproskater",
       "title": "Tony Hawk's Pro Skater (Tony Was A Pro Skater)",
       "platform": "ps1",
@@ -28013,7 +28097,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 93,
+        "stars": 94,
         "pushedAt": "2026-12-13T05:24:15Z"
       }
     },
@@ -28086,7 +28170,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 124,
+        "stars": 125,
         "pushedAt": "2026-12-17T00:30:09Z"
       }
     },
@@ -28386,7 +28470,7 @@
       "setupHint": null,
       "stats": {
         "stars": 65,
-        "pushedAt": "2026-12-16T14:44:00Z"
+        "pushedAt": "2026-12-17T17:20:50Z"
       }
     },
     {
@@ -28425,8 +28509,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 271,
-        "pushedAt": "2026-12-10T01:49:37Z"
+        "stars": 272,
+        "pushedAt": "2026-12-18T01:42:25Z"
       }
     },
     {
@@ -28680,7 +28764,7 @@
       "setupHint": null,
       "stats": {
         "stars": 0,
-        "pushedAt": "2026-12-16T22:57:34Z"
+        "pushedAt": "2026-12-18T02:51:01Z"
       }
     },
     {
@@ -28759,7 +28843,7 @@
     },
     {
       "id": "llcoolt-paper-cut",
-      "title": "Paper Mario The Thousand-Year Door (Paper Cut)",
+      "title": "Paper Mario: The Thousand-Year Door (Paper Cut)",
       "platform": "gamecube",
       "repo": "LLCOOLT/paper-cut",
       "authors": [
@@ -28774,7 +28858,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "win32": {
           "pattern": "^papercut-\\d+\\.\\d+\\.\\d+-windows-x\\d+\\.zip$",
@@ -28802,13 +28885,13 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 207,
+        "stars": 208,
         "pushedAt": "2026-12-14T12:52:16Z"
       }
     },
     {
       "id": "lomoxsoft-afrosamurairecomp",
-      "title": "Afro Samurai",
+      "title": "Afro Samurai (Afro Samurai Recomp)",
       "platform": "xbox360",
       "repo": "LomoXSoft/AfroSamuraiRecomp",
       "authors": [
@@ -28838,7 +28921,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 37,
+        "stars": 41,
         "pushedAt": "2026-12-16T04:43:58Z"
       }
     },
@@ -28927,51 +29010,6 @@
       }
     },
     {
-      "id": "loreanxavier-pt-pc",
-      "title": "P.T. (P.T. for PC)",
-      "platform": "ps4",
-      "repo": "LoreanXavier/pt-pc",
-      "authors": [
-        "LoreanXavier"
-      ],
-      "description": {
-        "en": "Native PC port of P.T. (runs from your own PS4 game files)"
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "playable",
-      "tested": false,
-      "channel": "latest",
-      "source": "auto",
-      "aiFlag": true,
-      "assets": {
-        "win32": {
-          "pattern": "^P\\.T\\.PC\\.Port-portable-windows\\.zip$",
-          "executable": null
-        },
-        "linux": {
-          "pattern": "^P\\.T\\.PC\\.Port-portable-linux\\.zip$",
-          "executable": null
-        },
-        "darwin": {
-          "pattern": "^P\\.T\\.PC\\.Port-macOS-arm\\d+\\.zip$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 2655,
-        "pushedAt": "2026-12-14T08:23:13Z"
-      }
-    },
-    {
       "id": "lostthecodeinside-tales-of-the-abyss-rebirth-pc",
       "title": "Tales of the Abyss (Tales of the Abyss: Rebirth PC)",
       "platform": "ps2",
@@ -29048,7 +29086,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 457,
+        "stars": 459,
         "pushedAt": "2026-11-06T12:54:12Z"
       }
     },
@@ -29072,15 +29110,15 @@
       "aiFlag": true,
       "assets": {
         "win32": {
-          "pattern": "^DKB-Setup-\\d+\\.\\d+\\.\\d+\\+aa\\d+b\\d+bc\\d+-windows\\.zip$",
+          "pattern": "^DKB-Setup-\\d+\\.\\d+\\.\\d+\\+\\d+b\\d+-windows\\.zip$",
           "executable": null
         },
         "linux": {
-          "pattern": "^DKB-Setup-\\d+\\.\\d+\\.\\d+\\+aa\\d+b\\d+bc\\d+-x\\d+_\\d+\\.AppImage$",
+          "pattern": "^DKB-Setup-\\d+\\.\\d+\\.\\d+\\+\\d+b\\d+-x\\d+_\\d+\\.AppImage$",
           "executable": null
         },
         "darwin": {
-          "pattern": "^DKB-Setup-\\d+\\.\\d+\\.\\d+\\+aa\\d+b\\d+bc\\d+-macos-arm\\d+\\.zip$",
+          "pattern": "^DKB-Setup-\\d+\\.\\d+\\.\\d+\\+\\d+b\\d+-macos-arm\\d+\\.zip$",
           "executable": null
         }
       },
@@ -29093,8 +29131,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1774,
-        "pushedAt": "2026-12-17T12:21:37Z"
+        "stars": 1780,
+        "pushedAt": "2026-12-17T21:19:23Z"
       }
     },
     {
@@ -29130,7 +29168,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 302,
+        "stars": 304,
         "pushedAt": "2026-12-10T04:36:13Z"
       }
     },
@@ -29579,11 +29617,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^ApbArcade-on-device-preview\\.apk$",
+          "pattern": "^ApbArcade--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -29597,7 +29635,7 @@
       "setupHint": null,
       "stats": {
         "stars": 1,
-        "pushedAt": "2026-12-17T01:10:55Z"
+        "pushedAt": "2026-12-17T22:40:06Z"
       }
     },
     {
@@ -29615,11 +29653,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^PunchOut-on-device-preview\\.apk$",
+          "pattern": "^PunchOutWii--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -29633,7 +29671,7 @@
       "setupHint": null,
       "stats": {
         "stars": 9,
-        "pushedAt": "2026-12-17T01:08:31Z"
+        "pushedAt": "2026-12-17T22:41:42Z"
       }
     },
     {
@@ -29712,7 +29750,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 122,
+        "stars": 125,
         "pushedAt": "2026-12-16T13:12:32Z"
       }
     },
@@ -29753,7 +29791,7 @@
       "setupHint": null,
       "stats": {
         "stars": 46,
-        "pushedAt": "2026-12-17T00:36:21Z"
+        "pushedAt": "2026-12-18T04:46:08Z"
       }
     },
     {
@@ -29860,7 +29898,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 93,
+        "stars": 94,
         "pushedAt": "2026-12-15T21:10:10Z"
       }
     },
@@ -29949,8 +29987,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1732,
-        "pushedAt": "2026-12-17T13:15:47Z"
+        "stars": 1741,
+        "pushedAt": "2026-12-18T13:17:22Z"
       }
     },
     {
@@ -29995,7 +30033,7 @@
       "setupHint": null,
       "stats": {
         "stars": 124,
-        "pushedAt": "2026-12-17T13:04:25Z"
+        "pushedAt": "2026-12-18T08:51:54Z"
       }
     },
     {
@@ -30090,11 +30128,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^MarioKartDD-on-device-preview\\.apk$",
+          "pattern": "^MarioKartDD--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -30108,7 +30146,7 @@
       "setupHint": null,
       "stats": {
         "stars": 9,
-        "pushedAt": "2026-12-17T01:12:42Z"
+        "pushedAt": "2026-12-17T22:41:54Z"
       }
     },
     {
@@ -30148,7 +30186,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 152,
+        "stars": 153,
         "pushedAt": "2026-12-04T15:38:39Z"
       }
     },
@@ -30196,7 +30234,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 10,
+        "stars": 11,
         "pushedAt": "2026-12-16T15:17:19Z"
       }
     },
@@ -30233,7 +30271,7 @@
       "setupHint": null,
       "stats": {
         "stars": 12,
-        "pushedAt": "2026-12-17T03:59:52Z"
+        "pushedAt": "2026-12-17T15:22:55Z"
       }
     },
     {
@@ -30305,7 +30343,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 60,
+        "stars": 62,
         "pushedAt": "2026-09-26T10:49:07Z"
       }
     },
@@ -30345,7 +30383,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 264,
+        "stars": 265,
         "pushedAt": "2026-12-02T23:25:49Z"
       }
     },
@@ -30494,7 +30532,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 40,
+        "stars": 41,
         "pushedAt": "2026-11-26T20:21:24Z"
       }
     },
@@ -30579,8 +30617,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 468,
-        "pushedAt": "2026-12-17T09:42:24Z"
+        "stars": 473,
+        "pushedAt": "2026-12-18T09:27:57Z"
       }
     },
     {
@@ -30628,8 +30666,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 354,
-        "pushedAt": "2026-12-17T10:00:36Z"
+        "stars": 362,
+        "pushedAt": "2026-12-18T08:08:41Z"
       }
     },
     {
@@ -30668,7 +30706,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 33,
+        "stars": 38,
         "pushedAt": "2026-12-15T17:23:02Z"
       }
     },
@@ -30789,8 +30827,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 122,
-        "pushedAt": "2026-12-16T21:31:16Z"
+        "stars": 124,
+        "pushedAt": "2026-12-17T19:56:21Z"
       }
     },
     {
@@ -30908,7 +30946,7 @@
       "setupHint": null,
       "stats": {
         "stars": 60,
-        "pushedAt": "2026-12-17T10:11:57Z"
+        "pushedAt": "2026-12-18T10:42:27Z"
       }
     },
     {
@@ -31073,7 +31111,7 @@
       "setupHint": null,
       "stats": {
         "stars": 124,
-        "pushedAt": "2026-12-16T19:43:22Z"
+        "pushedAt": "2026-12-18T13:05:24Z"
       }
     },
     {
@@ -31116,7 +31154,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1879,
+        "stars": 1882,
         "pushedAt": "2026-12-08T22:02:12Z"
       }
     },
@@ -31276,7 +31314,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 295,
+        "stars": 296,
         "pushedAt": "2026-04-30T20:35:04Z"
       }
     },
@@ -31313,7 +31351,7 @@
       "setupHint": null,
       "stats": {
         "stars": 156,
-        "pushedAt": "2026-12-17T01:43:14Z"
+        "pushedAt": "2026-12-18T12:02:37Z"
       }
     },
     {
@@ -31349,7 +31387,7 @@
       "setupHint": null,
       "stats": {
         "stars": 0,
-        "pushedAt": "2026-12-17T13:02:46Z"
+        "pushedAt": "2026-12-18T13:18:26Z"
       }
     },
     {
@@ -31388,7 +31426,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5302,
+        "stars": 5303,
         "pushedAt": "2026-12-10T15:34:22Z"
       }
     },
@@ -31429,42 +31467,6 @@
       }
     },
     {
-      "id": "metal-gear-solid",
-      "title": "Metal Gear Solid",
-      "platform": "ps1",
-      "repo": "gusdslara/mgsone-recomp-wearos",
-      "authors": [
-        "gusdslara"
-      ],
-      "description": {
-        "en": "Metal Gear Solid (PS1) native static recompilation on Wear OS, Windows and Linux. Stealth stick, gyro aiming. Bring your own discs."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-author",
-      "assets": {
-        "android": {
-          "pattern": "^mgsone-wearos-v\\d+\\.\\d+\\.\\d+-phone\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-16T14:07:28Z"
-      }
-    },
-    {
       "id": "metal-gear-solid-2-hd",
       "title": "Metal Gear Solid 2 HD",
       "platform": "other",
@@ -31496,7 +31498,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 70,
+        "stars": 71,
         "pushedAt": "2026-10-24T04:41:47Z"
       }
     },
@@ -31537,7 +31539,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 720,
+        "stars": 723,
         "pushedAt": "2026-12-13T05:03:45Z"
       }
     },
@@ -31609,7 +31611,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5,
+        "stars": 6,
         "pushedAt": "2026-12-12T20:57:30Z"
       }
     },
@@ -31809,8 +31811,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 131,
-        "pushedAt": "2026-12-16T21:41:23Z"
+        "stars": 134,
+        "pushedAt": "2026-12-18T13:08:03Z"
       }
     },
     {
@@ -31854,7 +31856,7 @@
       "setupHint": null,
       "stats": {
         "stars": 171,
-        "pushedAt": "2026-12-16T16:22:49Z"
+        "pushedAt": "2026-12-17T14:58:18Z"
       }
     },
     {
@@ -31895,7 +31897,7 @@
       "setupHint": null,
       "stats": {
         "stars": 23,
-        "pushedAt": "2026-12-16T18:13:03Z"
+        "pushedAt": "2026-12-17T14:26:21Z"
       }
     },
     {
@@ -32199,8 +32201,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
-        "pushedAt": "2026-12-17T04:43:33Z"
+        "stars": 25,
+        "pushedAt": "2026-12-18T00:54:10Z"
       }
     },
     {
@@ -32429,7 +32431,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 25,
+        "stars": 26,
         "pushedAt": "2026-12-12T02:23:34Z"
       }
     },
@@ -32510,8 +32512,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 39,
-        "pushedAt": "2026-12-16T21:24:46Z"
+        "stars": 40,
+        "pushedAt": "2026-12-17T19:12:23Z"
       }
     },
     {
@@ -32592,8 +32594,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 951,
-        "pushedAt": "2026-12-17T11:05:31Z"
+        "stars": 958,
+        "pushedAt": "2026-12-17T22:59:25Z"
       }
     },
     {
@@ -32605,7 +32607,7 @@
         "MormonFTP-hub"
       ],
       "description": {
-        "en": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware."
+        "en": "Unofficial native PC port of Gran Turismo 5 (PS3), made by static recompilation: not an emulator. Windows and Linux. Needs your own GT5 disc: Europe, North America or Asia, version 1.00 up to 2.17. Code and tools only: no game files, keys or firmware."
       },
       "coverImageUrl": null,
       "heroImageUrl": null,
@@ -32629,8 +32631,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 172,
-        "pushedAt": "2026-12-17T05:04:10Z"
+        "stars": 187,
+        "pushedAt": "2026-12-18T07:29:25Z"
       }
     },
     {
@@ -32665,8 +32667,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 64,
-        "pushedAt": "2026-12-15T21:55:07Z"
+        "stars": 66,
+        "pushedAt": "2026-12-18T12:29:05Z"
       }
     },
     {
@@ -32928,55 +32930,6 @@
       }
     },
     {
-      "id": "mr-finster-akmw40",
-      "title": "Alex Kidd in Miracle World",
-      "platform": "other",
-      "repo": "mr-finster/akmw40",
-      "authors": [
-        "mr-finster"
-      ],
-      "description": {
-        "en": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "playable",
-      "tested": false,
-      "channel": "latest",
-      "source": "auto",
-      "aiFlag": true,
-      "assets": {
-        "win32": {
-          "pattern": "^AlexKidd-windows\\.zip$",
-          "executable": null
-        },
-        "linux": {
-          "pattern": "^AlexKidd-linux-x\\d+_\\d+\\.tar\\.gz$",
-          "executable": null
-        },
-        "darwin": {
-          "pattern": "^AlexKidd-mac\\.zip$",
-          "executable": null
-        },
-        "android": {
-          "pattern": "^AlexKidd-android\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 53,
-        "pushedAt": "2026-12-16T23:40:27Z"
-      }
-    },
-    {
       "id": "mr-finster-vf1-recomp",
       "title": "Virtua Fighter (Virtua Fighter Recomp)",
       "platform": "arcade",
@@ -33181,52 +33134,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
-        "pushedAt": "2026-12-16T12:27:04Z"
-      }
-    },
-    {
-      "id": "mrjackspade-supermetroiddecomp",
-      "title": "Super Metroid (SuperMetroidDecomp)",
-      "platform": "snes",
-      "repo": "MrJackSpade/SuperMetroidDecomp",
-      "authors": [
-        "MrJackSpade"
-      ],
-      "description": {
-        "en": "Community project. Requires your own copy of the game."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "partial",
-      "tested": false,
-      "channel": "latest",
-      "source": "auto",
-      "assets": {
-        "win32": {
-          "pattern": "^SuperMetroid-Rebirth-windows-x\\d+\\.zip$",
-          "executable": null
-        },
-        "linux": {
-          "pattern": "^SuperMetroid-Rebirth-linux-x\\d+_\\d+\\.AppImage$",
-          "executable": null
-        },
-        "android": {
-          "pattern": "^SuperMetroid-Rebirth-android-arm\\d+\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 255,
-        "pushedAt": "2026-12-17T07:49:16Z"
+        "stars": 16,
+        "pushedAt": "2026-12-18T13:20:56Z"
       }
     },
     {
@@ -34056,7 +33965,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 259,
+        "stars": 260,
         "pushedAt": "2026-12-16T21:59:32Z"
       }
     },
@@ -34166,7 +34075,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 297,
+        "stars": 299,
         "pushedAt": "2026-12-07T19:11:37Z"
       }
     },
@@ -34355,7 +34264,7 @@
       "setupHint": null,
       "stats": {
         "stars": 39,
-        "pushedAt": "2026-12-07T22:55:04Z"
+        "pushedAt": "2026-12-17T18:30:17Z"
       }
     },
     {
@@ -34391,7 +34300,7 @@
       "setupHint": null,
       "stats": {
         "stars": 48,
-        "pushedAt": "2026-12-13T00:20:36Z"
+        "pushedAt": "2026-12-17T18:30:04Z"
       }
     },
     {
@@ -34427,7 +34336,7 @@
       "setupHint": null,
       "stats": {
         "stars": 35,
-        "pushedAt": "2026-12-07T22:54:57Z"
+        "pushedAt": "2026-12-17T18:29:53Z"
       }
     },
     {
@@ -34463,7 +34372,7 @@
       "setupHint": null,
       "stats": {
         "stars": 44,
-        "pushedAt": "2026-12-16T21:59:43Z"
+        "pushedAt": "2026-12-17T15:13:46Z"
       }
     },
     {
@@ -34498,7 +34407,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 27,
+        "stars": 28,
         "pushedAt": "2026-12-07T19:11:40Z"
       }
     },
@@ -34538,8 +34447,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 68,
-        "pushedAt": "2026-12-02T21:24:42Z"
+        "stars": 69,
+        "pushedAt": "2026-12-17T15:21:33Z"
       }
     },
     {
@@ -34650,8 +34559,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 214,
-        "pushedAt": "2026-12-16T21:59:54Z"
+        "stars": 215,
+        "pushedAt": "2026-12-17T15:17:34Z"
       }
     },
     {
@@ -34686,7 +34595,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 186,
+        "stars": 189,
         "pushedAt": "2026-12-16T21:59:59Z"
       }
     },
@@ -34803,7 +34712,7 @@
       "setupHint": null,
       "stats": {
         "stars": 88,
-        "pushedAt": "2026-12-09T22:02:18Z"
+        "pushedAt": "2026-12-17T18:30:34Z"
       }
     },
     {
@@ -34842,7 +34751,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 12,
+        "stars": 13,
         "pushedAt": "2026-12-08T09:11:24Z"
       }
     },
@@ -35026,7 +34935,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 481,
+        "stars": 482,
         "pushedAt": "2026-11-08T03:07:50Z"
       }
     },
@@ -35046,7 +34955,7 @@
       "status": "experimental",
       "tested": false,
       "channel": "prerelease",
-      "source": "github-search",
+      "source": "github-author",
       "assets": {
         "android": {
           "pattern": "^MuscleMarch-android\\.apk$",
@@ -35139,7 +35048,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 23,
+        "stars": 24,
         "pushedAt": "2026-05-23T17:24:58Z"
       }
     },
@@ -35179,7 +35088,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 126,
+        "stars": 128,
         "pushedAt": "2026-12-16T00:32:10Z"
       }
     },
@@ -35380,8 +35289,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 648,
-        "pushedAt": "2026-12-17T12:51:55Z"
+        "stars": 649,
+        "pushedAt": "2026-12-18T10:36:02Z"
       }
     },
     {
@@ -35424,8 +35333,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 153,
-        "pushedAt": "2026-12-17T08:52:48Z"
+        "stars": 154,
+        "pushedAt": "2026-12-18T08:37:22Z"
       }
     },
     {
@@ -35717,8 +35626,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 10,
-        "pushedAt": "2026-12-17T01:54:09Z"
+        "stars": 12,
+        "pushedAt": "2026-12-18T03:46:47Z"
       }
     },
     {
@@ -35834,8 +35743,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 730,
-        "pushedAt": "2026-12-17T05:57:00Z"
+        "stars": 731,
+        "pushedAt": "2026-12-18T11:31:15Z"
       }
     },
     {
@@ -35995,7 +35904,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 164,
+        "stars": 166,
         "pushedAt": "2026-12-15T12:31:20Z"
       }
     },
@@ -36104,7 +36013,7 @@
       "setupHint": null,
       "stats": {
         "stars": 119,
-        "pushedAt": "2026-12-10T10:57:21Z"
+        "pushedAt": "2026-12-18T08:02:18Z"
       }
     },
     {
@@ -36402,7 +36311,7 @@
       "setupHint": null,
       "stats": {
         "stars": 152,
-        "pushedAt": "2026-12-17T12:01:27Z"
+        "pushedAt": "2026-12-18T11:19:55Z"
       }
     },
     {
@@ -36442,7 +36351,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 78,
+        "stars": 79,
         "pushedAt": "2026-12-14T15:01:21Z"
       }
     },
@@ -36528,8 +36437,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
-        "pushedAt": "2026-12-16T22:27:23Z"
+        "stars": 17,
+        "pushedAt": "2026-12-17T21:51:30Z"
       }
     },
     {
@@ -36678,7 +36587,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 264,
+        "stars": 265,
         "pushedAt": "2026-11-30T07:28:14Z"
       }
     },
@@ -36728,7 +36637,7 @@
       "setupHint": null,
       "stats": {
         "stars": 226,
-        "pushedAt": "2026-12-17T08:44:39Z"
+        "pushedAt": "2026-12-18T08:39:08Z"
       }
     },
     {
@@ -36817,8 +36726,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 126,
-        "pushedAt": "2026-12-17T03:19:22Z"
+        "stars": 127,
+        "pushedAt": "2026-12-17T19:26:54Z"
       }
     },
     {
@@ -36902,7 +36811,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 520,
+        "stars": 524,
         "pushedAt": "2026-12-17T12:14:52Z"
       }
     },
@@ -36975,7 +36884,7 @@
       "setupHint": null,
       "stats": {
         "stars": 26,
-        "pushedAt": "2026-12-13T05:51:49Z"
+        "pushedAt": "2026-12-18T00:57:13Z"
       }
     },
     {
@@ -37100,7 +37009,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 96,
+        "stars": 98,
         "pushedAt": "2026-12-17T03:08:28Z"
       }
     },
@@ -37136,8 +37045,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 130,
-        "pushedAt": "2026-12-17T10:54:36Z"
+        "stars": 133,
+        "pushedAt": "2026-12-18T09:34:19Z"
       }
     },
     {
@@ -37284,7 +37193,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 12,
+        "stars": 13,
         "pushedAt": "2026-12-14T22:48:46Z"
       }
     },
@@ -37396,7 +37305,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 3698,
+        "stars": 3697,
         "pushedAt": "2026-12-15T12:27:31Z"
       }
     },
@@ -37432,8 +37341,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 8,
-        "pushedAt": "2026-12-16T06:54:05Z"
+        "stars": 9,
+        "pushedAt": "2026-12-18T05:36:56Z"
       }
     },
     {
@@ -37469,7 +37378,7 @@
       "setupHint": null,
       "stats": {
         "stars": 24,
-        "pushedAt": "2026-12-13T06:37:34Z"
+        "pushedAt": "2026-12-18T00:42:15Z"
       }
     },
     {
@@ -37545,8 +37454,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2102,
-        "pushedAt": "2026-12-17T04:26:31Z"
+        "stars": 2104,
+        "pushedAt": "2026-12-18T12:04:37Z"
       }
     },
     {
@@ -37582,7 +37491,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 549,
+        "stars": 558,
         "pushedAt": "2026-12-17T11:25:18Z"
       }
     },
@@ -37734,8 +37643,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 822,
-        "pushedAt": "2026-12-17T02:59:09Z"
+        "stars": 823,
+        "pushedAt": "2026-12-18T08:47:13Z"
       }
     },
     {
@@ -37771,13 +37680,13 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 203,
+        "stars": 204,
         "pushedAt": "2026-12-17T09:34:08Z"
       }
     },
     {
       "id": "openportroid-the40thdayrecomp",
-      "title": "Army of Two: The 40th Day (Army of Two: The 40th Day Recompilation)",
+      "title": "Army of Two: The 40th Day",
       "platform": "xbox360",
       "repo": "OpenPortroid/The40thDayRecomp",
       "authors": [
@@ -37808,7 +37717,7 @@
       "setupHint": null,
       "stats": {
         "stars": 18,
-        "pushedAt": "2026-12-17T09:10:10Z"
+        "pushedAt": "2026-12-18T07:23:40Z"
       }
     },
     {
@@ -37848,8 +37757,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 303,
-        "pushedAt": "2026-12-17T13:40:10Z"
+        "stars": 306,
+        "pushedAt": "2026-12-18T04:46:58Z"
       }
     },
     {
@@ -37885,8 +37794,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 16692,
-        "pushedAt": "2026-12-16T22:49:16Z"
+        "stars": 16695,
+        "pushedAt": "2026-12-17T19:22:50Z"
       }
     },
     {
@@ -37926,8 +37835,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 530,
-        "pushedAt": "2026-12-16T08:29:36Z"
+        "stars": 544,
+        "pushedAt": "2026-12-18T10:25:51Z"
       }
     },
     {
@@ -37962,7 +37871,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 29,
+        "stars": 34,
         "pushedAt": "2026-12-15T15:36:09Z"
       }
     },
@@ -38035,8 +37944,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 22,
-        "pushedAt": "2026-12-17T03:08:03Z"
+        "stars": 23,
+        "pushedAt": "2026-12-18T10:43:33Z"
       }
     },
     {
@@ -38112,8 +38021,44 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 10,
+        "stars": 11,
         "pushedAt": "2026-12-16T00:41:14Z"
+      }
+    },
+    {
+      "id": "ortarecomp",
+      "title": "Ortarecomp",
+      "platform": "other",
+      "repo": "wootbeer/ortarecomp",
+      "authors": [
+        "wootbeer"
+      ],
+      "description": {
+        "en": "Panzer Dragoon Orta Recomp and Port"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-author",
+      "assets": {
+        "android": {
+          "pattern": "^OrtaRecomp-v\\d+\\.\\d+\\.\\d+-android\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 101,
+        "pushedAt": "2026-12-17T22:02:35Z"
       }
     },
     {
@@ -38148,7 +38093,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
+        "stars": 25,
         "pushedAt": "2026-12-15T21:11:46Z"
       }
     },
@@ -38189,8 +38134,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1215,
-        "pushedAt": "2026-12-15T23:06:02Z"
+        "stars": 1218,
+        "pushedAt": "2026-12-18T08:52:48Z"
       }
     },
     {
@@ -38226,7 +38171,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 143,
+        "stars": 144,
         "pushedAt": "2026-10-11T12:20:26Z"
       }
     },
@@ -38299,7 +38244,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 265,
+        "stars": 266,
         "pushedAt": "2026-12-07T21:11:04Z"
       }
     },
@@ -38340,7 +38285,7 @@
       "setupHint": null,
       "stats": {
         "stars": 33,
-        "pushedAt": "2026-12-17T11:57:24Z"
+        "pushedAt": "2026-12-18T12:43:31Z"
       }
     },
     {
@@ -38379,7 +38324,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 57,
+        "stars": 59,
         "pushedAt": "2026-11-23T22:39:53Z"
       }
     },
@@ -38488,8 +38433,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 112,
-        "pushedAt": "2026-12-17T12:09:59Z"
+        "stars": 113,
+        "pushedAt": "2026-12-18T05:21:10Z"
       }
     },
     {
@@ -38645,7 +38590,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 64,
+        "stars": 65,
         "pushedAt": "2026-12-03T11:27:53Z"
       }
     },
@@ -38719,8 +38664,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1532,
-        "pushedAt": "2026-12-17T11:01:11Z"
+        "stars": 1534,
+        "pushedAt": "2026-12-18T12:55:45Z"
       }
     },
     {
@@ -38763,7 +38708,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 87,
+        "stars": 86,
         "pushedAt": "2026-12-04T04:16:48Z"
       }
     },
@@ -38871,15 +38816,15 @@
       "source": "auto",
       "assets": {
         "win32": {
-          "pattern": "^asuras-wrath-recomp-\\d+a\\d+-windows-x\\d+_\\d+\\.zip$",
+          "pattern": "^asuras-wrath-recomp-f\\d+dd\\d+-windows-x\\d+_\\d+\\.zip$",
           "executable": null
         },
         "linux": {
-          "pattern": "^asuras-wrath-recomp-\\d+a\\d+-linux-x\\d+_\\d+\\.AppImage$",
+          "pattern": "^asuras-wrath-recomp-f\\d+dd\\d+-linux-x\\d+_\\d+\\.AppImage$",
           "executable": null
         },
         "android": {
-          "pattern": "^asuras-wrath-recomp-\\d+a\\d+-android-arm\\d+-v\\d+a\\.apk$",
+          "pattern": "^asuras-wrath-recomp-f\\d+dd\\d+-android-arm\\d+-v\\d+a\\.apk$",
           "executable": null
         }
       },
@@ -38892,8 +38837,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 205,
-        "pushedAt": "2026-12-17T02:27:18Z"
+        "stars": 206,
+        "pushedAt": "2026-12-17T23:45:13Z"
       }
     },
     {
@@ -38960,7 +38905,7 @@
           "executable": null
         },
         "android": {
-          "pattern": "^LAS\\.Recomp-nightly-\\d+-\\d+df\\d+a\\d+-android\\.apk$",
+          "pattern": "^LAS\\.Recomp-nightly-\\d+-d\\d+d\\d+c\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -38974,7 +38919,7 @@
       "setupHint": null,
       "stats": {
         "stars": 2728,
-        "pushedAt": "2026-12-17T12:37:53Z"
+        "pushedAt": "2026-12-18T09:22:37Z"
       }
     },
     {
@@ -39009,7 +38954,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 25,
+        "stars": 26,
         "pushedAt": "2026-12-11T20:36:26Z"
       }
     },
@@ -39045,7 +38990,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 60,
+        "stars": 63,
         "pushedAt": "2026-12-10T19:09:21Z"
       }
     },
@@ -39118,6 +39063,10 @@
         "linux": {
           "pattern": "^Golden_Fist_Launcher-x\\d+_\\d+\\.AppImage$",
           "executable": null
+        },
+        "android": {
+          "pattern": "^Golden_Fist_Launcher-android-arm\\d+\\.apk$",
+          "executable": null
         }
       },
       "game": {
@@ -39129,8 +39078,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 182,
-        "pushedAt": "2026-12-17T13:25:36Z"
+        "stars": 185,
+        "pushedAt": "2026-12-18T11:09:06Z"
       }
     },
     {
@@ -39169,7 +39118,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 14,
+        "stars": 15,
         "pushedAt": "2026-11-23T12:50:48Z"
       }
     },
@@ -39255,8 +39204,8 @@
     },
     {
       "id": "phys-winner-pc-decomp-bs1",
-      "title": "BioShock (pc_decomp_bs1)",
-      "platform": "pc",
+      "title": "BioShock (BioShock Classic for Android (pc_decomp_bs1))",
+      "platform": "xbox360",
       "repo": "phys-winner/pc_decomp_bs1",
       "authors": [
         "phys-winner"
@@ -39291,7 +39240,7 @@
     },
     {
       "id": "phys-winner-pc-decomp-frstp",
-      "title": "Frostpunk (pc_decomp_frstp)",
+      "title": "Frostpunk (Frostpunk for Android)",
       "platform": "pc",
       "repo": "phys-winner/pc_decomp_frstp",
       "authors": [
@@ -39327,7 +39276,7 @@
     },
     {
       "id": "phys-winner-pc-decomp-pk",
-      "title": "Painkiller: Black Edition (pc_decomp_pk)",
+      "title": "Painkiller (Painkiller Black Edition for Android)",
       "platform": "pc",
       "repo": "phys-winner/pc_decomp_pk",
       "authors": [
@@ -39363,8 +39312,8 @@
     },
     {
       "id": "phys-winner-pc-decomp-pr-2k17",
-      "title": "Prey (pc_decomp_pr_2k17)",
-      "platform": "other",
+      "title": "Prey (Prey (2017) for Android ARM64)",
+      "platform": "pc",
       "repo": "phys-winner/pc_decomp_pr_2k17",
       "authors": [
         "phys-winner"
@@ -39378,7 +39327,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "android": {
           "pattern": "^prey-\\d+\\.\\d+-dev-\\d+d\\d+c\\.apk$",
@@ -39394,14 +39342,14 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 18,
+        "stars": 19,
         "pushedAt": "2026-12-14T18:51:31Z"
       }
     },
     {
       "id": "phys-winner-pc-decomp-strhld",
-      "title": "Stronghold Crusader HD (pc_decomp_strhld)",
-      "platform": "other",
+      "title": "Stronghold (pc_decomp_strhld)",
+      "platform": "pc",
       "repo": "phys-winner/pc_decomp_strhld",
       "authors": [
         "phys-winner"
@@ -39430,45 +39378,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 22,
+        "stars": 23,
         "pushedAt": "2026-12-04T20:32:30Z"
-      }
-    },
-    {
-      "id": "phys-winner-pc-decomp-ts2",
-      "title": "The Sims 2 Legacy Collection (pc_decomp_ts2)",
-      "platform": "pc",
-      "repo": "phys-winner/pc_decomp_ts2",
-      "authors": [
-        "phys-winner"
-      ],
-      "description": {
-        "en": "The Sims 2 Legacy Collection for ARM64 Android through static recompilation."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "playable",
-      "tested": false,
-      "channel": "latest",
-      "source": "auto",
-      "aiFlag": true,
-      "assets": {
-        "android": {
-          "pattern": "^sims\\d+-\\d+\\.\\d+\\.\\d+-dev-\\d+e\\d+b\\d+\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 100,
-        "pushedAt": "2026-12-13T16:00:38Z"
       }
     },
     {
@@ -39488,7 +39399,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "android": {
           "pattern": "^unreal-tournament-\\d+-\\d+\\.\\d+-dev-e\\d+a\\d+bd\\.apk$",
@@ -39613,8 +39523,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 60,
-        "pushedAt": "2026-12-17T13:14:51Z"
+        "stars": 63,
+        "pushedAt": "2026-12-18T13:16:56Z"
       }
     },
     {
@@ -39654,7 +39564,7 @@
       "setupHint": null,
       "stats": {
         "stars": 13,
-        "pushedAt": "2026-12-17T09:19:14Z"
+        "pushedAt": "2026-12-18T13:23:05Z"
       }
     },
     {
@@ -39802,7 +39712,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 602,
+        "stars": 601,
         "pushedAt": "2026-12-07T13:13:47Z"
       }
     },
@@ -39844,8 +39754,8 @@
     },
     {
       "id": "plastiquewind-batmanarkhamcityrecomp",
-      "title": "Batman: Arkham City (Batman: Arkham City for Android)",
-      "platform": "pc",
+      "title": "Batman: Arkham City (BatmanArkhamCityRecomp)",
+      "platform": "other",
       "repo": "Plastiquewind/BatmanArkhamCityRecomp",
       "authors": [
         "Plastiquewind"
@@ -39859,6 +39769,7 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
+      "aiFlag": true,
       "assets": {
         "android": {
           "pattern": "^batman-arkham-city-\\d+\\.\\d+\\.\\d+\\.apk$",
@@ -39874,7 +39785,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 78,
+        "stars": 79,
         "pushedAt": "2026-12-16T19:43:09Z"
       }
     },
@@ -39918,7 +39829,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 24,
+        "stars": 26,
         "pushedAt": "2026-12-01T06:24:50Z"
       }
     },
@@ -39959,7 +39870,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 14,
+        "stars": 15,
         "pushedAt": "2026-11-23T10:05:43Z"
       }
     },
@@ -40220,7 +40131,7 @@
       "setupHint": null,
       "stats": {
         "stars": 14,
-        "pushedAt": "2026-12-17T12:03:02Z"
+        "pushedAt": "2026-12-18T01:31:58Z"
       }
     },
     {
@@ -40350,7 +40261,7 @@
       "setupHint": null,
       "stats": {
         "stars": 166,
-        "pushedAt": "2026-12-16T19:54:20Z"
+        "pushedAt": "2026-12-18T06:55:06Z"
       }
     },
     {
@@ -40385,8 +40296,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 19703,
-        "pushedAt": "2026-12-17T13:40:33Z"
+        "stars": 19707,
+        "pushedAt": "2026-12-18T09:36:55Z"
       }
     },
     {
@@ -40581,7 +40492,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 178,
+        "stars": 181,
         "pushedAt": "2026-12-10T22:05:54Z"
       }
     },
@@ -40694,7 +40605,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 85,
+        "stars": 87,
         "pushedAt": "2026-12-16T18:43:11Z"
       }
     },
@@ -40851,7 +40762,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 141,
+        "stars": 142,
         "pushedAt": "2026-11-23T08:10:48Z"
       }
     },
@@ -40920,6 +40831,10 @@
         "linux": {
           "pattern": "^WeissRecomp-v\\d+-linux-x\\d+\\.tar\\.gz$",
           "executable": null
+        },
+        "darwin": {
+          "pattern": "^WeissRecompLauncher_macos\\.zip$",
+          "executable": null
         }
       },
       "game": {
@@ -40931,7 +40846,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 42,
+        "stars": 43,
         "pushedAt": "2026-12-17T03:42:41Z"
       }
     },
@@ -40975,7 +40890,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 274,
+        "stars": 276,
         "pushedAt": "2026-12-17T03:37:51Z"
       }
     },
@@ -41013,7 +40928,7 @@
       "setupHint": null,
       "stats": {
         "stars": 116,
-        "pushedAt": "2026-12-17T13:11:58Z"
+        "pushedAt": "2026-12-18T13:17:29Z"
       }
     },
     {
@@ -41124,7 +41039,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 97,
+        "stars": 98,
         "pushedAt": "2026-12-13T08:59:33Z"
       }
     },
@@ -41184,7 +41099,7 @@
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^PurblePlace-stretch-manual-qa-arm\\.apk$",
+          "pattern": "^PurblePlace-\\d+\\.\\d+\\.\\d+-round-end-arm\\.apk$",
           "executable": null
         }
       },
@@ -41198,7 +41113,7 @@
       "setupHint": null,
       "stats": {
         "stars": 0,
-        "pushedAt": "2026-12-16T16:38:09Z"
+        "pushedAt": "2026-12-17T15:07:38Z"
       }
     },
     {
@@ -41234,7 +41149,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 564,
+        "stars": 565,
         "pushedAt": "2026-12-16T15:35:46Z"
       }
     },
@@ -41301,12 +41216,8 @@
           "pattern": "^MetropolisStreetRacer--QilinRecomp-\\d+\\.\\d+\\.\\d+-linux-x\\d+_\\d+\\.tar\\.gz$",
           "executable": null
         },
-        "darwin": {
-          "pattern": "^MetropolisStreetRacer--QilinRecomp-\\d+\\.\\d+\\.\\d+-macos-universal\\.zip$",
-          "executable": null
-        },
         "android": {
-          "pattern": "^MetropolisStreetRacer-on-device-preview\\.apk$",
+          "pattern": "^MetropolisStreetRacer--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -41320,7 +41231,7 @@
       "setupHint": null,
       "stats": {
         "stars": 12,
-        "pushedAt": "2026-12-17T01:15:27Z"
+        "pushedAt": "2026-12-17T22:41:33Z"
       }
     },
     {
@@ -41349,12 +41260,8 @@
           "pattern": "^RidgeRacer\\d+--QilinRecomp-\\d+\\.\\d+\\.\\d+-linux-x\\d+_\\d+\\.tar\\.gz$",
           "executable": null
         },
-        "darwin": {
-          "pattern": "^RidgeRacer\\d+--QilinRecomp-\\d+\\.\\d+\\.\\d+-macos-universal\\.zip$",
-          "executable": null
-        },
         "android": {
-          "pattern": "^RidgeRacer\\d+-on-device-preview\\.apk$",
+          "pattern": "^RidgeRacer\\d+--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -41367,8 +41274,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 14,
-        "pushedAt": "2026-12-17T01:13:55Z"
+        "stars": 15,
+        "pushedAt": "2026-12-17T22:41:38Z"
       }
     },
     {
@@ -41408,7 +41315,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 226,
+        "stars": 228,
         "pushedAt": "2026-11-24T03:51:15Z"
       }
     },
@@ -41445,7 +41352,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 38,
+        "stars": 39,
         "pushedAt": "2026-12-17T10:52:38Z"
       }
     },
@@ -41481,7 +41388,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 14,
+        "stars": 15,
         "pushedAt": "2026-12-15T01:23:09Z"
       }
     },
@@ -41517,8 +41424,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 110,
-        "pushedAt": "2026-12-17T12:46:35Z"
+        "stars": 109,
+        "pushedAt": "2026-12-17T22:21:57Z"
       }
     },
     {
@@ -41557,7 +41464,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 49,
+        "stars": 50,
         "pushedAt": "2026-12-09T03:44:31Z"
       }
     },
@@ -41722,7 +41629,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 611,
+        "stars": 612,
         "pushedAt": "2026-11-08T18:53:19Z"
       }
     },
@@ -41758,7 +41665,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 292,
+        "stars": 291,
         "pushedAt": "2026-09-29T01:15:22Z"
       }
     },
@@ -41835,8 +41742,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 99,
-        "pushedAt": "2026-12-09T21:01:46Z"
+        "stars": 105,
+        "pushedAt": "2026-12-18T11:28:00Z"
       }
     },
     {
@@ -41872,7 +41779,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 438,
+        "stars": 442,
         "pushedAt": "2026-12-06T04:41:54Z"
       }
     },
@@ -41909,7 +41816,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 516,
+        "stars": 519,
         "pushedAt": "2026-11-09T08:34:28Z"
       }
     },
@@ -42026,7 +41933,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 352,
+        "stars": 353,
         "pushedAt": "2026-11-21T21:02:31Z"
       }
     },
@@ -42206,7 +42113,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 196,
+        "stars": 197,
         "pushedAt": "2026-11-16T15:07:21Z"
       }
     },
@@ -42439,7 +42346,7 @@
       "setupHint": null,
       "stats": {
         "stars": 42,
-        "pushedAt": "2026-12-17T03:12:05Z"
+        "pushedAt": "2026-12-18T02:00:34Z"
       }
     },
     {
@@ -42478,7 +42385,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 82,
+        "stars": 83,
         "pushedAt": "2026-12-03T17:37:42Z"
       }
     },
@@ -42550,7 +42457,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 299,
+        "stars": 301,
         "pushedAt": "2026-12-02T00:38:28Z"
       }
     },
@@ -42591,7 +42498,7 @@
       "setupHint": null,
       "stats": {
         "stars": 46,
-        "pushedAt": "2026-12-17T07:58:42Z"
+        "pushedAt": "2026-12-17T15:13:37Z"
       }
     },
     {
@@ -42603,14 +42510,14 @@
         "RetroWave64"
       ],
       "description": {
-        "en": "Resident Evil 2 (GOG PC) statically recompiled for the AYN Thor (Android), with a bottom-screen tracker. Bring your own copy of the game."
+        "en": "Resident Evil 2 (GOG PC) recompiled to native code for Android, with a live tracker on the AYN Thor's second screen. Bring your own copy of the game."
       },
       "coverImageUrl": null,
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
       "channel": "latest",
-      "source": "github-author",
+      "source": "github-search",
       "assets": {
         "android": {
           "pattern": "^re\\d+-recomp-v\\d+\\.\\d+\\.\\d+-android-arm\\d+\\.apk$",
@@ -42626,8 +42533,44 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 11,
-        "pushedAt": "2026-12-15T22:38:02Z"
+        "stars": 13,
+        "pushedAt": "2026-12-18T03:09:03Z"
+      }
+    },
+    {
+      "id": "resident-evil-revelations-2",
+      "title": "Resident Evil Revelations 2",
+      "platform": "xbox360",
+      "repo": "netherfiles/revelations2arm64",
+      "authors": [
+        "netherfiles"
+      ],
+      "description": {
+        "en": "Static recompilation of Resident Evil Revelations 2 (Xbox 360) for Android ARM64 using ReXGlue and Vulkan."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-search",
+      "assets": {
+        "android": {
+          "pattern": "^revelations\\d+-beta\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 0,
+        "pushedAt": "2026-12-18T11:54:01Z"
       }
     },
     {
@@ -42664,7 +42607,7 @@
       "setupHint": null,
       "stats": {
         "stars": 123,
-        "pushedAt": "2026-12-15T16:34:40Z"
+        "pushedAt": "2026-12-17T21:14:26Z"
       }
     },
     {
@@ -42686,8 +42629,12 @@
       "source": "auto",
       "aiFlag": true,
       "assets": {
+        "win32": {
+          "pattern": "^ForgottenSandsRecompiled-Windows-x\\d+\\.zip$",
+          "executable": null
+        },
         "android": {
-          "pattern": "^ForgottenSands-Winlator-\\d+\\.\\d+\\.\\d+\\.apk$",
+          "pattern": "^ForgottenSandsRecompiled-Android-arm\\d+\\.apk$",
           "executable": null
         }
       },
@@ -42700,8 +42647,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 22,
-        "pushedAt": "2026-12-09T09:54:47Z"
+        "stars": 23,
+        "pushedAt": "2026-12-18T06:07:01Z"
       }
     },
     {
@@ -42754,7 +42701,7 @@
         "RetroWave64"
       ],
       "description": {
-        "en": "Static recompilation of PC Resident Evil 3 (GOG) for Android, with a dual-screen tracker. No game data."
+        "en": "Resident Evil 3 (GOG PC) recompiled to native code for Android, with a live tracker on the AYN Thor's second screen. Bring your own copy of the game."
       },
       "coverImageUrl": null,
       "heroImageUrl": null,
@@ -42777,8 +42724,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 12,
-        "pushedAt": "2026-12-15T22:37:52Z"
+        "stars": 13,
+        "pushedAt": "2026-12-18T03:09:09Z"
       }
     },
     {
@@ -42884,11 +42831,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^RhythmHeavenFever-on-device-preview\\.apk$",
+          "pattern": "^RhythmHeavenFever--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -42902,7 +42849,7 @@
       "setupHint": null,
       "stats": {
         "stars": 8,
-        "pushedAt": "2026-12-17T01:08:50Z"
+        "pushedAt": "2026-12-17T22:41:45Z"
       }
     },
     {
@@ -42977,8 +42924,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 250,
-        "pushedAt": "2026-12-17T13:30:28Z"
+        "stars": 251,
+        "pushedAt": "2026-12-18T07:16:22Z"
       }
     },
     {
@@ -43000,7 +42947,7 @@
       "source": "auto",
       "assets": {
         "win32": {
-          "pattern": "^longshot-oberon-\\d+\\.\\d+\\.\\d+-bugfix\\.zip$",
+          "pattern": "^longshot-oberon-\\d+\\.\\d+\\.\\d+\\.zip$",
           "executable": null
         }
       },
@@ -43013,8 +42960,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 205,
-        "pushedAt": "2026-12-16T10:44:56Z"
+        "stars": 207,
+        "pushedAt": "2026-12-17T16:43:47Z"
       }
     },
     {
@@ -43253,8 +43200,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 409,
-        "pushedAt": "2026-12-16T05:06:03Z"
+        "stars": 411,
+        "pushedAt": "2026-12-17T16:28:05Z"
       }
     },
     {
@@ -43343,6 +43290,42 @@
       "stats": {
         "stars": 19,
         "pushedAt": "2026-12-11T00:02:01Z"
+      }
+    },
+    {
+      "id": "rogerzinho9-gow-collection-x360",
+      "title": "God of War (God of War Collection (Xbox 360))",
+      "platform": "ps2",
+      "repo": "rogerzinho9/gow-collection-x360",
+      "authors": [
+        "rogerzinho9"
+      ],
+      "description": {
+        "en": "God of War Collection (PS Vita) port to Xbox 360 (RGH/JTAG): static recompilation runtime and Xenos GPU backend. Game files not included."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "partial",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "assets": {
+        "win32": {
+          "pattern": "^GOW-Collection-X\\d+-Installer\\.zip$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 24,
+        "pushedAt": "2026-12-18T03:43:57Z"
       }
     },
     {
@@ -43450,7 +43433,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 58,
+        "stars": 59,
         "pushedAt": "2026-03-06T21:49:24Z"
       }
     },
@@ -43568,7 +43551,7 @@
       "setupHint": null,
       "stats": {
         "stars": 48,
-        "pushedAt": "2026-12-08T18:54:49Z"
+        "pushedAt": "2026-12-17T15:04:38Z"
       }
     },
     {
@@ -43680,7 +43663,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 414,
+        "stars": 413,
         "pushedAt": "2026-10-31T12:47:33Z"
       }
     },
@@ -43757,8 +43740,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5099,
-        "pushedAt": "2026-12-17T11:52:31Z"
+        "stars": 5117,
+        "pushedAt": "2026-12-18T13:04:27Z"
       }
     },
     {
@@ -43839,8 +43822,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 350,
-        "pushedAt": "2026-12-14T01:16:37Z"
+        "stars": 349,
+        "pushedAt": "2026-12-18T05:40:15Z"
       }
     },
     {
@@ -43916,6 +43899,42 @@
       }
     },
     {
+      "id": "sallys-spa",
+      "title": "Sallys Spa",
+      "platform": "other",
+      "repo": "eendor/sallys-spa-android-recomp",
+      "authors": [
+        "eendor"
+      ],
+      "description": {
+        "en": "Unofficial Android port of Sally's Spa for ARMv7 and ARM64"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-author",
+      "assets": {
+        "android": {
+          "pattern": "^SallysSpa-\\d+\\.\\d+\\.\\d+-arm\\.\\d+-aot\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 0,
+        "pushedAt": "2026-12-17T15:05:36Z"
+      }
+    },
+    {
       "id": "sam110411-fastball",
       "title": "MLB The Show 26 (MLB The Show 26: native Windows port)",
       "platform": "switch",
@@ -43988,7 +44007,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 411,
+        "stars": 415,
         "pushedAt": "2026-12-16T17:54:49Z"
       }
     },
@@ -44025,7 +44044,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 30,
+        "stars": 31,
         "pushedAt": "2026-12-12T10:28:44Z"
       }
     },
@@ -44061,7 +44080,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 262,
+        "stars": 263,
         "pushedAt": "2026-10-14T02:24:43Z"
       }
     },
@@ -44181,7 +44200,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 218,
+        "stars": 220,
         "pushedAt": "2026-12-16T05:40:24Z"
       }
     },
@@ -44348,8 +44367,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 692,
-        "pushedAt": "2026-12-12T21:24:14Z"
+        "stars": 693,
+        "pushedAt": "2026-12-17T16:40:47Z"
       }
     },
     {
@@ -44430,7 +44449,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 122,
+        "stars": 123,
         "pushedAt": "2026-12-10T13:34:38Z"
       }
     },
@@ -44471,7 +44490,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 135,
+        "stars": 136,
         "pushedAt": "2026-10-29T03:45:19Z"
       }
     },
@@ -44512,7 +44531,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 258,
+        "stars": 257,
         "pushedAt": "2026-11-19T12:25:17Z"
       }
     },
@@ -44549,7 +44568,43 @@
       "setupHint": null,
       "stats": {
         "stars": 36,
-        "pushedAt": "2026-12-12T17:47:25Z"
+        "pushedAt": "2026-12-17T18:48:08Z"
+      }
+    },
+    {
+      "id": "save-editor-for-zelda-breath-of-the-wild",
+      "title": "Save Editor for Zelda Breath of the Wild",
+      "platform": "wiiu",
+      "repo": "jvrs-0/BOTW-TOOLBOX",
+      "authors": [
+        "jvrs-0"
+      ],
+      "description": {
+        "en": "Save editor for Zelda: Breath of the Wild (Wii U / Switch)"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "prerelease",
+      "source": "github-search",
+      "assets": {
+        "android": {
+          "pattern": "^app-debug\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 1,
+        "pushedAt": "2026-12-17T18:40:18Z"
       }
     },
     {
@@ -44585,7 +44640,7 @@
       "setupHint": null,
       "stats": {
         "stars": 33,
-        "pushedAt": "2026-12-15T04:15:35Z"
+        "pushedAt": "2026-12-18T09:25:42Z"
       }
     },
     {
@@ -44629,7 +44684,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 363,
+        "stars": 365,
         "pushedAt": "2026-12-15T08:11:15Z"
       }
     },
@@ -44804,7 +44859,7 @@
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^basara\\d+heroes-\\d+\\.\\d+-arm\\d+\\.apk$",
+          "pattern": "^basara\\d+heroes-\\d+\\.\\d+\\.\\d+-arm\\d+\\.apk$",
           "executable": null
         }
       },
@@ -44817,8 +44872,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 48,
-        "pushedAt": "2026-12-17T13:04:38Z"
+        "stars": 51,
+        "pushedAt": "2026-12-17T14:06:37Z"
       }
     },
     {
@@ -44929,7 +44984,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 399,
+        "stars": 402,
         "pushedAt": "2026-12-16T06:33:13Z"
       }
     },
@@ -45242,7 +45297,7 @@
     },
     {
       "id": "shameless-vibecoder-overedv",
-      "title": "Armored Core V (OveredV)",
+      "title": "Armored Core V",
       "platform": "ps3",
       "repo": "shameless-vibecoder/OveredV",
       "authors": [
@@ -45277,7 +45332,7 @@
       "setupHint": null,
       "stats": {
         "stars": 16,
-        "pushedAt": "2026-12-17T12:15:46Z"
+        "pushedAt": "2026-12-17T14:53:25Z"
       }
     },
     {
@@ -45348,7 +45403,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 57,
+        "stars": 58,
         "pushedAt": "2026-11-07T06:53:14Z"
       }
     },
@@ -45420,7 +45475,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 166,
+        "stars": 167,
         "pushedAt": "2026-11-01T02:53:11Z"
       }
     },
@@ -45661,7 +45716,7 @@
       "setupHint": null,
       "stats": {
         "stars": 21,
-        "pushedAt": "2026-12-16T21:50:26Z"
+        "pushedAt": "2026-12-18T10:34:49Z"
       }
     },
     {
@@ -45696,7 +45751,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 605,
+        "stars": 604,
         "pushedAt": "2026-11-25T16:58:22Z"
       }
     },
@@ -45732,7 +45787,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 20,
+        "stars": 22,
         "pushedAt": "2026-12-16T18:10:32Z"
       }
     },
@@ -45810,7 +45865,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 107,
+        "stars": 108,
         "pushedAt": "2026-12-14T11:55:03Z"
       }
     },
@@ -45833,7 +45888,7 @@
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^SilentHillOnline-android_\\d+\\.\\d+\\.\\d+-\\d+fef\\d+e\\d+c\\d+\\.apk$",
+          "pattern": "^SilentHillOnline-android_\\d+\\.\\d+\\.\\d+-\\d+a\\d+a\\d+\\.apk$",
           "executable": null
         }
       },
@@ -45847,7 +45902,7 @@
       "setupHint": null,
       "stats": {
         "stars": 11,
-        "pushedAt": "2026-12-16T03:50:26Z"
+        "pushedAt": "2026-12-18T06:41:14Z"
       }
     },
     {
@@ -45999,7 +46054,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 20,
+        "stars": 19,
         "pushedAt": "2026-12-14T04:49:57Z"
       }
     },
@@ -46039,8 +46094,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 937,
-        "pushedAt": "2026-12-16T08:37:13Z"
+        "stars": 953,
+        "pushedAt": "2026-12-18T03:58:49Z"
       }
     },
     {
@@ -46058,11 +46113,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^SimpsonsRoadRage-on-device-preview\\.apk$",
+          "pattern": "^SimsponsRoadRage--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -46076,7 +46131,7 @@
       "setupHint": null,
       "stats": {
         "stars": 9,
-        "pushedAt": "2026-12-17T01:17:06Z"
+        "pushedAt": "2026-12-17T22:40:00Z"
       }
     },
     {
@@ -46228,7 +46283,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 218,
+        "stars": 219,
         "pushedAt": "2026-11-25T03:48:16Z"
       }
     },
@@ -46277,7 +46332,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 309,
+        "stars": 312,
         "pushedAt": "2026-11-25T00:36:37Z"
       }
     },
@@ -46353,7 +46408,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 77,
+        "stars": 79,
         "pushedAt": "2026-10-29T19:51:53Z"
       }
     },
@@ -46397,8 +46452,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 975,
-        "pushedAt": "2026-12-17T11:48:14Z"
+        "stars": 977,
+        "pushedAt": "2026-12-18T06:37:27Z"
       }
     },
     {
@@ -46482,7 +46537,7 @@
       "setupHint": null,
       "stats": {
         "stars": 15,
-        "pushedAt": "2026-12-17T13:13:09Z"
+        "pushedAt": "2026-12-18T05:16:05Z"
       }
     },
     {
@@ -46517,7 +46572,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2,
+        "stars": 3,
         "pushedAt": "2026-12-14T19:54:33Z"
       }
     },
@@ -46641,7 +46696,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 344,
+        "stars": 345,
         "pushedAt": "2026-12-16T21:33:02Z"
       }
     },
@@ -46718,7 +46773,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 128,
+        "stars": 129,
         "pushedAt": "2026-11-24T06:18:35Z"
       }
     },
@@ -46790,7 +46845,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 657,
+        "stars": 659,
         "pushedAt": "2026-12-09T01:24:18Z"
       }
     },
@@ -46826,7 +46881,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 5067,
+        "stars": 5069,
         "pushedAt": "2026-10-02T23:58:23Z"
       }
     },
@@ -46938,7 +46993,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 215,
+        "stars": 216,
         "pushedAt": "2026-11-15T03:28:22Z"
       }
     },
@@ -46984,7 +47039,7 @@
       "setupHint": null,
       "stats": {
         "stars": 20,
-        "pushedAt": "2026-12-16T18:33:42Z"
+        "pushedAt": "2026-12-18T07:17:15Z"
       }
     },
     {
@@ -47056,7 +47111,7 @@
       "setupHint": null,
       "stats": {
         "stars": 22,
-        "pushedAt": "2026-12-09T15:04:54Z"
+        "pushedAt": "2026-12-17T21:04:54Z"
       }
     },
     {
@@ -47179,8 +47234,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 646,
-        "pushedAt": "2026-12-15T22:19:06Z"
+        "stars": 647,
+        "pushedAt": "2026-12-18T04:38:06Z"
       }
     },
     {
@@ -47259,7 +47314,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 139,
+        "stars": 141,
         "pushedAt": "2026-10-18T20:12:44Z"
       }
     },
@@ -47299,7 +47354,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1061,
+        "stars": 1062,
         "pushedAt": "2026-12-15T03:53:21Z"
       }
     },
@@ -47598,8 +47653,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 366,
-        "pushedAt": "2026-12-17T12:48:28Z"
+        "stars": 372,
+        "pushedAt": "2026-12-18T07:27:13Z"
       }
     },
     {
@@ -47639,8 +47694,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 342,
-        "pushedAt": "2026-12-15T22:02:15Z"
+        "stars": 341,
+        "pushedAt": "2026-12-18T06:07:29Z"
       }
     },
     {
@@ -47751,6 +47806,42 @@
       "stats": {
         "stars": 25,
         "pushedAt": "2026-12-14T08:28:28Z"
+      }
+    },
+    {
+      "id": "spectral-force-chronicle",
+      "title": "Spectral Force Chronicle",
+      "platform": "ps2",
+      "repo": "freeze-man-1/SFC-Recomp",
+      "authors": [
+        "freeze-man-1"
+      ],
+      "description": {
+        "en": "Spectral Force Chronicle (PS2) as a native PC game for Windows and Linux: 60 fps, widescreen, 4x resolution, language packs, save states, and an experimental browser build. Built from your own disc; no game data included. Unofficial fan project, not affiliated with Idea Factory."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-search",
+      "assets": {
+        "android": {
+          "pattern": "^sfc-recomp-android-arm\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 4,
+        "pushedAt": "2026-12-17T18:30:56Z"
       }
     },
     {
@@ -47916,7 +48007,7 @@
       "setupHint": null,
       "stats": {
         "stars": 30,
-        "pushedAt": "2026-12-16T22:28:49Z"
+        "pushedAt": "2026-12-18T13:19:34Z"
       }
     },
     {
@@ -47957,7 +48048,7 @@
       "setupHint": null,
       "stats": {
         "stars": 40,
-        "pushedAt": "2026-12-17T04:21:31Z"
+        "pushedAt": "2026-12-18T04:10:15Z"
       }
     },
     {
@@ -48037,8 +48128,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 55,
-        "pushedAt": "2026-12-17T09:52:46Z"
+        "stars": 56,
+        "pushedAt": "2026-12-18T13:24:20Z"
       }
     },
     {
@@ -48267,7 +48358,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 26,
+        "stars": 28,
         "pushedAt": "2026-12-12T03:45:13Z"
       }
     },
@@ -48312,7 +48403,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 112,
+        "stars": 111,
         "pushedAt": "2026-08-29T11:39:36Z"
       }
     },
@@ -48356,7 +48447,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 34,
+        "stars": 35,
         "pushedAt": "2026-08-29T15:26:50Z"
       }
     },
@@ -48473,7 +48564,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 94,
+        "stars": 96,
         "pushedAt": "2026-12-16T13:54:21Z"
       }
     },
@@ -48546,7 +48637,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 96,
+        "stars": 97,
         "pushedAt": "2026-11-14T11:08:37Z"
       }
     },
@@ -48668,78 +48759,6 @@
       }
     },
     {
-      "id": "super-mario-world",
-      "title": "Super Mario World",
-      "platform": "snes",
-      "repo": "gusdslara/smw-wearos",
-      "authors": [
-        "gusdslara"
-      ],
-      "description": {
-        "en": "Super Mario World (snesrev/smw) on Wear OS, Android, Windows, Linux, macOS and iOS. Wrist-flick jump, round HUD. Bring your own ROM."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-author",
-      "assets": {
-        "android": {
-          "pattern": "^smw-watch-v\\d+\\.\\d+\\.\\d+\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-15T18:33:34Z"
-      }
-    },
-    {
-      "id": "super-monkey-ball-jr",
-      "title": "Super Monkey Ball Jr",
-      "platform": "gba",
-      "repo": "gusdslara/supermonkeyballjr-recomp",
-      "authors": [
-        "gusdslara"
-      ],
-      "description": {
-        "en": "Super Monkey Ball Jr. (GBA) static recompilation for Wear OS, Android, desktop, iOS and web. Gyro tilt controls. Bring your own ROM."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-search",
-      "assets": {
-        "android": {
-          "pattern": "^smbjr-v\\d+\\.\\d+\\.\\d+-wearos\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 2,
-        "pushedAt": "2026-12-15T18:43:17Z"
-      }
-    },
-    {
       "id": "super-smash-bros-ultimate",
       "title": "Super Smash Bros Ultimate",
       "platform": "other",
@@ -48771,7 +48790,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 17,
+        "stars": 18,
         "pushedAt": "2026-10-24T10:10:52Z"
       }
     },
@@ -48987,7 +49006,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 4335,
+        "stars": 4336,
         "pushedAt": "2026-11-16T02:02:29Z"
       }
     },
@@ -49027,8 +49046,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2846,
-        "pushedAt": "2026-12-10T21:37:56Z"
+        "stars": 2849,
+        "pushedAt": "2026-12-17T19:21:05Z"
       }
     },
     {
@@ -49071,7 +49090,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 94,
+        "stars": 95,
         "pushedAt": "2026-12-16T12:24:51Z"
       }
     },
@@ -49144,7 +49163,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 102,
+        "stars": 103,
         "pushedAt": "2026-12-14T14:32:03Z"
       }
     },
@@ -49682,7 +49701,7 @@
       "setupHint": null,
       "stats": {
         "stars": 124,
-        "pushedAt": "2026-12-16T18:16:11Z"
+        "pushedAt": "2026-12-18T10:42:34Z"
       }
     },
     {
@@ -50037,7 +50056,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 272,
+        "stars": 274,
         "pushedAt": "2026-12-15T16:13:33Z"
       }
     },
@@ -50256,7 +50275,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 1070,
+        "stars": 1069,
         "pushedAt": "2026-12-12T01:05:36Z"
       }
     },
@@ -50292,7 +50311,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 116,
+        "stars": 117,
         "pushedAt": "2026-12-06T09:04:54Z"
       }
     },
@@ -50394,10 +50413,6 @@
         "linux": {
           "pattern": "^DKR-R-Version\\d+\\.\\d+\\.\\d+-Linux-x\\d+_\\d+\\.AppImage$",
           "executable": null
-        },
-        "android": {
-          "pattern": "^DKR-R-\\d+\\.\\d+\\.\\d+-Android-arm\\d+\\.apk$",
-          "executable": null
         }
       },
       "game": {
@@ -50410,7 +50425,7 @@
       "setupHint": null,
       "stats": {
         "stars": 288,
-        "pushedAt": "2026-12-16T21:20:23Z"
+        "pushedAt": "2026-12-17T23:09:21Z"
       }
     },
     {
@@ -50607,6 +50622,42 @@
       }
     },
     {
+      "id": "the-legend-of-zelda-ocarina-of-time-ship-of-harkinian",
+      "title": "The Legend of Zelda: Ocarina of Time (Ship of Harkinian)",
+      "platform": "n64",
+      "repo": "Waterdish/Shipwright-Android",
+      "authors": [
+        "Waterdish"
+      ],
+      "description": {
+        "en": "Ship of Harkinian Android Port"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-fork",
+      "assets": {
+        "android": {
+          "pattern": "^soh\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 688,
+        "pushedAt": "2026-12-18T02:49:08Z"
+      }
+    },
+    {
       "id": "the128rebits-obiwan-pc-port",
       "title": "Star Wars: Obi-Wan (Obi-Wan PC port)",
       "platform": "xbox",
@@ -50638,7 +50689,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
+        "stars": 16,
         "pushedAt": "2026-12-17T00:03:55Z"
       }
     },
@@ -50678,7 +50729,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 10,
+        "stars": 11,
         "pushedAt": "2026-12-16T07:44:21Z"
       }
     },
@@ -50714,7 +50765,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 162,
+        "stars": 161,
         "pushedAt": "2025-12-18T04:46:41Z"
       }
     },
@@ -50756,7 +50807,7 @@
       "setupHint": null,
       "stats": {
         "stars": 27,
-        "pushedAt": "2026-12-17T13:37:30Z"
+        "pushedAt": "2026-12-18T12:13:27Z"
       }
     },
     {
@@ -50836,7 +50887,7 @@
       "setupHint": null,
       "stats": {
         "stars": 21,
-        "pushedAt": "2026-12-16T18:32:08Z"
+        "pushedAt": "2026-12-18T10:52:10Z"
       }
     },
     {
@@ -50916,7 +50967,7 @@
       "setupHint": null,
       "stats": {
         "stars": 17,
-        "pushedAt": "2026-12-16T10:54:11Z"
+        "pushedAt": "2026-12-18T13:00:07Z"
       }
     },
     {
@@ -50952,7 +51003,7 @@
       "setupHint": null,
       "stats": {
         "stars": 57,
-        "pushedAt": "2026-12-16T21:52:00Z"
+        "pushedAt": "2026-12-18T13:11:37Z"
       }
     },
     {
@@ -50992,7 +51043,7 @@
       "setupHint": null,
       "stats": {
         "stars": 59,
-        "pushedAt": "2026-12-17T12:03:12Z"
+        "pushedAt": "2026-12-18T10:43:21Z"
       }
     },
     {
@@ -51152,13 +51203,13 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 35,
+        "stars": 36,
         "pushedAt": "2026-12-09T05:51:52Z"
       }
     },
     {
       "id": "thegh0sts-007-qos-x360-port",
-      "title": "007: Quantum of Solace (007: Quantum of Solace Xbox 360 recompilation)",
+      "title": "007 Quantum of Solace",
       "platform": "xbox360",
       "repo": "thegh0sts/007-QOS-X360-PORT",
       "authors": [
@@ -51229,8 +51280,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 61,
-        "pushedAt": "2026-12-14T07:11:37Z"
+        "stars": 62,
+        "pushedAt": "2026-12-18T11:00:16Z"
       }
     },
     {
@@ -51306,7 +51357,7 @@
       "setupHint": null,
       "stats": {
         "stars": 17,
-        "pushedAt": "2026-12-14T10:21:56Z"
+        "pushedAt": "2026-12-18T08:35:07Z"
       }
     },
     {
@@ -51380,43 +51431,6 @@
       "stats": {
         "stars": 271,
         "pushedAt": "2025-07-30T03:16:13Z"
-      }
-    },
-    {
-      "id": "themuffinator-openq4",
-      "title": "openQ4",
-      "platform": "pc",
-      "repo": "themuffinator/openQ4",
-      "authors": [
-        "themuffinator"
-      ],
-      "description": {
-        "en": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS."
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "playable",
-      "tested": false,
-      "channel": "latest",
-      "source": "auto",
-      "aiFlag": true,
-      "assets": {
-        "android": {
-          "pattern": "^openq\\d+-\\d+\\.\\d+\\.\\d+-android-arm\\d+-experimental\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 256,
-        "pushedAt": "2026-12-15T23:41:32Z"
       }
     },
     {
@@ -51496,7 +51510,7 @@
       "setupHint": null,
       "stats": {
         "stars": 69,
-        "pushedAt": "2026-12-17T12:48:02Z"
+        "pushedAt": "2026-12-17T19:35:24Z"
       }
     },
     {
@@ -51533,6 +51547,50 @@
       "stats": {
         "stars": 13,
         "pushedAt": "2025-08-17T10:08:15Z"
+      }
+    },
+    {
+      "id": "theurbanninja1993-sketch-army-men-sarges-heroes-recomp",
+      "title": "Army Men: Sarge's Heroes",
+      "platform": "dreamcast",
+      "repo": "theurbanninja1993-sketch/army-men-sarges-heroes-recomp",
+      "authors": [
+        "theurbanninja1993-sketch"
+      ],
+      "description": {
+        "en": "Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "playable",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "assets": {
+        "win32": {
+          "pattern": "^army-men-sarges-heroes-recomp-v\\d+\\.\\d+\\.\\d+-Windows-x\\d+\\.zip$",
+          "executable": null
+        },
+        "linux": {
+          "pattern": "^army-men-sarges-heroes-recomp-v\\d+\\.\\d+\\.\\d+-linux-x\\d+_\\d+\\.tar\\.gz$",
+          "executable": null
+        },
+        "android": {
+          "pattern": "^army-men-sarges-heroes-recomp-v\\d+\\.\\d+\\.\\d+-Android-arm\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 7,
+        "pushedAt": "2026-12-17T00:14:00Z"
       }
     },
     {
@@ -51671,11 +51729,11 @@
       "aiFlag": true,
       "assets": {
         "win32": {
-          "pattern": "^Catherine-Full-Body-PC-\\d+\\.\\d+\\.\\d+-Windows-x\\d+_\\d+\\.zip$",
+          "pattern": "^Catherine-Full-Body-PC-\\d+\\.\\d+\\.\\d+\\.\\d+-Windows-x\\d+_\\d+\\.zip$",
           "executable": null
         },
         "linux": {
-          "pattern": "^Catherine-Full-Body-PC-\\d+\\.\\d+\\.\\d+-Linux-x\\d+_\\d+\\.tar\\.gz$",
+          "pattern": "^Catherine-Full-Body-PC-\\d+\\.\\d+\\.\\d+\\.\\d+-Linux-x\\d+_\\d+\\.tar\\.gz$",
           "executable": null
         }
       },
@@ -51688,8 +51746,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 115,
-        "pushedAt": "2026-12-14T16:08:19Z"
+        "stars": 114,
+        "pushedAt": "2026-12-18T11:08:08Z"
       }
     },
     {
@@ -51773,8 +51831,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 312,
-        "pushedAt": "2026-12-17T11:24:06Z"
+        "stars": 313,
+        "pushedAt": "2026-12-17T20:34:06Z"
       }
     },
     {
@@ -51814,7 +51872,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 56,
+        "stars": 58,
         "pushedAt": "2026-12-16T23:06:14Z"
       }
     },
@@ -51851,7 +51909,7 @@
       "setupHint": null,
       "stats": {
         "stars": 23,
-        "pushedAt": "2026-12-13T02:32:35Z"
+        "pushedAt": "2026-12-17T16:58:12Z"
       }
     },
     {
@@ -51886,7 +51944,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 18,
+        "stars": 19,
         "pushedAt": "2026-12-14T19:45:09Z"
       }
     },
@@ -51971,8 +52029,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 361,
-        "pushedAt": "2026-12-16T22:11:34Z"
+        "stars": 363,
+        "pushedAt": "2026-12-18T07:17:26Z"
       }
     },
     {
@@ -52020,7 +52078,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 62,
+        "stars": 63,
         "pushedAt": "2026-12-16T21:48:43Z"
       }
     },
@@ -52117,7 +52175,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 202,
+        "stars": 203,
         "pushedAt": "2026-12-16T21:40:18Z"
       }
     },
@@ -52158,7 +52216,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 78,
+        "stars": 77,
         "pushedAt": "2026-12-17T03:34:54Z"
       }
     },
@@ -52221,11 +52279,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^TokyoBusGuide-on-device-preview\\.apk$",
+          "pattern": "^TokyoBusGuide--QilinRecomp-\\d+\\.\\d+\\.\\d+-tokyobus\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -52239,7 +52297,7 @@
       "setupHint": null,
       "stats": {
         "stars": 1,
-        "pushedAt": "2026-12-17T01:23:23Z"
+        "pushedAt": "2026-12-18T00:32:52Z"
       }
     },
     {
@@ -52366,11 +52424,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-search",
       "assets": {
         "android": {
-          "pattern": "^ToyRacer-on-device-preview\\.apk$",
+          "pattern": "^ToyCommander--QilinRecomp-\\d+\\.\\d+\\.\\d+-toyracer-android\\.apk$",
           "executable": null
         }
       },
@@ -52384,7 +52442,7 @@
       "setupHint": null,
       "stats": {
         "stars": 9,
-        "pushedAt": "2026-12-17T01:39:44Z"
+        "pushedAt": "2026-12-18T00:32:50Z"
       }
     },
     {
@@ -52428,9 +52486,45 @@
       }
     },
     {
+      "id": "ts-2",
+      "title": "Ts 2",
+      "platform": "other",
+      "repo": "phys-winner/pc_decomp_ts2",
+      "authors": [
+        "phys-winner"
+      ],
+      "description": {
+        "en": "The Sims 2 Legacy Collection for ARM64 Android through static recompilation."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-author",
+      "assets": {
+        "android": {
+          "pattern": "^sims\\d+-\\d+\\.\\d+\\.\\d+-dev-\\d+e\\d+b\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 101,
+        "pushedAt": "2026-12-13T16:00:38Z"
+      }
+    },
+    {
       "id": "ttom795-fallout-android",
-      "title": "Fallout: New Vegas (Fallout for Android)",
-      "platform": "pc",
+      "title": "Fallout: New Vegas (Fallout Android)",
+      "platform": "other",
       "repo": "ttom795/Fallout_Android",
       "authors": [
         "ttom795"
@@ -52459,7 +52553,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 160,
+        "stars": 171,
         "pushedAt": "2026-12-17T00:41:18Z"
       }
     },
@@ -52495,7 +52589,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 30,
+        "stars": 31,
         "pushedAt": "2026-12-10T05:26:04Z"
       }
     },
@@ -52567,7 +52661,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 172,
+        "stars": 175,
         "pushedAt": "2026-12-17T00:39:17Z"
       }
     },
@@ -52603,7 +52697,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 589,
+        "stars": 595,
         "pushedAt": "2026-12-17T00:41:16Z"
       }
     },
@@ -52715,8 +52809,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 0,
-        "pushedAt": "2026-12-17T13:17:14Z"
+        "stars": 1,
+        "pushedAt": "2026-12-18T10:11:48Z"
       }
     },
     {
@@ -52763,7 +52857,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 6695,
+        "stars": 6698,
         "pushedAt": "2026-12-17T00:17:11Z"
       }
     },
@@ -52876,7 +52970,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 91,
+        "stars": 95,
         "pushedAt": "2026-12-15T22:41:13Z"
       }
     },
@@ -53025,7 +53119,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 149,
+        "stars": 154,
         "pushedAt": "2026-12-10T04:42:38Z"
       }
     },
@@ -53061,7 +53155,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 4,
+        "stars": 5,
         "pushedAt": "2026-12-11T15:43:04Z"
       }
     },
@@ -53098,7 +53192,7 @@
       "setupHint": null,
       "stats": {
         "stars": 3,
-        "pushedAt": "2026-12-17T00:32:30Z"
+        "pushedAt": "2026-12-17T21:27:13Z"
       }
     },
     {
@@ -53226,7 +53320,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 493,
+        "stars": 494,
         "pushedAt": "2026-12-17T09:29:03Z"
       }
     },
@@ -53262,7 +53356,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 82,
+        "stars": 84,
         "pushedAt": "2026-12-13T14:07:27Z"
       }
     },
@@ -53334,8 +53428,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 15,
-        "pushedAt": "2026-12-17T05:27:01Z"
+        "stars": 18,
+        "pushedAt": "2026-12-18T04:33:38Z"
       }
     },
     {
@@ -53371,7 +53465,7 @@
       "setupHint": null,
       "stats": {
         "stars": 0,
-        "pushedAt": "2026-12-17T13:09:20Z"
+        "pushedAt": "2026-12-18T02:06:49Z"
       }
     },
     {
@@ -53479,7 +53573,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 816,
+        "stars": 815,
         "pushedAt": "2026-10-27T17:16:29Z"
       }
     },
@@ -53555,8 +53649,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 9242,
-        "pushedAt": "2026-12-17T11:18:30Z"
+        "stars": 9269,
+        "pushedAt": "2026-12-18T12:45:10Z"
       }
     },
     {
@@ -53677,8 +53771,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 6099,
-        "pushedAt": "2026-12-17T09:28:21Z"
+        "stars": 6102,
+        "pushedAt": "2026-12-18T07:24:25Z"
       }
     },
     {
@@ -53717,7 +53811,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 174,
+        "stars": 175,
         "pushedAt": "2026-11-05T10:37:21Z"
       }
     },
@@ -53846,7 +53940,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 85,
+        "stars": 86,
         "pushedAt": "2026-12-17T02:50:05Z"
       }
     },
@@ -53887,7 +53981,7 @@
       "setupHint": null,
       "stats": {
         "stars": 103,
-        "pushedAt": "2026-12-07T06:26:51Z"
+        "pushedAt": "2026-12-18T08:57:10Z"
       }
     },
     {
@@ -54074,8 +54168,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 262,
-        "pushedAt": "2026-12-17T12:08:40Z"
+        "stars": 266,
+        "pushedAt": "2026-12-18T01:26:06Z"
       }
     },
     {
@@ -54114,8 +54208,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 370,
-        "pushedAt": "2026-12-16T19:37:58Z"
+        "stars": 371,
+        "pushedAt": "2026-12-17T17:46:09Z"
       }
     },
     {
@@ -54196,7 +54290,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 42,
+        "stars": 43,
         "pushedAt": "2026-12-11T20:00:17Z"
       }
     },
@@ -54378,7 +54472,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 61,
+        "stars": 63,
         "pushedAt": "2026-12-01T09:50:33Z"
       }
     },
@@ -54486,7 +54580,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 37,
+        "stars": 39,
         "pushedAt": "2026-11-17T14:30:21Z"
       }
     },
@@ -54655,7 +54749,7 @@
       "setupHint": null,
       "stats": {
         "stars": 391,
-        "pushedAt": "2026-12-16T17:07:49Z"
+        "pushedAt": "2026-12-18T04:33:21Z"
       }
     },
     {
@@ -54812,6 +54906,42 @@
       }
     },
     {
+      "id": "vxpm-lazuli",
+      "title": "Lazuli",
+      "platform": "gamecube",
+      "repo": "vxpm/lazuli",
+      "authors": [
+        "vxpm"
+      ],
+      "description": {
+        "en": "GameCube emulator"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "playable",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "assets": {
+        "win32": {
+          "pattern": "^lazuli-windows-\\d+\\.exe$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 279,
+        "pushedAt": "2026-10-12T03:40:16Z"
+      }
+    },
+    {
       "id": "vyanhursky-defjamffny-recomp",
       "title": "Def Jam: Fight for NY (Def Jam: Fight for NY - Fan Recomp)",
       "platform": "xbox",
@@ -54853,7 +54983,7 @@
       "setupHint": null,
       "stats": {
         "stars": 313,
-        "pushedAt": "2026-12-17T06:25:28Z"
+        "pushedAt": "2026-12-17T19:06:41Z"
       }
     },
     {
@@ -54899,42 +55029,6 @@
       "stats": {
         "stars": 7,
         "pushedAt": "2026-12-12T14:28:45Z"
-      }
-    },
-    {
-      "id": "war-of-the-monsters",
-      "title": "War of the Monsters",
-      "platform": "ps2",
-      "repo": "moralesrenzo31-dot/WarOfTheMonsters-Android",
-      "authors": [
-        "moralesrenzo31-dot"
-      ],
-      "description": {
-        "en": "War of the Monsters — Native Android Port (ARM64 AOT Static Recompilation, OpenGL ES, NTSC/PAL, MPEG-2 FMVs, 60Hz, Kaiju Touch HUD & Gamepad Support)"
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "experimental",
-      "tested": false,
-      "channel": "latest",
-      "source": "github-search",
-      "assets": {
-        "android": {
-          "pattern": "^WarOfTheMonsters-Native\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 6,
-        "pushedAt": "2026-12-15T14:55:03Z"
       }
     },
     {
@@ -55005,8 +55099,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 398,
-        "pushedAt": "2026-12-16T05:54:58Z"
+        "stars": 401,
+        "pushedAt": "2026-12-18T07:19:25Z"
       }
     },
     {
@@ -55114,7 +55208,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 110,
+        "stars": 111,
         "pushedAt": "2026-12-04T22:41:20Z"
       }
     },
@@ -55133,11 +55227,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^WiiFit-on-device-preview\\.apk$",
+          "pattern": "^WiiFit--QilinRecomp-\\d+\\.\\d+\\.\\d+-wiifit-android\\.apk$",
           "executable": null
         }
       },
@@ -55151,7 +55245,7 @@
       "setupHint": null,
       "stats": {
         "stars": 1,
-        "pushedAt": "2026-12-17T01:08:36Z"
+        "pushedAt": "2026-12-18T00:32:47Z"
       }
     },
     {
@@ -55169,11 +55263,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^WiiParty-on-device-preview\\.apk$",
+          "pattern": "^WiiParty--QilinRecomp-\\d+\\.\\d+\\.\\d+-android\\.apk$",
           "executable": null
         }
       },
@@ -55187,7 +55281,7 @@
       "setupHint": null,
       "stats": {
         "stars": 1,
-        "pushedAt": "2026-12-17T01:08:41Z"
+        "pushedAt": "2026-12-17T22:41:49Z"
       }
     },
     {
@@ -55205,11 +55299,11 @@
       "heroImageUrl": null,
       "status": "experimental",
       "tested": false,
-      "channel": "prerelease",
+      "channel": "latest",
       "source": "github-author",
       "assets": {
         "android": {
-          "pattern": "^WiiPlay-on-device-preview\\.apk$",
+          "pattern": "^WiiSports-WiiPlay--QilinRecomp-\\d+\\.\\d+\\.\\d+-wiiplay-android\\.apk$",
           "executable": null
         }
       },
@@ -55223,7 +55317,7 @@
       "setupHint": null,
       "stats": {
         "stars": 6,
-        "pushedAt": "2026-12-17T01:08:44Z"
+        "pushedAt": "2026-12-18T00:32:45Z"
       }
     },
     {
@@ -55376,7 +55470,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 282,
+        "stars": 284,
         "pushedAt": "2026-11-29T04:16:14Z"
       }
     },
@@ -55714,53 +55808,8 @@
       }
     },
     {
-      "id": "wootbeer-ortarecomp",
-      "title": "Panzer Dragoon Orta (Panzer Dragoon Orta Recomp)",
-      "platform": "xbox",
-      "repo": "wootbeer/ortarecomp",
-      "authors": [
-        "wootbeer"
-      ],
-      "description": {
-        "en": "Panzer Dragoon Orta Recomp and Port"
-      },
-      "coverImageUrl": null,
-      "heroImageUrl": null,
-      "status": "playable",
-      "tested": false,
-      "channel": "latest",
-      "source": "auto",
-      "aiFlag": true,
-      "assets": {
-        "win32": {
-          "pattern": "^OrtaRecomp-v\\d+\\.\\d+\\.\\d+-windows-x\\d+\\.zip$",
-          "executable": null
-        },
-        "linux": {
-          "pattern": "^OrtaRecomp-v\\d+\\.\\d+\\.\\d+-linux-x\\d+_\\d+\\.tar\\.gz$",
-          "executable": null
-        },
-        "android": {
-          "pattern": "^OrtaRecomp-v\\d+\\.\\d+\\.\\d+-android\\.apk$",
-          "executable": null
-        }
-      },
-      "game": {
-        "format": "folder-or-iso",
-        "requiredFiles": [],
-        "titleIds": [],
-        "notes": null
-      },
-      "requirements": null,
-      "setupHint": null,
-      "stats": {
-        "stars": 100,
-        "pushedAt": "2026-12-16T20:57:17Z"
-      }
-    },
-    {
       "id": "wootbeer-paxdino",
-      "title": "Turok: Rage Wars (PaxDino)",
+      "title": "Turok: Rage Wars (PaxDino: Rage Wars Modernized)",
       "platform": "n64",
       "repo": "wootbeer/PaxDino",
       "authors": [
@@ -55775,7 +55824,6 @@
       "tested": false,
       "channel": "latest",
       "source": "auto",
-      "aiFlag": true,
       "assets": {
         "win32": {
           "pattern": "^PaxDino-\\d+\\.\\d+\\.\\d+-beta-windows\\.zip$",
@@ -56001,6 +56049,42 @@
       }
     },
     {
+      "id": "x-droid-360",
+      "title": "X Droid 360",
+      "platform": "xbox360",
+      "repo": "udarmolota/XDroid360",
+      "authors": [
+        "udarmolota"
+      ],
+      "description": {
+        "en": "Run your own Xbox 360 copy of Dragon Age: Origins and State of Decay natively on Android: built on the phone by static recompilation, with a native Vulkan renderer (unofficial)"
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-search",
+      "assets": {
+        "android": {
+          "pattern": "^xdroid\\d+-launcher-release-\\d+\\.\\d+\\.\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 42,
+        "pushedAt": "2026-12-17T17:21:11Z"
+      }
+    },
+    {
       "id": "xenophobentx-takedawn",
       "title": "Burnout 3: Takedown (Takedawn)",
       "platform": "ps2",
@@ -56036,7 +56120,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 706,
+        "stars": 710,
         "pushedAt": "2026-11-06T06:16:32Z"
       }
     },
@@ -56077,8 +56161,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 225,
-        "pushedAt": "2026-12-17T04:05:24Z"
+        "stars": 226,
+        "pushedAt": "2026-12-18T05:24:14Z"
       }
     },
     {
@@ -56118,8 +56202,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 214,
-        "pushedAt": "2026-12-17T13:35:46Z"
+        "stars": 213,
+        "pushedAt": "2026-12-18T11:08:55Z"
       }
     },
     {
@@ -56250,6 +56334,42 @@
       "stats": {
         "stars": 90,
         "pushedAt": "2026-11-16T14:55:46Z"
+      }
+    },
+    {
+      "id": "yakumo",
+      "title": "Yakumo",
+      "platform": "psp",
+      "repo": "TeamGDB/Yakumo",
+      "authors": [
+        "TeamGDB"
+      ],
+      "description": {
+        "en": "Static recompilation of a PSP game into a native executable. Vulkan and SDL3. Bring your own copy of the game."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "experimental",
+      "tested": false,
+      "channel": "latest",
+      "source": "github-search",
+      "assets": {
+        "android": {
+          "pattern": "^yakumo-\\d+\\.\\d+\\.\\d+-android-arm\\d+\\.apk$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 662,
+        "pushedAt": "2026-12-18T00:38:27Z"
       }
     },
     {
@@ -56432,7 +56552,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 26,
+        "stars": 27,
         "pushedAt": "2026-12-13T21:59:51Z"
       }
     },
@@ -56504,14 +56624,14 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 55,
+        "stars": 57,
         "pushedAt": "2026-12-13T21:59:40Z"
       }
     },
     {
       "id": "yassinsolim-ghosts-recomp",
       "title": "Call of Duty: Ghosts (Ghosts Recompiled)",
-      "platform": "xbox360",
+      "platform": "other",
       "repo": "yassinsolim/ghosts-recomp",
       "authors": [
         "yassinsolim"
@@ -56648,7 +56768,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 51,
+        "stars": 54,
         "pushedAt": "2026-12-13T21:59:48Z"
       }
     },
@@ -56728,7 +56848,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 33,
+        "stars": 34,
         "pushedAt": "2026-12-05T16:05:51Z"
       }
     },
@@ -56845,7 +56965,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 265,
+        "stars": 266,
         "pushedAt": "2026-12-10T23:05:55Z"
       }
     },
@@ -56886,8 +57006,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 540,
-        "pushedAt": "2026-12-17T13:13:47Z"
+        "stars": 542,
+        "pushedAt": "2026-12-18T13:01:12Z"
       }
     },
     {
@@ -57008,7 +57128,7 @@
       "setupHint": null,
       "stats": {
         "stars": 141,
-        "pushedAt": "2026-12-16T23:01:53Z"
+        "pushedAt": "2026-12-17T23:33:37Z"
       }
     },
     {
@@ -57043,7 +57163,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 124,
+        "stars": 126,
         "pushedAt": "2026-12-17T00:46:17Z"
       }
     },
@@ -57087,7 +57207,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 828,
+        "stars": 829,
         "pushedAt": "2026-11-03T07:14:15Z"
       }
     },
@@ -57164,7 +57284,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 899,
+        "stars": 902,
         "pushedAt": "2026-12-15T08:12:37Z"
       }
     },
@@ -57317,7 +57437,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 7824,
+        "stars": 7825,
         "pushedAt": "2026-09-25T18:57:57Z"
       }
     },
@@ -57365,8 +57485,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 2022,
-        "pushedAt": "2026-12-17T13:24:07Z"
+        "stars": 2031,
+        "pushedAt": "2026-12-18T12:54:17Z"
       }
     },
     {
@@ -57442,7 +57562,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 68,
+        "stars": 67,
         "pushedAt": "2026-12-16T21:37:45Z"
       }
     },
@@ -57485,6 +57605,43 @@
       "stats": {
         "stars": 97,
         "pushedAt": "2026-12-12T18:49:22Z"
+      }
+    },
+    {
+      "id": "zer0ducksgiven-gran-turismo-4-regpu",
+      "title": "Gran Turismo 4 (Gran Turismo 4 ReGPU)",
+      "platform": "ps2",
+      "repo": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
+      "authors": [
+        "zer0ducksgiven"
+      ],
+      "description": {
+        "en": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included."
+      },
+      "coverImageUrl": null,
+      "heroImageUrl": null,
+      "status": "playable",
+      "tested": false,
+      "channel": "latest",
+      "source": "auto",
+      "aiFlag": true,
+      "assets": {
+        "linux": {
+          "pattern": "^GT\\d+-ReGPU-Linux-\\d+\\.\\d+\\.\\d+\\.tar\\.gz$",
+          "executable": null
+        }
+      },
+      "game": {
+        "format": "folder-or-iso",
+        "requiredFiles": [],
+        "titleIds": [],
+        "notes": null
+      },
+      "requirements": null,
+      "setupHint": null,
+      "stats": {
+        "stars": 77,
+        "pushedAt": "2026-12-18T01:10:51Z"
       }
     },
     {
@@ -57600,8 +57757,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 230,
-        "pushedAt": "2026-12-16T21:08:59Z"
+        "stars": 233,
+        "pushedAt": "2026-12-18T03:06:03Z"
       }
     },
     {
@@ -57642,7 +57799,7 @@
       "setupHint": null,
       "stats": {
         "stars": 66,
-        "pushedAt": "2026-12-17T13:18:21Z"
+        "pushedAt": "2026-12-18T05:00:23Z"
       }
     },
     {
@@ -57721,8 +57878,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 545,
-        "pushedAt": "2026-12-16T21:23:56Z"
+        "stars": 546,
+        "pushedAt": "2026-12-18T05:04:51Z"
       }
     },
     {
@@ -57833,7 +57990,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 13,
+        "stars": 14,
         "pushedAt": "2026-12-13T03:13:57Z"
       }
     },
@@ -57907,7 +58064,7 @@
       "setupHint": null,
       "stats": {
         "stars": 75,
-        "pushedAt": "2026-12-16T17:19:58Z"
+        "pushedAt": "2026-12-17T16:43:55Z"
       }
     },
     {
@@ -57986,7 +58143,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 967,
+        "stars": 968,
         "pushedAt": "2026-12-16T22:33:50Z"
       }
     },
@@ -58148,8 +58305,8 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 10934,
-        "pushedAt": "2026-12-17T12:53:37Z"
+        "stars": 10951,
+        "pushedAt": "2026-12-18T12:59:41Z"
       }
     },
     {
@@ -58405,7 +58562,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 37,
+        "stars": 38,
         "pushedAt": "2026-12-12T19:38:45Z"
       }
     },
@@ -58441,7 +58598,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 49,
+        "stars": 52,
         "pushedAt": "2026-12-13T09:57:58Z"
       }
     },
@@ -58478,7 +58635,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 13,
+        "stars": 15,
         "pushedAt": "2026-12-09T19:54:51Z"
       }
     },
@@ -58514,7 +58671,7 @@
       "requirements": null,
       "setupHint": null,
       "stats": {
-        "stars": 25,
+        "stars": 27,
         "pushedAt": "2026-12-12T19:34:27Z"
       }
     },
